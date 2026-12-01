@@ -87,11 +87,12 @@ export async function render() {
   const group = route === 'map' ? MAP_GROUP[kind] : DETAIL_GROUP[route];
   if (group && !ctx.store.byId[group].has(id)) route = 'notfound';
   setActive(route, kind);
-  document.body.dataset.route = route;
   if (route !== 'search' && headerInput) headerInput.value = '';
   else if (headerInput && document.activeElement !== headerInput) headerInput.value = query.q ?? '';
   const view = await loadView(route);
   if (token !== renderToken) return;
+  // až teď: route-specific layout (např. celoplošná mapa) se nesmí projevit na staré stránce během načítání view
+  document.body.dataset.route = route;
   const refocus = document.activeElement?.closest?.('.big-search') ? true : false;
   mount.replaceChildren(view.render({ ...ctx, params: { id, query, kind }, today: new Date() }));
   if (refocus) {
