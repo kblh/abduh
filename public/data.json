@@ -2202,7 +2202,7 @@
       ],
       "added": "2026-11-27",
       "body": "Ani DiFranco je americká písničkářka a kytaristka z Buffala ve státě New York. Hraje akustický folk s prvky rocku, funku a jazzu, známá je energickým kytarovým stylem a angažovanými texty. Od začátku 90. let vydává u vlastního labelu Righteous Babe Records a patří k ikonám nezávislé hudební scény.\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "aniada-a-noar",
@@ -11797,7 +11797,7 @@
       ],
       "added": "2026-11-27",
       "body": "Floex, vlastním jménem Tomáš Dvořák, je pražský klarinetista, skladatel a producent, narozený 1978. Proslavil se hudbou k hrám studia Amanita Design, například Samorost 2 a Machinarium, a od roku 2013 vydává u labelu Denovali. Mezi jeho alba patří Zorya a A Portrait of John Doe.\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "flook",
@@ -13824,6 +13824,30 @@
       "body": "Hailu Mergia je etiopský klávesista, akordeonista, skladatel a aranžér, narozený roku 1946 v Debre Birhanu. V sedmdesátých letech byl klávesistou skupiny Walias Band, významné kapely etiopského zlatého věku hudby. Později se usadil ve Washingtonu, D.C. Mezi jeho alba patří Tche Belew, Hailu Mergia & His Classical Instrument a pozdější Lala Belu.\n"
     },
     {
+      "id": "hainbach",
+      "name": "Hainbach",
+      "countries": [
+        "germany"
+      ],
+      "styles": [
+        "electronic"
+      ],
+      "tags": [
+        "berlin"
+      ],
+      "image": "img/bands/hainbach.avif",
+      "image_source": "https://hainbach.bandcamp.com/",
+      "links": [
+        {
+          "type": "bandcamp",
+          "url": "https://hainbach.bandcamp.com/"
+        }
+      ],
+      "added": "2026-12-01",
+      "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n",
+      "rank": 0
+    },
+    {
       "id": "hakan-vreskala",
       "name": "Hakan Vreskala",
       "countries": [
@@ -13943,7 +13967,7 @@
       ],
       "added": "2026-11-27",
       "body": "Hannah Peel je britská skladatelka a hudebnice, která vyrostla v Severním Irsku. Pracuje se syntezátory, orchestrálními aranžemi a nezvyklými nástroji a propojuje elektroniku s klasickou a folkovou tradicí.\n",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "hans-ludemann-trio-ivoire",
@@ -14078,7 +14102,7 @@
       ],
       "added": "2026-11-27",
       "body": "Hatis Noit je japonská vokalistka a skladatelka žijící v Londýně. Její hudba stojí na hlasu: v živém vystoupení ho vrství pomocí looperu, zpívá bez textů a čerpá z tradičního japonského zpěvu i z evropské sborové tradice. Vydává u labelu Erased Tapes.\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "haydamaky",
@@ -16152,7 +16176,7 @@
       ],
       "modified": "2026-11-28",
       "body": "Americká písničkářka, harfenistka a herečka (nar. 1982). Po dvou svépomocně vydaných EP podepsala smlouvu s nezávislým labelem Drag City; debutové album The Milk-Eyed Mender vyšlo roku 2004. Širší pozornost získala albem Ys (2006) a pokračovala deskami Have One on Me (2010) a Divers (2015).\n",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "joanne-shenandoah",
@@ -17999,7 +18023,7 @@
       ],
       "added": "2026-11-27",
       "body": "King Crimson vznikli jako druhá sestava skupiny Giles, Giles & Fripp a bývají označováni za vůbec první progresivní rockovou kapelu, hlavně kvůli debutu z roku 1969. Kytarista [[robert-fripp|Robert Fripp]] ji více než padesát let neustále přestavoval: kapela obvykle vydala několik alb během krátké doby, rozpadla se a znovu se sestavila v jiné podobě. Rozsahem progresivních stylů, od jazzrocku přes industriální hudbu až po metal, překonává téměř každého.\n",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "king-mensah",
@@ -19151,7 +19175,7 @@
       ],
       "added": "2026-11-30",
       "body": "Italská zpěvačka a autorka, která spojuje jihoitalskou lidovou tradici s elektronikou a latinskými vlivy. Album Furèsta vyšlo roku 2025.\n",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "la-olla-express",
@@ -24775,7 +24799,7 @@
       ],
       "added": "2026-11-27",
       "body": "Naïssam Jalal je francouzsko-syrská flétnistka, hráčka na nej, skladatelka a zpěvačka narozená v Paříži. Spojuje jazz s arabskou hudební tradicí a ve své tvorbě se věnuje i politickým a společenským tématům. Vede vlastní soubor Rhythms of Resistance.\n",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "najma",
@@ -25108,7 +25132,7 @@
       ],
       "added": "2026-11-27",
       "body": "Nico (vlastním jménem Christa Päffgen, 1938–1988) byla německá zpěvačka, modelka a herečka. Proslavila se hostováním na albu *The Velvet Underground & Nico* (1967) a poté nahrála sólová alba s temným, minimalistickým zvukem, v němž dominuje její hluboký hlas a harmonium.\n",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "nicolas-krassik",
@@ -28669,7 +28693,7 @@
       ],
       "added": "2026-11-27",
       "body": "Robert Fripp je anglický kytarista a skladatel, zakladatel a dlouholetý vůdce skupiny [[king-crimson|King Crimson]]. Mimo ni se věnuje sólové a experimentální tvorbě, například ambientním kytarovým smyčkám.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "robert-johnson",
@@ -30004,8 +30028,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Sarāb je kapela z Paříže. V únoru 2026 vydala album *Mīt warde* („Sto růží“).\n",
-      "rank": 11
+      "body": "Sarāb je kapela z Paříže. V únoru 2026 vydala album *Mīt warde* („Sto růží“).\n"
     },
     {
       "id": "sarah-aroeste",
@@ -31047,7 +31070,7 @@
       ],
       "added": "2026-11-30",
       "body": "Slovenská zpěvačka, písničkářka a multiinstrumentalistka. Její projekt Bardo (2018) stojí na slovenských textech a folkových vlivech, kapela Mammatus míchá alternativní jazz s příměsí psychedelie.\n",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "sissokho-yakhouba",
@@ -37705,8 +37728,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "floex-zorya",
@@ -37808,6 +37830,26 @@
       ],
       "added": "2026-11-27",
       "body": ""
+    },
+    {
+      "id": "hainbach-buchla-stories",
+      "name": "Buchla Stories",
+      "bands": [
+        "hainbach"
+      ],
+      "year": 2026,
+      "image": "img/cds/hainbach-buchla-stories.avif",
+      "image_source": "https://hainbach.bandcamp.com/album/buchla-stories",
+      "bandcamp_id": 49394842,
+      "links": [
+        {
+          "type": "bandcamp",
+          "url": "https://hainbach.bandcamp.com/album/buchla-stories"
+        }
+      ],
+      "added": "2026-12-01",
+      "body": "",
+      "rank": 0
     },
     {
       "id": "hannah-peel-the-endless-dance",
@@ -38093,7 +38135,7 @@
       ],
       "added": "2026-11-27",
       "body": "Debut, který bývá řazen mezi nejvlivnější alba všech žánrů. Nahradil bluesový základ evropskějším vyzněním a pomohl rozdělit psychedelii na progresivní rock. Vrcholem jsou těžký riff a saxofon ve skladbě 21st Century Schizoid Man a titulní skladba, považovaná za základní prog epos.\n",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "king-crimson-larks-tongues-in-aspic",
@@ -38112,7 +38154,7 @@
       ],
       "added": "2026-11-27",
       "body": "Páté studiové album a čtvrtá sestava (Fripp, Wetton, Cross, Muir, Bruford). Je to hlučný, matematický jazzrockový a progresivní rock; pětidílná titulní skladba album otevírá i zavírá a mezi ní jsou čtyři písně se zpěvem. Sestava stihla jen tuto desku a vyzdvihován je bubeník Bill Bruford.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "king-crimson-lizard",
@@ -38131,7 +38173,7 @@
       ],
       "added": "2026-11-27",
       "body": "Podivné album, které podle článku na Treble patří spíš k pokročilému poslechu. Jádrem je přibližně půlhodinový titulní epos, v němž hostuje Jon Anderson.\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "king-crimson-red",
@@ -38150,7 +38192,7 @@
       ],
       "added": "2026-11-27",
       "body": "Po odchodu Muira a Crosse zůstala kapela jen trojčlenná. Deska patří k nejlepším progresivním albům vůbec: najdeme na ní titulní instrumentálku, temnější Fallen Angel a One More Red Nightmare i improvizovanou Providence. Středobodem je závěrečná Starless s Wettonovým zpěvem a zlověstným instrumentálním koncem.\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "king-crimson-the-power-to-believe",
@@ -38169,7 +38211,7 @@
       ],
       "added": "2026-11-27",
       "body": "Poslední studiové album kapely podle stavu v roce 2019, které shrnuje celou její tvorbu. Vrací se k myšlence instrumentální suity a využívá drncavý industriální artmetal (zmiňována je inspirace albem Lateralus od Tool). Zvýrazněny jsou skladby Level Five, Facts of Life a Eyes Wide Open.\n",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "king-crimson-three-of-a-perfect-pair",
@@ -38188,7 +38230,7 @@
       ],
       "added": "2026-11-27",
       "body": "Sestava Levin, Belew, Bruford a Fripp. První polovina alba je post-punková a new wavová prog pop hudba, druhá industriální, hlučná a metalová improvizace. Je přístupnější než předchozí Discipline a pokračuje v sérii skladeb Larks' Tongues.\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "la-nina-furesta",
@@ -38207,7 +38249,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "laurel-premo-golden-loam",
@@ -38641,7 +38683,7 @@
       ],
       "added": "2026-11-27",
       "body": "",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "robert-fripp-no-pussyfooting",
@@ -38660,7 +38702,7 @@
       ],
       "added": "2026-11-27",
       "body": "",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "robert-plant-lullaby-and-the-ceaseless-roar",
@@ -38958,7 +39000,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "sisa-feher-mammatus",
@@ -38977,7 +39019,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "son-lux-tomorrows-i",
@@ -39301,7 +39343,7 @@
       "added": "2026-11-17",
       "modified": "2026-11-27",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "gems",
@@ -39314,7 +39356,7 @@
       ],
       "added": "2026-11-27",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "indie-orient",
@@ -39327,7 +39369,7 @@
       ],
       "added": "2026-11-27",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "ita",
@@ -39396,22 +39438,25 @@
       ],
       "added": "2026-11-27",
       "body": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "synth",
       "name": "Synth",
       "bands": [
         "arushi-jain",
-        "takeo-watanabe"
+        "takeo-watanabe",
+        "hainbach"
       ],
       "cds": [
         "takeo-watanabe-piece-of-my-scape",
-        "takeo-watanabe-ambient-soundscape-in-my-life"
+        "takeo-watanabe-ambient-soundscape-in-my-life",
+        "hainbach-buchla-stories"
       ],
       "added": "2026-11-27",
+      "modified": "2026-12-01",
       "body": "",
-      "rank": 4
+      "rank": 0
     },
     {
       "id": "voices",
