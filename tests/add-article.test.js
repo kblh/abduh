@@ -57,13 +57,33 @@ test('moves the clipping to articles-text without the clippings tag', async () =
   assert.ok(!kept.includes('clippings'));
 });
 
-test('a second article with the same source is rejected and leaves its clipping', async () => {
+test('a clipping with the same source regenerates the existing article, keeping links and summary', async () => {
   const d = setup();
-  await addArticle(args(d));
-  writeFileSync(join(d, 'Clippings', 'Again.md'), clip('Sam Lee again'));
-  await assert.rejects(addArticle(args(d, { clippingPath: 'Again.md' })), /already/);
+  const first = await addArticle(args(d));
+  const before = readFileSync(join(d, 'articles', `${first.id}.md`), 'utf8');
+  writeFileSync(join(d, 'Clippings', 'Again.md'), clip('Sam Lee (nová verze)').replace(SENTENCE, `${SENTENCE} Nová věta.`));
+  const r = await addArticle({ clippingPath: 'Again.md', dataDir: d, gesture: G });
+  assert.deepEqual(r, { id: first.id, created: false, regenerated: true });
+  assert.equal(readdirSync(join(d, 'articles')).length, 1);
+  assert.ok(!existsSync(join(d, 'Clippings', 'Again.md')));
+  const e = parseEntity('article', first.id, readFileSync(join(d, 'articles', `${first.id}.md`), 'utf8'));
+  assert.equal(e.fields.name, 'Sam Lee (nová verze)');
+  assert.deepEqual(e.fields.bands, ['sam-lee']);
+  assert.equal(e.body.trim(), 'Rozhovor o folku.');
+  assert.match(await decrypt(e.fields.text, G), /Nová věta\./);
+  assert.notEqual(readFileSync(join(d, 'articles', `${first.id}.md`), 'utf8'), before);
+  assert.match(readFileSync(join(d, 'articles-text', `${first.id}.md`), 'utf8'), /Nová věta\./);
+});
+
+test('regenerating with new bands or summary replaces them, an unknown band rejects and keeps the clipping', async () => {
+  const d = setup();
+  const first = await addArticle(args(d));
+  writeFileSync(join(d, 'Clippings', 'Again.md'), clip());
+  await assert.rejects(addArticle({ clippingPath: 'Again.md', bands: ['nobody'], dataDir: d, gesture: G }), /nobody/);
   assert.ok(existsSync(join(d, 'Clippings', 'Again.md')));
-  assert.deepEqual(readdirSync(join(d, 'articles')).length, 1);
+  await addArticle({ clippingPath: 'Again.md', summary: 'Nové shrnutí.', dataDir: d, gesture: G });
+  const e = parseEntity('article', first.id, readFileSync(join(d, 'articles', `${first.id}.md`), 'utf8'));
+  assert.equal(e.body.trim(), 'Nové shrnutí.');
 });
 
 test('missing or invalid gesture rejects before writing anything', async () => {
