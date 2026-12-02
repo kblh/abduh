@@ -10,6 +10,7 @@ bands:
   - "[[thomas-naim]]"
   - "[[jakob-bro]]"
   - "[[marisa-anderson]]"
+  - "[[seth-lee-jones]]"
 cds:
   - "[[laurel-premo-golden-loam]]"
   - "[[csaba-palotai-the-deserter]]"
@@ -22,4 +23,5 @@ cds:
   - "[[marisa-anderson-still-here]]"
   - "[[marisa-anderson-mercury]]"
   - "[[marisa-anderson-into-the-light]]"
+  - "[[seth-lee-jones-tulsa-custom]]"
 ---
