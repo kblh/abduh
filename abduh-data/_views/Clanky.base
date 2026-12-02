@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.inFolder("articles")
+properties:
+  file.name:
+    displayName: ID
+  note.name:
+    displayName: Název
+views:
+  - type: table
+    name: Tabulka
+    order:
+      - file.name
+      - name
+      - author
+      - bands
+      - countries
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC

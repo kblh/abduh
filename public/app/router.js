@@ -1,4 +1,4 @@
-const LISTS = { bands: 'band', cds: 'cd', styles: 'style', instruments: 'instrument', countries: 'country', shelves: 'shelf', tags: 'tag' };
+const LISTS = { bands: 'band', cds: 'cd', styles: 'style', instruments: 'instrument', countries: 'country', shelves: 'shelf', tags: 'tag', articles: 'article' };
 const MAPPABLE = { bands: 'band', styles: 'style', instruments: 'instrument', tags: 'tag' };
 const NOTFOUND = { route: 'notfound', id: null, query: {} };
 

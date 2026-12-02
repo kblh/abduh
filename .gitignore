@@ -8,3 +8,8 @@ abduh-data/.obsidian/workspace.json
 abduh-data/.obsidian/workspaces.json
 abduh-data/.obsidian/cache
 abduh-data/.trash/
+
+# články: čitelný text nikdy do veřejného repa
+abduh-data/Clippings/
+abduh-data/articles-text/
+.env

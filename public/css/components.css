@@ -95,3 +95,15 @@ p.hand-note { margin: 0; }
 .section-title > span { display: inline-flex; align-items: center; }
 .section-title small { white-space: nowrap; }
 .section-title .title-ic { margin-right: .3em; }
+
+/* články: gesto a text */
+.gesture { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; width: min(240px, 100%); margin: 16px 0; padding: 20px; border: 2px solid var(--line-strong); touch-action: none; user-select: none; -webkit-user-select: none; }
+.gesture-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.gesture-line { fill: none; stroke: var(--accent, #ef4444); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.gesture-dot { justify-self: center; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line-strong); background: var(--paper, transparent); }
+.gesture-dot.on { background: var(--accent, #ef4444); border-color: var(--accent, #ef4444); }
+.gesture.shake { animation: gesture-shake .35s; }
+@keyframes gesture-shake { 20%, 60% { transform: translateX(-8px); } 40%, 80% { transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) { .gesture.shake { animation: none; outline: 2px solid var(--accent, #ef4444); } }
+.article-text h2, .article-text h3, .article-text h4 { font-family: var(--font-display); margin: 1.4em 0 .4em; }
+.article-text blockquote { margin: 1em 0; padding-left: 16px; border-left: 4px solid var(--accent, #ef4444); }

@@ -1,13 +1,16 @@
+import { isBlob } from '../../public/app/article-crypto.js';
+
 const RELATIONS = {
   band: [['countries', 'country'], ['styles', 'style'], ['instruments', 'instrument'], ['tags', 'tag']],
   cd: [['bands', 'band'], ['styles', 'style']],
   shelf: [['bands', 'band'], ['cds', 'cd']],
+  article: [['bands', 'band'], ['countries', 'country'], ['styles', 'style'], ['tags', 'tag']],
 };
 export const LINK_TYPES = ['spotify', 'bandcamp', 'apple-music', 'youtube', 'website', 'wikipedia', 'discogs', 'other'];
 
 export function validate(entities, opts = {}) {
   const errors = [];
-  const ids = { band: new Set(), cd: new Set(), shelf: new Set(), country: new Set(), style: new Set(), instrument: new Set(), tag: new Set() };
+  const ids = { band: new Set(), cd: new Set(), shelf: new Set(), country: new Set(), style: new Set(), instrument: new Set(), tag: new Set(), article: new Set() };
   for (const e of entities) {
     if (ids[e.type].has(e.id)) errors.push(`duplicate ${e.type} id: ${e.id}`);
     ids[e.type].add(e.id);
@@ -27,6 +30,10 @@ export function validate(entities, opts = {}) {
     }
     if (e.type === 'cd' && (!Array.isArray(e.fields.bands) || e.fields.bands.length === 0)) {
       errors.push(`${label}: needs at least one band`);
+    }
+    if (e.type === 'article') {
+      if (!/^https?:\/\//i.test(e.fields.source ?? '')) errors.push(`${label}: source must be an http(s) url`);
+      if (!isBlob(e.fields.text)) errors.push(`${label}: text must be an encrypted v1 blob`);
     }
     for (const [field, target] of RELATIONS[e.type] ?? []) {
       for (const ref of e.fields[field] ?? []) {

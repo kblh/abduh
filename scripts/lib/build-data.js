@@ -1,6 +1,6 @@
 import { DIRS, orderedFields } from './entity-file.js';
 
-const GROUPS = { bands: 'band', cds: 'cd', shelves: 'shelf', countries: 'country', styles: 'style', instruments: 'instrument', tags: 'tag' };
+const GROUPS = { bands: 'band', cds: 'cd', shelves: 'shelf', countries: 'country', styles: 'style', instruments: 'instrument', tags: 'tag', articles: 'article' };
 
 const memberLink = /^\[\[([^\]|#]+)\]\]$/;
 

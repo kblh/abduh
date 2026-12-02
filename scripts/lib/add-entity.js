@@ -46,7 +46,7 @@ const isEmpty = (v) => v === undefined || v === null || v === '' || (Array.isArr
 
 export function addEntity(input, { dataDir = 'abduh-data', merge = false, force = false } = {}) {
   const { type, fields, body = '' } = input;
-  if (!['band', 'cd', 'shelf', 'tag', 'style', 'instrument'].includes(type)) throw new Error(`unsupported type: ${type}`);
+  if (!['band', 'cd', 'shelf', 'tag', 'style', 'instrument', 'article'].includes(type)) throw new Error(`unsupported type: ${type}`);
   if ('image' in fields || 'image_source' in fields) {
     throw new Error('image fields are set only by add-image');
   }
@@ -57,7 +57,7 @@ export function addEntity(input, { dataDir = 'abduh-data', merge = false, force 
   }
 
   const dir = join(dataDir, DIRS[type]);
-  const baseId = type === 'cd' ? cdId(fields.bands, fields.name) : slugify(fields.name);
+  const baseId = input.id ?? (type === 'cd' ? cdId(fields.bands, fields.name) : slugify(fields.name));
   if (!baseId) throw new Error('cannot derive an id from the name');
 
   let id = baseId;

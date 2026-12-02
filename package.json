@@ -8,6 +8,7 @@
     "build": "node scripts/build.js",
     "add-image": "node scripts/add-image.js",
     "add-entity": "node scripts/add-entity.js",
+    "add-article": "node scripts/add-article.js",
     "serve": "node scripts/serve.js"
   },
   "dependencies": {

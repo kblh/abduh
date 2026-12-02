@@ -14,5 +14,9 @@ export const data = {
   shelves: [{ id: 'desert', name: 'Desert', bands: ['tinariwen'], cds: ['tinariwen-tassili'] }, { id: 'empty', name: 'Empty' }],
   countries: [{ id: 'mali', name: 'Mali', continent: 'africa' }, { id: 'algeria', name: 'Algeria', continent: 'africa' }],
   styles: [{ id: 'desert-blues', name: 'desert-blues' }, { id: 'rai', name: 'rai' }],
+  articles: [
+    { id: 'sam-lee-clanek', name: 'Sam Lee', author: 'UNI', source: 'https://example.com/sl', bands: ['kora-man'], text: 'v1.a.b.c', body: 'Folkový zpěvák přes Romy.' },
+    { id: 'chava', name: 'Chava Alberstein', source: 'https://example.com/ch', text: 'v1.a.b.c', body: 'Rozhovor z pouště.' },
+  ],
   instruments: [{ id: 'guitar', name: 'guitar' }, { id: 'kora', name: 'kora', icon: '🪕' }],
 };

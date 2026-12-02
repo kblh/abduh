@@ -50,7 +50,7 @@
 .tile-main { grid-column: 1 / -1; background: var(--surface); border-color: var(--line-strong); }
 .tile-main .tile-n { font-size: 44px; }
 @media (min-width: 480px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
-@media (min-width: 900px) { .tiles { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); } .tile-main { grid-column: auto; background: var(--bg); } .tile-main .tile-n { font-size: 38px; } }
+@media (min-width: 900px) { .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } .tile-main { grid-column: auto; background: var(--bg); } .tile-main .tile-n { font-size: 38px; } }
 .tile { display: flex; flex-direction: column; gap: 2px; padding: 14px; min-width: 0; background: var(--bg); border: 2px solid var(--line); text-decoration: none; }
 .tile-n { font: 400 30px/1.1 var(--font-display); letter-spacing: -.02em; }
 .tile-l { display: flex; align-items: center; gap: 6px; font: 700 11px var(--font-body); letter-spacing: .12em; text-transform: uppercase; }
@@ -186,3 +186,11 @@ a.map-label:hover .map-label-text, a.map-label:focus-visible .map-label-text { f
 .map-btn:hover { background: var(--ink); color: var(--inverse); }
 .map-empty { padding: 40px var(--gutter); }
 @media (prefers-reduced-motion: reduce) { .map-circle, .map-label-bg { transition: none; } }
+
+/* články */
+.article-list { display: flex; flex-direction: column; }
+.article-row { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-bottom: 2px solid var(--line-med); text-decoration: none; color: var(--ink); }
+.article-row .row-title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; white-space: normal; font: 700 17px/1.25 var(--font-body); }
+.article-row small { color: var(--ink-soft); }
+.article-lock { min-height: 120px; }
+.article-detail .chips { margin: 16px 0; }

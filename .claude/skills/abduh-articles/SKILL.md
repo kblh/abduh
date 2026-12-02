@@ -1,0 +1,28 @@
+---
+name: abduh-articles
+description: Zařadí články z Obsidian Web Clipperu (abduh-data/Clippings/) do sbírky Abduh – doplní kapely, země, styly a tagy, napíše veřejné shrnutí a zašifruje plný text. Použij na „zařaď články", „zpracuj Clippings", „/abduh-articles".
+---
+
+# abduh-articles
+
+Zpracuje složku `abduh-data/Clippings/` (články uložené Obsidian Web Clipperem) a zařadí je jako entity `article`. Nic necommituj. Soubory nikdy nepiš ručně, jen přes `scripts/add-article.js`.
+
+**Plný text je cizí autorské dílo a repo je veřejné.** Skript text zašifruje (klíč z gesta v `.env`) a čitelný originál uloží do gitignorované složky `abduh-data/articles-text/`. Nikdy nevypisuj, necommituj ani nevkládej do shrnutí delší citace z textu a nikdy neukazuj gesto (`ABDUH_ARTICLE_KEY`).
+
+## Postup
+
+1. **Předpoklady:** existuje `.env` s `ABDUH_ARTICLE_KEY` (vzor `.env.example`). Chybí-li, zastav a řekni to uživateli (gesto si vybírá on, nevymýšlej ho).
+2. **Seznam:** `ls abduh-data/Clippings/*.md`. Prázdná složka = hotovo.
+3. **U každého článku** (čti clipping `parseClipping`, nebo přímo soubor):
+   - **Kapely:** najdi v textu jména kapel/umělců a porovnej s `ls abduh-data/bands` (bez diakritiky, velikosti písmen). Zařaď jen ty, které ve sbírce jsou. Neexistující vypiš uživateli (neměj je v `bands`), nezakládej je.
+   - **Země, styly, tagy:** jen z existujících (`ls abduh-data/countries abduh-data/styles abduh-data/tags`). Nápověda: rubriky článku (řádek „Rubriky"), země zařazených kapel. Co nenajdeš, vynech.
+   - **Shrnutí (povinné, veřejné):** 2–4 věty česky, vlastními slovy, bez citací a bez spoilerů celého textu.
+4. **Zařaď:**
+   ```
+   node scripts/add-article.js <<'JSON'
+   {"clipping":"Sam Lee.md","summary":"Krátké shrnutí česky.","bands":["sam-lee"],"countries":["uk"],"styles":[],"tags":[]}
+   JSON
+   ```
+   Vypíše `{id, created}`. Duplicitní zdroj (`source`) skript odmítne a clipping nechá. Skript odebere tag `clippings`, vloží zašifrovaný text do `abduh-data/articles/<id>.md` a čitelný originál přesune do `abduh-data/articles-text/<id>.md`.
+5. **Ověř:** `npm run build` (bez chyby), `git status` nesmí ukazovat `Clippings/`, `articles-text/` ani `.env`; `grep` věty z článku v `public/data.json` nesmí nic najít.
+6. **Shrň:** co bylo zařazeno (ID, vazby), které kapely se nenašly, co se přeskočilo.

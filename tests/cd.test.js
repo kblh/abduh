@@ -51,7 +51,7 @@ test('findOrphanImages lists unreferenced files', () => {
 
 test('buildData puts cds after bands and prefixes image with img/', () => {
   const data = buildData([...base, cd({ image: 'cds/a.avif' })]);
-  assert.deepEqual(Object.keys(data), ['bands', 'cds', 'shelves', 'countries', 'styles', 'instruments', 'tags']);
+  assert.deepEqual(Object.keys(data), ['bands', 'cds', 'shelves', 'countries', 'styles', 'instruments', 'tags', 'articles']);
   assert.equal(data.cds[0].image, 'img/cds/a.avif');
 });
 
@@ -85,5 +85,5 @@ test('band tags refer to tag entities', () => {
 test('buildData has a tags group after instruments', () => {
   const data = buildData([{ type: 'tag', id: 'woman', fields: { name: 'woman' }, body: '' }]);
   assert.equal(data.tags[0].id, 'woman');
-  assert.equal(Object.keys(data).at(-1), 'tags');
+  assert.equal(Object.keys(data).at(-2), 'tags');
 });

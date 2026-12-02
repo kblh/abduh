@@ -8,7 +8,7 @@ import { bigSearchField } from './search.js';
 const TIPS = ['kora', 'cuba', 'rai', 'žena'];
 
 export function render({ store, setQuery, today }) {
-  const tiles = [['bands', 'kapel', '#/bands'], ['countries', 'zemí', '#/countries'], ['styles', 'stylů', '#/styles'], ['instruments', 'nástrojů', '#/instruments'], ['cds', 'cédéček', '#/cds'], ['shelves', 'poliček', '#/shelves'], ['tags', 'tagů', '#/tags']];
+  const tiles = [['bands', 'kapel', '#/bands'], ['countries', 'zemí', '#/countries'], ['styles', 'stylů', '#/styles'], ['instruments', 'nástrojů', '#/instruments'], ['cds', 'cédéček', '#/cds'], ['shelves', 'poliček', '#/shelves'], ['tags', 'tagů', '#/tags'], ['articles', 'článků', '#/articles']];
 
   const discover = h('div', { class: 'discover' });
   const roll = () => {

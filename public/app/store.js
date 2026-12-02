@@ -6,7 +6,7 @@ export async function loadData(url) {
   return res.json();
 }
 
-const GROUPS = ['bands', 'cds', 'styles', 'instruments', 'countries', 'shelves', 'tags'];
+const GROUPS = ['bands', 'cds', 'styles', 'instruments', 'countries', 'shelves', 'tags', 'articles'];
 const byName = (a, b) => {
   const x = normalize(a.name), y = normalize(b.name);
   return x < y ? -1 : x > y ? 1 : 0;
@@ -42,6 +42,7 @@ export function buildStore(data) {
     bandsByInstrument: groupBy(sortedBands, 'instruments'),
     bandsByTag: groupBy(sortedBands, 'tags'),
     cdsByBand,
+    articlesByBand: groupBy([...(data.articles ?? [])].sort(byName), 'bands'),
     shelvesOf,
     continentOf: (countryId) => byId.countries.get(countryId)?.continent ?? '',
   };

@@ -1,6 +1,6 @@
 import { normalize } from './text.js';
 
-const GROUPS = ['bands', 'cds', 'styles', 'instruments', 'countries', 'shelves', 'tags'];
+const GROUPS = ['bands', 'cds', 'styles', 'instruments', 'countries', 'shelves', 'tags', 'articles'];
 const TAG_ALIASES = { woman: ['woman', 'zena'] };
 
 export function buildIndex(store) {
@@ -15,7 +15,8 @@ export function buildIndex(store) {
         for (const i of e.instruments ?? []) via.push({ reason: 'instrument', norm: normalize(byId.instruments.get(i)?.name) });
         for (const t of e.tags ?? []) for (const a of [normalize(byId.tags.get(t)?.name ?? t), ...(TAG_ALIASES[t] ?? [])]) via.push({ reason: 'tag', norm: a });
       }
-      return { id: e.id, norm: normalize(e.name), via: via.filter((v) => v.norm) };
+      const norm = g === 'articles' ? normalize([e.name, e.author, e.body].filter(Boolean).join(' ')) : normalize(e.name);
+      return { id: e.id, norm, via: via.filter((v) => v.norm) };
     });
   }
   return index;

@@ -1,5 +1,5 @@
 import { h } from '../ui/dom.js';
-import { bandRow, cdCard, chip, mapLink, countryLinks, initials, linkButtons, placeholderCard, prose, sectionTitle } from '../ui/components.js';
+import { articleRow, bandRow, cdCard, chip, mapLink, countryLinks, initials, linkButtons, placeholderCard, prose, sectionTitle } from '../ui/components.js';
 import { prettyStyle, stripWikilinks } from '../text.js';
 import { CONTINENTS } from '../labels.js';
 
@@ -43,6 +43,7 @@ export function render({ store, params, today }) {
   const style0 = band.styles?.[0];
   const similar = style0 ? (store.bandsByStyle.get(style0) ?? []).filter((b) => b.id !== band.id).slice(0, 3) : [];
   const shelves = store.shelvesOf('band', band.id);
+  const articles = store.articlesByBand.get(band.id) ?? [];
   const bio = prose(band.body, store);
   const members = band.members?.length ? h('aside', { class: 'members' }, sectionTitle('Členové'), h('ul', null, band.members.map((m) => h('li', null, typeof m === 'string' ? m : h('a', { href: `#/bands/${encodeURIComponent(m.id)}` }, m.name))))) : null;
 
@@ -61,6 +62,7 @@ export function render({ store, params, today }) {
       h('div', null, sectionTitle('Diskografie', `${cds.length} CD`, 'cds'),
         cds.length ? h('div', { class: 'cd-grid' }, cds.map((c) => cdCard(store, c))) : h('p', { class: 'hand-note' }, 'zatím žádné cédéčko')),
       sideBox),
+    articles.length ? h('div', null, sectionTitle('Články', articles.length, 'articles'), h('div', { class: 'article-list' }, articles.map((a) => articleRow(store, a, { today })))) : null,
     similar.length ? h('div', null, sectionTitle(`Taky ${prettyStyle(store.byId.styles.get(style0)?.name ?? style0)}`), similar.map((b) => bandRow(store, b, { today }))) : null,
     shelves.length ? h('div', null, sectionTitle('Na poličkách'), h('div', { class: 'chips' }, shelves.map((s) => chip(s.name, `#/shelves/${encodeURIComponent(s.id)}`, 'instrument')))) : null);
 }

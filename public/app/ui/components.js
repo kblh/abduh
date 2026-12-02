@@ -1,6 +1,6 @@
 import { icon } from './icons.js';
 import { h } from './dom.js';
-import { prettyStyle } from '../text.js';
+import { prettyStyle, articleMeta } from '../text.js';
 import { isNew } from '../store.js';
 import { buildHash } from '../router.js';
 
@@ -32,6 +32,13 @@ export const linkButtons = (links = []) =>
 
 export function sectionTitle(text, count, iconKey) {
   return h('h2', { class: 'section-title' }, h('span', null, iconKey ? icon(iconKey) : null, text), count != null ? h('small', null, count) : null);
+}
+
+export function articleRow(store, a, { today = new Date() } = {}) {
+  const meta = articleMeta(a);
+  return h('a', { class: 'article-row', href: `#/articles/${encodeURIComponent(a.id)}` },
+    h('span', { class: 'row-title' }, a.name, isNew(a, today) ? h('span', { class: 'stamp-new' }, 'NOVÉ') : null),
+    meta ? h('small', null, meta) : null);
 }
 
 export function emptyState(title, text, cta) {

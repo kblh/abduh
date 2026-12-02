@@ -11,6 +11,7 @@ export const TAB_ICONS = {
   instruments: ICON('<path d="M3 5h18v14H3zM8 12v7M12 5v14M16 12v7"/>'),
   cds: ICON('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/>'),
   tags: ICON('<path d="M3 3h9l9 9-9 9-9-9zM8 8h.01"/>'),
+  articles: ICON('<path d="M5 3h11l3 3v15H5zM8 9h8M8 13h8M8 17h5"/>'),
   countries: ICON('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18"/>'),
 };
 
