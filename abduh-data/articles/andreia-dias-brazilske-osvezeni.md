@@ -1,0 +1,19 @@
+---
+name: Andreia Dias - brazilské osvěžení
+aliases:
+  - Andreia Dias - brazilské osvěžení
+bands:
+  - "[[andreia-dias]]"
+  - "[[iara-renno]]"
+countries:
+  - "[[brasil]]"
+styles:
+  - "[[mpb]]"
+tags:
+  - "[[woman]]"
+source: https://www.mlog.cz/#Andreia%20Dias%20-%20brazilsk%C3%A9%20osv%C4%9B%C5%BEen%C3%AD
+author: mlog
+text: v1.DZfrD2AY3h4rgK11jo6auQ.2xhiiICG9ypmyPJ9.X8IkUgSqHsP3l0tmRyiOXQmwexCdOE9PWqPZq4yqGTVaOfwlXrO4Cossq1NvlQcHeOOKbCSMthtTcqpuLAPmGMygNE0SgVknIRtEB7y_UcdBraaIyfCH1nd7YcMTuTx2lHboLulnQDDnZ4S7FuQM-wLYBFY2m7apVLS37B2b2ksH3lUphjcD6aGwK_C8cY6ThqBQNYL1B5E7fVlJrTI_d-XxdrDuG_VQRfeI5PWIUC17NzMylKcs_pIJqifeCgQGICH1nsruGq0vEe-wdEc8IdY7D3FDgDQumvwfTom8MbZ72SahoyRFO6qO0VvY2aJiz2mFddzGXQP9waFj7f_GC2DVKZ3BLGuqbH4cXtnzLI8yZIFVB2b9SIJKc2T_FdoGxI_NJfCnGNTSKgw18Ksm9IoSzp_qDmpfeVExDi4ZJVFDmbnlqf7EHBUjTo8oWkRtIdXlgywdO-Yiig5IIsi3j53J8xiJNEKi5q9RT3QHdevtRhhOL-PmQivpf9C6A4qSWsEgDm-lq9_znoeM7lMqGD2Ua0FWIDmsTb_0tE9JqNicrGgvIq8g5b0c13o_tIUNWxBGU4TkAqI4K0nfxqpyEahEL9xpp18W_zoYPY-AA44DKoPgB3Wo-YuH7SLDQkcxI0R9groV13blHigIXCuuQOeJnP6xE_fmUxnKy7X9W4CIjRJofnd7H97Fo2vLj81HWr9d_EJDz3zsbgMwllgfpBoYjbvp4Qp99Zxlo0nxrRqnMFEwxyG-jgdI35jCDSSASjkvKXrtKO2Ago-ijSsTAoFXvpoHJXccrIjWwQ1flZOhnga-mL8GWHFUZsTFLFWzl7eZMQaSY4nyy1IPGcoTyDDZNqC_KuGYb1sxhkNfLdWXQjxgI5ZW1EcqfSSQgdiK-rkjt3zXiSeGkXtyGgfn0PhxVKxWVCSHz3DQSeu51r3m-gQGJl72ceO-JExYJ4Afj6ejr-NRskkFztixAyGMh-Xxl7jv1eAtMuF519CElW0btr3PM-VTOmOFv1-yWkvdasY_kcqe5ad-V4XNylkhvK-oxwiDjLO4RVxqUsEcNvYtxDffjJlyAVc1AvJ2-CUpJKtuc6QOVpQrxM5iLVkrjCsSXrXK5bafPOFQ9D6H1KPPhRgNTcpNuHGBoUa1wSo40LI828HwZ_VmURwyLFXttOWRR53JECfEQvuTg6S7UuX0sx_xAfmOMGSl6Uq9fTmspiL-mtVZx6XooTSuzyoRFyaFqD_4lohNOXN3HuaaDD5710WaxzO8O7MKqkMy8IlBue7r9E4Eyt-5QTUMZ8kf9erNS9yKBqaRkIeLozuoVLnRDXq0nhB9ETJLstRFBqwbTl5yUCZxXa0buFua0bUzZY7zH86wwKMp1c5ssy0RVmN4t3OGuBtyZZ1angPG7h5ZZ35NPaFxcF35fvjWPAtI8z_SC7g2xwGyjj2H9VJAmaN2-416hwxLXwuK19tQ6l7EjzAJNq3RhKTnnJ_B4EOXq5bLr3asgNkN9swsikz25xuF_POu-f1S3B66SxUv5ZMW1fC9WTN46GRXLNsuxLS92_57oxNZDA
+---
+
+Brazilská zpěvačka vydala první sólové album Vol. 1, které autor chválí pro pohodové a melodické písně a osvěžující zvuk kapely. Brazilský Rolling Stone mu předpověděl zářivou budoucnost brazilské hudby. Na dvou skladbách se podílela Iara Rennó z její bývalé skupiny.

@@ -1,0 +1,21 @@
+---
+name: Nomada - naděje maďarské cikánské muziky?
+aliases:
+  - Nomada - naděje maďarské cikánské muziky?
+bands:
+  - "[[nomada]]"
+  - "[[ando-drom]]"
+  - "[[gipsy-kings]]"
+  - "[[kalyi-jag]]"
+  - "[[mitsoura]]"
+  - "[[romano-drom]]"
+countries:
+  - "[[hungary]]"
+styles:
+  - "[[gipsy]]"
+source: https://www.mlog.cz/#Nomada%20-%20nad%C4%9Bje%20ma%C4%8Farsk%C3%A9%20cik%C3%A1nsk%C3%A9%20muziky
+author: mlog
+text: v1.O88IXfstQjFkQc7ZugRWgg.z9POaRW2-UfAi5Au.qP3_HVzNK_qWFPwJEcwbPMO8AKmgs1ogEmB5H3DqNV65symjjJUi3ONrykEygoGNtUEY3LvsPrHWrs0Kx8DiTOluV0yZvxrqffP8NvRpRbvj7TNJeWaMB-mcu3_w1k5c1fqqnaLl-J44tKN82gE_-kavG9_rAkx8rWlhGRIgSgOhUcKia8Ij-VyVZIjgbtJ__E7rKRNr7tPX4Ff9PZvo7XoN1Za2Mt_nufRD10Yu-2RhBqVn7uXNNBlFoGwjzvhNzXISItbnBzdl-B64Ibv1WjkkmyckUGbLMO96Wx_R34SoIiA5u7dScAbZyovjS_5_8HHmjOlAVQ1R06GsoW7koFTMlh8oJhUxn0JgXa6QV8Gn8bcy1ghqqOiUWS7VY-qaLvFhWq5jtChJFx7NuAAVSNoFWdFc-zjnn_LmcXqfwZiAY8_HsMKB93UjYk9_E8zh7MQTSg5IWVDM05FvWEetHwCVJI4nxulEXQPock4uC4EgYFdw1Ev0DmE2JHPn-HXXrFi_flNSDaL5ul3WB53dsQqPjfPt_iP732VAyTHa0jNF9geF6q31TR8DCt8LO2MKYaNIa3TFiC0DE5Ut-_TyzuLBfBaOFaL2zb_hcu879wRsu3RMC6NvI2ki8KDMi8y9jLxM0zjZ-LwhdxU06SK8LwtB6pVIdMIEoAoLmM0G-hFLTZm6J6anbcCJdf5nYhJsxKjpYPpqTNMNeUrm7dR4PRkLZGJkVMsd2_bWDlar6mb0OIN3hKoBjgLCEHcw6wLqbBmhjFlO8yh7dffWbrx50O1br5FmOoBMX99KjZsTnoHBiaUxuKp9nnL2_mYJeMZt-GlgzXWl5LvUsC68Mg_7YuOdHomHMWwf2nlyeAwurZPQQN43xbrlJtk35-NowmbXqxvYskOvDTVLhoeQ5ytY78-R7g0c-PPOdsoqTHkmjnc_sm7vLr282AyG51AXspr5_vECTFw24s6J_wANDCTuXzuivQjw8MgjNZNS3Q914kokpILOY_yGE03pbxvfltXtAPz5mCak2JBS-Cp21GVps3R9wmR4YJBCIXF3XdsmTUVvYzunhoNcrfFyjj9bQFaYvMX98aXUquzCzs5NXgSx_cSPH22CxTFlkUCVPyUdvm20cJty_qlqSXTrmDTvkyymgKnfEHS-G-51Uzhuo6kSAWERMVC6Cxj7H3riBXtmvOJhNx3Q7DEkdkwkYo2VGy7je9YrUtvsHpKtaxlJHNesfL0PfXuw8t-r_BT6LzPCBQGO0ksLzoHo5Y4mN1j5yR-zSPNDOK3pzxwk8TqyxCquagjNVkjXHrA22a_d_XVSnU7CVOUiR3i64yAoaxlR0EC1lDkWKf8lEHgkOcy-6wWK6oNFr8IPvYb8qBSE5pPjKqX6CwP3SzZrTsc-KsFHgIaNtyJps_AerOr12sJQSMvBtsC8xgcTxT4EouVWktHWOisqvkew0hbvIHUVbfmxmuLMoh8eGMp1g_0VXHBnvF6sBXYKuI7Wv84iToejHRRx9euUFEKgwAm2MsV-wRyC8KTvH9xSnTxVm5ev_2my16-V4ydwMhg5wPA-sjAjsbAr4pkJ6aGWRD52j-X1T1L0cW5wXhe0jMPL-RLPnGPRPMEdBGsMExENzHfz44qIVIlc7SSxNuD8U8Bm1_6vp105i7MQvgGGk0KADEpz78s3RoMKIQMbZOirrqbxwazb9p7-8shDXXrgAS9dcKCfLdXDTA4DH1jOzJBn_sKt8En6fUjaaw65fsSyacuzkmdh3lSNSi-6Jk7e1htzqcBCL_54VF9Se7VBWwBrK-vgt9wKqunAchZVVjZpcx2n-Pj_yIhJgJlZDSkyUNrQUwOvovWiEXatQxqgwDSMkdn39HulOHzpnD71K73jQQ4uZwjOSQMD0d5CGlxqmc-QVi1hY7Kgnh2-fFHqTE6Y
+---
+
+Text o mladé maďarské kapele Nomada, kterou v roce 2003 založil kytarista a zpěvák Gusztáv Balogh. Autor v ní vidí naději pro maďarskou romskou hudbu a zmiňuje známé spoluhráče, s nimiž Balogh vystupoval.

@@ -1,0 +1,17 @@
+---
+name: Attwenger - alpský punk
+aliases:
+  - Attwenger - alpský punk
+bands:
+  - "[[attwenger]]"
+countries:
+  - "[[austria]]"
+styles:
+  - "[[folk]]"
+  - "[[rock]]"
+source: https://www.mlog.cz/#Attwenger%20-%20alpsk%C3%BD%20punk
+author: mlog
+text: v1.t1EqRSjPyRP9Opujwo8F4Q.Rd4Hb8V0xwjIIsIb.86-9kInH4D_XADeW_WvYZEyr5_IMtJFaCmqgKn-OtuovRSNwU_4QIJZYhg_AkM__Z7iiz58zvVKQcTlpIEsjZ3_Y2hwnv7RNTiRKw98QxYuMbUAJjxnTuXhXF0FgDdKSikV2I8qFHqFisByXKahbIT3OO5saCQ7hpcyRfz_gQzNt31vp8CZFZHkRTkjsJGmVQ4olMWzJi5pcSsGMYliTv-i_dg0q-ts7yxcq9Yq6xp971gT2i2rgGAUP1qgilTRCCG7DTTs1pSCIMRhF2_U75OXxQnlB5AKCAvYMSDzgllBOLZjsilw3wDJQZ1iL-M9MtJBk231cd2-ul7JygYgtoG9XAbhVNNbbOk0SmGgg4H4WexoxtplQweVKlUUg4C_6uWyZ4KWOF5jpWj_cvKbkkecb1Q5gwhA_C74QtPCVTGJslJXL1iZoCaqZkFSBqWZ00_U9zu4Rjki-ZpW5v2hgD69404He1zIQb5qYTbFb_g9j96htGuTohV16QKa4j1DmpPJEyhSp-03Rwwm02pO9nt5j8Sg_EgpLR_3a1TwF0Uh77OwXMRSFzMuEwZCYWqqA0_kTmuQsusKeH026E0V2qPzCDGHGovxpmzdB8yHiL-0ysFyxLjMYlG-LYsXS9K90LEqu9KSsaPkUjtfmQMVrOmwtQg2j35G03wrzjp2jcKwe9PTPMxgVAa3iqyfG26P9z0vjKgwKyeU5C98qPvEMLgehXRS4roM5B7a1RTdHGIeGZBQMg1rXFFT9DlslLU1-K2_8IIliYgbNMKBobaH_ZkFC-JQrJDV6n6SsiaJzBymSUN5Wv5zjBpkkzDvrPGd5Kd-eC3JZexULpw-qpgF4_GntukOhzB-VW5YLxwq6hfWR0wL0OsAHi50AeQGcym0PHt7ppWHEnwfUi40d1Ja8TMHMF26jW2Xip--ShOtBGBuO3M1u5LQdjBSqnTqqiBF3OUi5ml9lp0MQxorcvC2-nA2R4OJuBj-l6XptI1P9Dc1Xb3pdEg0erzgk86cdscO57tSuy_-S18V-e58Iq_rvkROVN93WrAw-NGMjkcyUATSmJqhUWJTIKyVpTq8TIJMhABf18Ro_SJ-Qx3risXQAhOXFnOIHpD5qFch1ybCVS4LYRUoI0m0iGFLAl0c-M_D-f46g57VVLZELiNeP8FUm_iemoCZ-PbuBpJJzrwCAdbRcNXawZNeOAwC0sQnOJ1oKrfxT52yc3QKgKJUaha78LzIoAu2QAyHdTiHqxk-Zh6twFEnGVRjg5BfZAUVMNKDWAjG0bt36kYaxE6GALoXLdNocPh5YEFG2XqmSPBTj
+---
+
+Rakouské duo bubeníka a harmonikáře vychází z lidové hudby, hip-hopu a punku a nazývá svůj styl alpský punk. Autor oceňuje zejména jejich texty v hornorakouském dialektu s hříčkami založenými na podobnosti s angličtinou. Přiznává, že ho hudba překvapila.

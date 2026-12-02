@@ -1,0 +1,20 @@
+---
+name: Tinariwen - o krok napřed
+aliases:
+  - Tinariwen - o krok napřed
+bands:
+  - "[[tinariwen]]"
+  - "[[tamikrest]]"
+  - "[[terakaft]]"
+  - "[[lo-jo]]"
+countries:
+  - "[[mali]]"
+styles:
+  - "[[tuareg]]"
+  - "[[blues]]"
+source: https://www.mlog.cz/#Tinariwen%20-%20o%20krok%20nap%C5%99ed
+author: mlog
+text: v1.1uR15LdaQ2qKXqjaI3UeYQ.rs0aWqYXn1IPvk75.vBnF8B4zunIHYmqAvTg4YAMFIvPPH95ypSuupOrCa3-DLDPr-LpuJGnAHuSsQ7AWyuBoYe0vUSNn-AmP09XhsIDxX3LN80oWkU1U345Fy0Ndnyog9w2IXHygcqEhEyynJUBaO4tO3tDCJFfLjASmvkamJSeli_7DP71auAoK5cYdvVkmMLu_qvymdDRpUkJynVWqv2hjxNK4U4IXVNe4od5MSR7u40SzkNTXcM0WMTaJSiHJjQHXHidHBQHPAalxpHmmjsExbQI9OV4aUIy97N6BD1OfcRuElNOatHTRYFx_IllaQbpjcYWw7tae3vRqTVgCQvPZbbi14ssMq-Vy9yMtiWGYrQdAGogfgY0GpdlVaa1HvFim_Vktnd9SeeX8nVmlUsPViFKioQq-EvGnsxbqrEaMxbfQl21YMp8qMkEmf7RVxEG2w9hl2Emrr4kM9vA9AibYKlBP46wxYjAjLfYG8K0sVVq2NKofBV5uPPHWf8VBqxyy6p5u0o8SEaqxeS4cGykpUBUMOiNcnJXNllkywQI6TMh3mdFCKn84628p1d5RrZnDgj-T2nersR4U5olaUgDJtrXmsnNfW2wO2RBUjdDk5Xak5uLmz2SoEHIyPE3XG0ccg8jZ_UYlJyGi_7IwQspvlxMzwTN2uI-g-wQOyja0Gthc2DxsihkIFTzU2clXFx3bz20AY-1EeNQMYS68kvCnkA5wWqFr4gii3lr3jCLqKHIjl-GHMeqIFzD4IKs2Mbz55AP-XE4yvs3sjd21nXPA_wcI6QubWc5GidA6aFNq9jgLKLnOG-4KlG25An1kezevBKQVcN9TCp_6l41khQknTfoNtEd46j9-H4Gn8UdOrDkGroPu6ctfuyL96siuqpCdjNMU9OdJYQ4jbLzLf7fMkKAsSNTIEuAwnQ_zbscDUcgk2SIyzp8XlJbI_zsSsQDT5LiNhuLEwnYL74pQJxS0MjGgseVbw_azvsFmj8OKDxsKI_wNR0p-4gvRXdLpdz1sikz2_JCdQMAKnJiiZJLBSWi-xLatGfrhmE6IAFOVZkJqeBok723P20pVwSjfxrniOqIJpjj4GK3pqvmmmD2GZcgzjKNL3SeouBUeqI7-I_o1BNo7DbUNU_QVNEhWUsUcX7hqoTQaLaKSxTcIOPz-QzfxRXKcoYiCSh4UUeWQ-mHZ0SWRg1jYeUzv9BpWMGz_ayqR6kq_KXsN17emynVs0L6zaCkaypnWhOcAQRmi6O7K9TNtO4idSwb6N3iAH7oTGNEbPEg_7vWJZ74uiSZ1INanVx8RfIbeZdwwD6FbnHBw16CMyw2FEaHZszgJj9AH97JGXQapg1a0wrf2b5HBaGyYpcnDsiId5Q8V1PdezG0a4SNzJRZwo46sDxVYZJ9kMN2LZOdR9ArP8yOjUDASZKX84CRcu4e6plZZVqSXemMYl-DZAQnm4rjdd4zGx0G_nGElxMFSS13q_U7vQxS4SeCzPwMg_I4-V_AiXOZgdaRz0uyh_do9iIChLnWvg8UXZ2gtPtxjLr6Yd-kEehITH9pcUYJtQubKim0dPI-xV-pQeXkfu0mnQaK3uDhppI-vihE4iUs055ejNr0X4hvoPjbJuRLdmdIC3lfKL8L77zGZH44vt-GVwsq06qamWfv5FwnlYA
+---
+
+Tuaregští Tinariwen se na albu Tassili vrátili ke kořenům a místo elektrických kytar použili akustické nástroje a hosty. Autor je staví před podobné kapely Tamikrest a Terakaft a zmiňuje Lo'Jo, které je objevilo pro světová pódia.

@@ -1,0 +1,14 @@
+---
+name: Takhle se dělá obsah! Chudák Juana Molina
+aliases:
+  - Takhle se dělá obsah! Chudák Juana Molina
+bands:
+  - "[[juana-molina]]"
+countries:
+  - "[[argentina]]"
+source: https://www.mlog.cz/#Takhle%20se%20d%C4%9Bl%C3%A1%20obsah%21%20Chud%C3%A1k%20Juana%20Molina
+author: mlog
+text: v1._y5VwFRLN2yM554dbZDHeg.t2RD2X6tPiLiAyEt.sa6lD255dMPo5SEeh9Z2cbClriUcUYK8NTSMhS1dsYDCwKf173MzMMaM738H3x5FX2X60ZvfxRFdCwn9P0cH6EwzKN0AOQ3TZ3B26ndssHMA_DzCFQjldm0UrjqAt6DnmXtgFUlpI-RctItKXMejguYifd1jnBaqfzMidw4Mq0GO505C-s_Z2LnqeT65FfnLy_BGSdWdRR21FTJyMoT0kugB-mosxHea4MC9-HxzFJ0D0Qi7xbyV_FEimCKEhWF5Izr6ZsNvDii8DzLWWl0OSjvjNkQh8Zpn6idaBnPIt-MipTQq_SzoUOG0yLynPenBnIZUwIeUvUGmIozKL_YXuR0lYyn32hLKBuupSlmih25m5InFolCsN4aRUbGhC70yGe9yzqMXDx56JIHtvtyjLK5oEqSjp7w6RNbAtN_G8uUfoOyX2PCN5a-mLke-r2fYvSvQv5uH0Bw5ALLyv80gYDyO6jKWuYIGgUF8-IQj1XbhpgH-tSEDpx-7VA9K2kqG2u8PQXb6ZPbyyX5Ss507LuH75eduUbUY427MGWpUfxlbXkBFX49h4gpBgcyerd6PUGTtNskSIe5yC1RkTbOiJE6JE8ghdhytqDAKU4SQrdh1MY9mXcGe0XQ-qOhnRGPp63x2yC9DtcmWeggKr5dW4q5metHhvj-guqvvCyaYJszzunH2RZFjgHWewdo0vvUybIjzNXoFwoSxQb5RdqPl2ZdPjRzKm402KOilsshdY-LEWgoaurh1vA5-FU2QzIRN3eFTAYhwUi3ncjdBR8sY4S4p7K4Za32NAXo3KMzvUh0N1UmWZPKub5eaKtnu5vkBlqfmyQEyrB1N5QFU2WG9X2zbSyPUuQniIh-kJy07GszftZmPVkSZ5SGajmIJ4IVCWjEo7ApGHg
+---
+
+Autor zjistil, že text o argentinské zpěvačce Juaně Molině na jednom českém portálu je okopírovaný z jeho staršího článku a zbytku strojově přeloženého z Last.fm. Poznámka vznikla před jejím koncertem v Praze.

@@ -1,0 +1,21 @@
+---
+name: Erika & Emigrante - cikánský bigbeat
+aliases:
+  - Erika & Emigrante - cikánský bigbeat
+bands:
+  - "[[erika-emigrante]]"
+  - "[[mitsoura]]"
+countries:
+  - "[[france]]"
+  - "[[hungary]]"
+styles:
+  - "[[gipsy]]"
+  - "[[rock]]"
+tags:
+  - "[[woman]]"
+source: https://www.mlog.cz/#Erika%20%26%20Emigrante%20-%20cik%C3%A1nsk%C3%BD%20bigbeat
+author: mlog
+text: v1.ynDsaMjgBZLtE1ccBBeZaw.gM7nUc8_nqH0lrvb.NmBzQQJ2KvKud4NBoDkn9bfoL8S9HGl9AmlVD2lsLKFjGN41wYlbha5w_wWjusS1SRGYky1WLh7TaXnPcAnydzizORr3oD4Rz2ANLjjRUj_6AcbI74li85thzkHA0wrdc6nhbGcQVAf_-PdAmFHTvbx3pMsWKu1JBgO-S5P68oPRJ-LgRZxmoYbSQjDBdd6YHuiQDPVz1esXuG3R_MOeem-dKUs-TY2DXa4RzetdJtlfZ0AeED9fweaRSwiH3tB2ig_hDHaKiesbuDgJjXnSOsz7_T0EZwz5FgqDAKbvSFPlP1xgRVO78RLE-60tGoQFzxFFjrj6KIKNOPlfGCQunwHdq2FKpdLuMCgpkTiW4tOq9_w0RDZ0fYPIIBy0PgrvQqwR30IFWkyDJX8DcSRSsyrGNDbvTU-FGlDcQg_VGE-fLbL9Ye88IjpuTVJAQIDm8KGC_rWFM-Xin6MLhFk4YDGNBBlc0sUiPo4IJTrmWcQgsCG00Pja4fbNnrC1H6q1AV84iW1UfA23WHf5lWddlLBiO9x60ikSmH_cONFPp5tnTRabYwP7NdpZvahSfcscKS46RX3z72UJebJmvjMcAwuPdXkHSiQsIraUG0sudjkPtkSxvQ1is2n1a9ScBybcMOz_Wd1-GstxM8CE6m335tIy9gwR-PqKxna8-V4KDrIyHpH8FlHo5mxXp-qUHYVSx4nHR96KpzBL-b1JXUecHGTQbQqNKWOxr2B9_99L90F1S-G09qDEwVJexvZvRUhbE15ohsWQ1auS75emI26XIQRW2duohx6YuEtUp75D7MPKUHoUGs_Al93mrien1ob0D2xKYOTK5GGaHzPfa2aXPZv1v7tXaEL0J0KHXoLZ5l4VxAz3VEeZKBo-1JFZ5BlIgLKBzBsXvLkFImFEe4g6ewiqO3SNVGn9CXUfrUAuFnMD19MPrldwQxK6nt5LHANsSO5bEreuxw5fVwGDabuB_RC-iaLT-rmLbJXCq8TrANtPUE4VrGGgTrv8cqnM-8rM3bCqfaCK_3sdYIXgd0fKK12RPdBrRPjbSblLMA2AVOKjH0a7b85aoHRxmUi2gUNoddgcJzKt-d1KW0TEgYmjGJi6RcAXC-UGg_3VSBQY6doU__aURBJeunj1abVqueuGmYeMxVrllyI61j2Ji7tr5YOc32TSEX3auW8a4VLJXzYXXhnGq1Un2HgmH-yHL81X_IXEFQqRhxcXwBGNBcegaWh69ydDzQyjEGmmNPfHWuILmXjLArYsS5x5mnmyAsJQxGCXWjdOKoYcURH51pSQFi5fNtIPG8VJHrtFKqR_I_cT8QQXvyYz4rVyN8DtAZYL-DBEwUYL3fz68J2Gis8vsd0drvs09vsNynCj35AuRsrZ8c1Y06VcrPeKfV4yYutjGjA1tPNYlkquzFPgHPgQbyDwGyE4whe3bChA7BCVgkEoT5o-ugxP6G-IuSBmDIY2LqX6fe_A8S7pUAzBTR7rAoVxdeRozoBsUXutYlVG3FOISUzkLUjyJUIBnOAR4djcI5DR7OAEaj4PdwkTdGH0-2x0kKcvl5RSyZgVadbf8WrVIcmgUbo3jN-HYBGkMaVQ6rMnKnLF1D3cHV-nikO581fWEC4Q6osTNWg7GBDYP3lo3Jzndy375CJLBgmQZjcepx3W6fyAV0vcVg7Ty00J6jv_r-PNXebH5803sl9-Tq8xWxDtp63YUdcEwoD8hN1Yv9SV7DT2KJIJJfg6moWsqfSaHmEBGpgRaWDvF9ZH
+---
+
+Francouzská skupina romské zpěvačky maďarského původu Eriky Serre spojuje cikánskou hudbu s rockem. Autor oceňuje její hlasový rozsah od ostrých poloh po dětsky jemné a nazývá výsledek opravdovým cikánským bigbeatem. Srovnává ji s Mónikou Juházs Miczurou.

@@ -1,0 +1,21 @@
+---
+name: Jorane
+aliases:
+  - Jorane
+bands:
+  - "[[jorane]]"
+  - "[[iva-bittova]]"
+countries:
+  - "[[canada]]"
+  - "[[france]]"
+styles:
+  - "[[rock]]"
+  - "[[folk]]"
+tags:
+  - "[[woman]]"
+source: https://www.mlog.cz/#Jorane
+author: mlog
+text: v1.ecUTM4Er_jw6Wm8D_kGvew.Dw8GLm0mP0hmvNvW.L1eBTP24uzuIcGasqlX8BrBJAXNFAwrmdsHhy_BuzRXkhR3abSdo7C5xqxt-qULZ-7NYzOnYE7pe65jPMQDCBRQkRHrQ4pE1ziVbWK8qJYAhvmE7x53MjwtHkohJQuNnRmh-sHrHzjQf18B92i4NKCz3NHDTXusQM32ziSufiUL6xcv6OFabhjmerCxrfUwA3bn5fb5gaI_VXl8YhuSNSOjAKXaxbGjXaq5vDzE4NNu3AIpPhGIi9mBBwZyQBmxd015tWDjHjGXd6KNtrzwSWwwdit1jAqHkj41_aSHhOwD5MrOJ6jiXxKHdTip-LBY19QDfkWwQjIc49XURWJ1-fyIz5suonSQYjbj0B-x865nzFfH8MvfrMq4MHoYC_O6vKXVEyRHMMZxlUl6-gE8c2k3TNG_wdsF0skJeZGIjXPkZl7XgVyGxkz9UEVAVOcRRNSd2pF-r-KqD_foWUuP6uMSiVydSNWRYbS50fkkwtdscyJtoqDJoaa6nw1wWA4pup3nUPT3R27AUIA25BAQs28x_buGbvSTmNcDcu40WVCYnvjWwQ1vhAkTrMPA57kda8r1iFOFGMXfAPuRdujISFVM0-cI705vbc0tAvoCnGDEQP23p7eVF9_2L0OCjW5khR8K_4u-qcNcOcYXGyQMsYbYec-C9DMvuh3jyvnSlSq9eutBr0Q27POwJ4amh0pebDlCAP3d480B75WkJJZ2BpONHiQBueQ_0rYbYD8m_Dgh2pugCCtzGbcaCEYP5AcVKFOBnksHXSqUPSxqDfajtgXJ2ibZ0B8gMlcyOP-Wmajz4EbvlHmFFcjRLrx9GXsECjxfxf5HJuLT-TZMnyL8JsifgXcjO9mJFspxjGeBAvy4wQYABHMzgDGaqx2V7gt8O0VTmu_9c17OB5oELaVkGwRsbfQhTmojTudoMc55giATrye9owPRBlI1OOEjbAEs3HNGYVTbqdyffU0eXoCdt5w1-0qsaahyJqm-kx_3CJZIscMxKPKy7c2G1gIIDhrfJslQdio9ADsdRaQNwd5JlM8A_s0NZAFqdKqZRQx7C4aU8hQcjKo80jNAU8N135arar69T4T3r6jXxVhyhQy_17RRb4VUEDFIHoQlCnIY1UrI8um_NC2xcHAzKWt9Zsl7yXneGsjZt-xASTUlviPNdrzD4uVuGpBGGA917EXMqNvVMcA6yeFeLww-CnPV7mPRshRxpHK3L5YNgoCALVNgZQGyk2tV041r7Ef8n42X30RO85BrfnAKEdtcQrbu_E-XSLlumGULeUeMVweUy8YgVC4NXOB3-Wow2esMgjrWyQoBy-HH4PZsk3Mq0gLnK2vmNLVmB0I9dM_dRrUPue2GGFKjk5Xfcf_l48uOFO5sBaATcG_sR266G8x8seB31aLvHTa5CdC43gR-mq8Zulg6FauIHx-q4Q_9bCyxrfVKpCI4BNyt_fcdT624pUH3S70qjJI9oIxFSNynafA0-UKHGvUfNNw0Lb17IUZO26KmUSk0_eM9zauw0qXNf
+---
+
+Francouzsko-kanadská violoncellistka a zpěvačka, která začala na cello hrát až v devatenácti. Za tři roky natočila první album. Její hudba míchá alternativní rock, folk, ambient a klasiku a bývá přirovnávána k Kate Bush nebo Björk.

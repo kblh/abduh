@@ -1,0 +1,12 @@
+---
+name: Barbatuques - body music
+aliases:
+  - Barbatuques - body music
+countries:
+  - "[[brasil]]"
+source: https://www.mlog.cz/#Barbatuques%20-%20body%20music
+author: mlog
+text: v1.RwS1SNrCUhoV1HRR8XW5-w.M3xbFungLkTtH88y.Ll4XyZF5eTz-jB7c9c-rKTYeMXpM1sLKU8K4pPX5YjN3fGELi7qHLXoe9gQ2GX-T6mBQH88Jix6qxcjgmScJvXYNBJWZWh7V6F8dNoepRqJr2PuThzSp-dH_899WXEgM1NsqSIfJClTz9QJ2CnMYN6qItB3VSf5fNcXTcHlhSPkSuEyjmmBGOSlb0Tk7uToy-Km5qYezyjjH2q5VQHoYWg1iHvdF5z6fvNkA8THjMtsHhEayEQNPFvJ_nsvn07MNjWEseYFMqNIM9-xG9EslaH3Uq9oWuU8RNHnZlkeVh2bgyMRPQk9jY0meUTqgEWErkz3SpduStvq7-0W382OoTkc4-4mZgLYSEVoRY7lqw2IZz6cS4OTq_QtDW5VNTyvrt2XKZa2Od197rsZJPp41BHcdOEoU21kVW47W6v1uIdSa-sV9e5mfT3aP6FgJh4Bu28dpbZcCmVqCJaNIZPelLYODVO7eco6zNfRHFq_d7Rw14gfqntzzsn86HRZlAX7Z9HEnJ8GzIyAogPd2MhOTOMfGyftejBYJZ0MT9qpNPnTn-bkKKeXJMgsMLPrfLJ06CrrbhwtYyCKWv_K1cdA8Sg1c_eHTRUAQDQlQVc4pYKDNnQjf7ekv2NZZEWPTwm0ClOqpZksANeuKutyavaeg_SjtJI8WKiO0Cc3pQREHgMYf5wFNJAZFArwDz-_mQp-vR8CdmIWGD4Qp83YdU9kDRHHESuwCzGcms3vNdif_qoZTHN0L7de3Mgk7ztC4zbcK8jiqeAsUNQLkpsCSPmUFF0Md9Quajsyt3wmGQslcNrIhvdF238JK
+---
+
+Brazilský soubor Barbatuques vedený Fernandem Barbou používá jako nástroje pouze lidská těla. Autor ho srovnává s projektem Stomp a zmiňuje i využití jeho hudby v počítačové hře.

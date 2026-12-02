@@ -1,0 +1,12 @@
+---
+name: Petr Ostrouchov - rozhovor
+aliases:
+  - Petr Ostrouchov - rozhovor
+countries:
+  - "[[czech]]"
+source: https://www.mlog.cz/#Petr%20Ostrouchov%20-%20rozhovor
+author: mlog
+text: v1.G4rUo797lorENo8IVxLN7Q.Ff4c0_6xUEi9jKg_.huEFgJ2W4h_9ggZZ-BtKKF5tl1nRGW-aM0rNTDRG_ep_GZuWvM5aIrJ6xdxe5w698GWgNiXjl07BOxshB4S5rUjYch3C5_SLhnOwsDXkcPLFqqyHEJflhnAPFLx8qjRlB2r-MsEjqdNY31451eXaZzNv3hRnmFFMjPeTH4CSuZLguK8_N5M7ZTqjdaziWYBC4ahlbKwlYmvtKtrS6IlxilGQeJyd5wVEhtT_oErwIkxdvYrmmOBCIGj1h2i1s-9MXgeDFHeWpr0hd_k4o2525d-rxuXPC2r_ZV4VSwFikNCHhPyOIfKBAzLd2GMcQLszhYsnM2ZJepDmCZB5ijFmM6o05_x6yQWOJc5yBcQ6za4_gFUI1y2YoyQiKTbh1xnnVFNXauVtKVwbTFZ3Q1Jv89PlNZy1rr9iXZd4amUdiGG6eXghA2VqcTaRjgjlxBCzP-6TmYy3LElPRZivF0nvdaVG9yiqFHkwpx6PpsYZwZQud_jLg4g7bXIs4lAiHi_XUCZF6rOvFh1OVRzi_gFTOzKcrYMqYz5_SnoqRoaaI-XP8XDuziT15_pIaplRGCRjZRpLMIgLz99krpz0VvSRRS9ROB0VkheQ_6KxYXqxvNkR5I7_UtOvCu6cFndabHUhcE8v9INX4EZ0LbItdxrDDirTpm0DQGXmSrbR91S0e-Vt1esHIhkDtAginux3B8f10_x2A373MNJ8jdBdYPg01ohmwaz_FQkfme4JTpg77V8jUf4h_qNPDafC6K5-7j1IRMWygT9uPzjp1E1s5-YalHIHRLXyRSP_qVYGLmWrIkV_WC2y9cGntYIYeQ
+---
+
+Rozhovor s hudebníkem a producentem Petrem Ostrouchovem o práci v různých hudebních profesích. Zaměřuje se i na autorské právo, mp3 ukázky na webech kapel a poplatky.

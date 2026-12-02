@@ -1,0 +1,16 @@
+---
+name: PaCoRa trio
+aliases:
+  - PaCoRa trio
+countries:
+  - "[[slovakia]]"
+  - "[[moldova]]"
+styles:
+  - "[[jazz]]"
+  - "[[trio]]"
+source: https://www.mlog.cz/#PaCoRa%20trio
+author: mlog
+text: v1.2Ji9Y395s2UIRCSy-0h5ZA.v1Ua8UMG9ZUHK5F3.mn6CgN1jVL8S_96myLB-z80ZldUiAdxQMf-QsYhaE7ztM2RSLirv2fQKqNctH_R3ggTIzrw_1NZQiIcbwBxh_DgpvmVUG4cjEBa1AqO-ovbYToU_4Xr4cH5P0cbjR56_00VWuYYNqS4sgjq8GNXi2Fa75KW8NaLMeaw3eS-0b0Raq6F7_y8kiv-WUZVr9vc6v9dyxAWhCMwQ6C0AIdDWINux-B860ldNONJCn-X-AHjeHuciAhZYaIFs4GktXUXDCwR1UnKjmSpuw8vdq3Jo4FuTSthmKr2C3NuUV5GGfjGhmaMSeFF4rjv2fMtewKY41cv1OSfv18PikH_Gvq5egCKWGuw8e9qnqAA-t3QZQtUVRkNSCS-4EgxDbqemiMUQr_kunpIX7czD2wKI3TKEDszyssibsTc24salNJdnriNP7Ih7zCiCpvpR0t7bohlBkFzZv1QzMXBVxzLyhLUHj2Lm5OALzQwvxj001LfbyapeR24fgwjTn4pYv9EEzOJI-6d_8J9ftOUM45hViKiUYGOV8R2UXDqkX97OlK7853gqdIFg3STJ8s0Is5wWS7AJyznjMRs27zqiOVViqXg6Surnzrf-ZJU2qrmeHxycY8HYB_34-M0_RRl6q6sgE8wgHBOBdfrKptNuA9UtfdskqtlnZCR09Y4d0KyESIB-aEKHdbRPVfa7UZDL_gat5GC5O_F40Ijpi9yJbR9Bj9F7GmsphyKKkdZr-HGAdL-GLmTiIB1uAEpaROwa4vko2yCa4J7SevqeepP7H62CW8fs4DQFUgCwEwQicYXkwoPx3VEyyyHWIIv5PsdsaoYmqeSvl4BWV3sRZTzhzOwRidK1Vv_9oC4pU3QQPnQyCdp2XiLY32XXRq6q5lmmi4XEZ-sCgQFga39AC0PC_dbPHrkuHM0L1RCGT01VlXfH9k4x_pFxzmwmKJ5sQ0gg-drWA6a9FUbzDurxap5Ekx5h4H1TG4pXc3O-P0dMgokEaRLIKpmLgk4z_kDjFDYTnKLWXXhHcNB0my9R7TdJcwdHDOQ_O0EZRglAZrXhydXwCgN6_G0r9WABk3-WRYV7L9KcAdyuSRbQgXUOQ1hlG5OQrUaAo2RnF58hzA
+---
+
+Představení slovenského souboru PaCoRa trio, které hraje jazz na housle, kontrabas a cimbál. Autor je rád, že na cimbál konečně někdo jazz nahrál, a zmiňuje členy a jejich zkušenosti.

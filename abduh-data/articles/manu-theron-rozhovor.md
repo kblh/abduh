@@ -1,0 +1,19 @@
+---
+name: Manu Theron - rozhovor
+aliases:
+  - Manu Theron - rozhovor
+bands:
+  - "[[lo-cor-de-la-plana]]"
+  - "[[massilia-sound-system]]"
+countries:
+  - "[[france]]"
+styles:
+  - "[[a-capella]]"
+tags:
+  - "[[marseille]]"
+source: https://www.mlog.cz/#Manu%20Theron%20-%20rozhovor
+author: mlog
+text: v1.k4MvJ3jU6G_K3AadKYmzdw.6hVJ4uuy-TosL_eg.VEZdCqDE2Brd9hJNPTNxBAu2bYvI0faPUTxQr2Ur5Dv60XYeiZdQM6m5ArigjBrFDS_r2v-kycEMKKBu3GINQaeNOoK6wC7SZMqmoVAgtkyyvk2PIsJTUsPk_JzMet4sjHLGZ6xLdezGVMhdBqUAlVMfX6zyu24ZQXpy2NyeI1AvsJVfPqXC3lOgifeuMgQ-B2m1V5FC45136s8vcrLrd-EAdsp1nyKcDe3jIsWk7HikgczhkiSjC-qFmJXgQ7YVDOo3W0iYuKPeNTsjndihdJwyQi8ZT9JuHAcHvtdcQlAB0WXndlB3tFFwHtItvOjd6SIPOym5mXeRRkQZ1C_XJQ9ej4Q3KRrEX3ShWNwjXh0FPf6-PefbneIRdLtdtY1DNTeOl6EEJOdWinuIazCU808cO6FY-DCP9eHxc9Ujwe30GJdH62AInBvY-HCHu8dTZMEFzLlZ9nvu_ZkHpqtS3Qcy8oiOCoXqoQk4ox-wB3u9z7oiQ8ybwEAM-vBdnNGogznb1ENt_QWLylmZLOtL8MqElSeXYbSxukuJFQylSRk1kdLN0DRaE_B48H4L6LcgNe9YYfheBfT5Av2g0eooZ4cnySGRClaEMayjgbQNfRD23WOBMCRgoCa26x_s5q71fwSTR2IkHUFE4qk_7Efr7hzrdJ7ZHRakB5Xp-zW2MF4e3SiMpTpkpnlKQfy37IbUc3U_JX7xLEnFlHwdfL-iBJkJ4UCiwtLXdTDKNNbseyKvbOnFedPPnfqShOQroDJDupM-60oKcDiYk5i8L0mjCXvKO1bp5vhuTXIn5SKSJWRo9yZrBRRuCLLdQNIzrVDb6nPjeIf_kbk7ewfaa0yzN38i5rVXOWKHv6Bk3T22wCwWOBRWT-7sDErNXXHW8LcHLet6wa2ZmUcSuh0jkLduF7G8epxUk_DQVQ7gnh9JfDyk72QkZZU_gkYodYAw1DikkoTqxCCBON0UW1eGCQga3A70Uupk2YwlbgWCci2JYTk-yMmVRRdZZgJkeFoz1ndiur2_siQbqzlPyLqMeWmHM8KCGtqR6kQppl37aQSB1zcDxaNgsnJEMTIrfljoLhGe59H4-E3ODShiy5S61BTxIg3Ft-CRg4ut8pBP4Q7JzN5Sv5mYVP6162L1spcv7a0BUIb4JSHL1RA2PDQblwr74qGiFcVAn_RK0gUQtVKFMl_Dk2I4YOaBP7CmQfxrvCQig4iH7RtVmjGUqPF7PfMnUnJsQNvXrSmvyQCg-e9ytRK9JuvVW81LBu7tTnT_XK7xxMsSTtYPUScsk6r88521K5mt98nprqcL3u_QkZpiFny18uy9tg
+---
+
+Rozhovor se členem okcitánské vokální skupiny Lo Còr de la Plana o zkoušení, vystupování a o postavení okcitánštiny v hudbě a médiích. Zajímá se mimo jiné o to, zda zpívání okcitánsky komplikuje kariéru.

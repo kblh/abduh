@@ -1,0 +1,18 @@
+---
+name: Zaman 8 - nic nepřebývá, nic neschází
+aliases:
+  - Zaman 8 - nic nepřebývá, nic neschází
+countries:
+  - "[[usa]]"
+  - "[[iran]]"
+styles:
+  - "[[electronic]]"
+  - "[[farsi]]"
+tags:
+  - "[[diaspora]]"
+source: https://www.mlog.cz/#Zaman%208%20-%20nic%20nep%C5%99eb%C3%BDv%C3%A1%2C%20nic%20nesch%C3%A1z%C3%AD
+author: mlog
+text: v1.R3L9DooMYDNYjykXjpihaA.xEFVN9-tI6yl9hgr.thf77i-s581rIHgdeArbQpKjHTcYMjvs6Fl9aBADFXbywtbiCdnqeiNZIm7FbceQfnWfZXsrFZvrFwAcd5PsHDoQDcY5bnscwq1GRwu-zvSTX6ymdv-gLvp4BFca3s4BLehYojYwdbo8l2foqdg5SBjjwnt-ehEAELpJMGInfXOP1n0Oim5wKDQeTKmp1YWqoyHgUgbs5UPDkEkAHMo9nJTMnu_KDWNP7SQcDs5mWGyIcvKy-kQUjyLcrHJXSE2PtvOojdlXC18E0LlLrJSgujevNReRkksxCJnAg3zQ9mTnTvKGt4Vign2KNVqH2ogjtFx3O38VAjZ1gsaY5uDHQlBIOWyXMBe2SfFGq49kzHFgNsnRTwlKiDy0lr-C0JNNYftI5G0H-eetXcMedgKv3cuvCxk882s82Hkj3iVPdpe9k33cEHZLS8x_W11eXSzgNUzrCl2jPIuT6kJaDUacUZrAlvZPjma_9rF2BeUSzTTao5xY2_zpbFzU2yTaJCFGXNLvrg-Ral8PcyI4-MzHpXGTEgZyiu9DFfd-ni9B1RMMfdmVNAg5-1QAX5AePH_XwsVz6YWNgi3R1bKNH29gLRpSVlMpkeMUmQVATJrjcImQPR5_JeR6ZPAMvxAZAOjpyUCk4cAMS0BzIHGYxOdqB0HtDM-RlYRdNHraFpyrPYtgHp79gM6TAbKseqDm4buGbvrcbMhKaMoBMqztf7J7DUmbBbNVfRRHSqzMYV1vhAijK_neTbd_tWe7yA1zi8tPM7a99exyrv1W9NOhcZv8z5n3Hck67rAKSKz_x_l3T4wrHMsWJwgLJBi4G6SpAP68sFK8LvqEYUX5il1hjAHnJDe_GEOgsSk-arPdSpnyscgxy0aC9fo8dLJzQnd0zVwOA4Z3ZBfTRUEzN_Re0rm9XwiFMbSgFBheUhkXCGbzoyBvEDLu9kFsUYsBnWR1PuKIq7zUC184KXhkZd1RsY4dtRhBsk05x2Dbq_mj7EgRJ7NNcLA9J10D5Jjdv-CFDvxg-OAnuFfyrlsky4vRGy8NoDaaQwSBFQEUL0x2nfamDX1LTmmc9ukBcIemK7QcxkSvRmrdKAuJ946x9LI0VyR4tMRal3CX-5hyASYueUxy-LOe_O1XYlgo1rOPTbeYt5AWUn92JeH77irToz9lU8R5OBHrsCw1LvaQuxHNoxUOeMcIzw0FU_aSkxzlqrcI61LDA_zRCPhIAKwXZquDF5Bee1C_qBmoxFW4k9Gq-nqKa3GojpHo2ZGPXQ9rxqUbsefU9rbNRP15dDwgp4YfVPF0xPIe_92YlcoreeY
+---
+
+Projekt ze San Francisca spojuje multiinstrumentalistu Dana Newmana s perskou zpěvačkou Sanaz Ebriani. Instrumentální hudba debutu Suryaghati je podle autora příjemná a nenudí.

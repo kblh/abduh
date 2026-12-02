@@ -1,0 +1,15 @@
+---
+name: Dva - Hu
+aliases:
+  - Dva - Hu
+countries:
+  - "[[czech]]"
+styles:
+  - "[[folk]]"
+  - "[[experimental]]"
+source: https://www.mlog.cz/#Dva%20-%20Hu
+author: mlog
+text: v1.MgYcjzdgkf6-RIBL-QW6FQ.1KnrlyDpdq0vrEKf.ldiwq2RaF-IibPxSp6tweGmn8mLiVP935nQ2D8z9FqMs81TOc488gSpILe9up77FPw622ExeKTo5vnlArCufRkRVTKel78Eqv5vO1daj8znfAfJgyKqOfx6lvGFpTUzR_qRPlTVCRhwlkGpZUBJEwPR7fy6HZUZGLP1SLEWxPkrBrlJoetTvnFCySuVEGlvtQtJ27XWQ5q8v3_6VdyINvoHHj98g2mCJ-W2OT6biv4gQGdfsIDP3VCqRGoVuQ1Ohim33JnmmSEtLOcjTdlNCpPZOVAoSnMFHqmLBHtJVmXrwOufq6fkfB6eyRl4NwgrOpLCarg3NtRoHeFVbc-lHJcmSqv087_0Qx9hnyheLvDUBPp0bnbZ6pwABseu91JV_Ob2agJPRm8bsr9kvicEoHsXi-aR4zdsIFh30RYcxPz4xASWRRK985PNLum3bknB-jNo3Kxsz5hvtaw6SkoJJFJgGCgOFa_DiW2neXU2uh2px9FtM_g2ebVfHuyoOg9t7YhwkvQpzsGEJ1u9VjWUFqwboG76hAN6zyRiMShFvuZC__0RhA7Kt2A2O_c1ghbccECQmpfknrA6Bcn5m0wPfbxeROSOFptRtFwEjnLH_Mh7PaVMfQHnMXQtedKoYw84WbU8hRPUAXHohkgwSVevM-K3jevKYN_bFDKM3DuvR2KNmeVqFhqBDTTxDpFIry-Mqy7VE9IrdpFNNe4ao9mUwDRMkzbrdD7P6nGsVMLf3tafOYXuv9FwY75mk1ZsSrS8dhhbu_gsHXqoBuNcuJBiwYaACqpyoJ-sUSGDQj4D5_cC7gz3Mh06m95Wi1QmXHhin5EadHQCyY4Fq3pjR8C384id_3vlGeBNci9vYamU4d9ls-6fe5Tihm9rg-AkvXA_SULU-g2jhwkR8CbpC5MzBzwtZyo4UNQKiI8nJoi3BOubFIctmO9dVIxlBlUXhsuzQQ3T5NnbH3dp0y0NK8fXp3J1GcL5uQEhgzePUhiVInJWkD_Xo5Sc7aEg1QSJxvC6wvfPu8rMmjd5oOJz5V89izeliEXo06tzTT5tOv69Hrg9f569kLM3FMJLl_ExvNRW5p6nqMa4HLI7jzzE7AhVu
+---
+
+Recenze druhého alba hradeckého dua Dva, které autor považuje za nejoriginálnější věc na české scéně. Na rozdíl od debutu začínají vymýšlet vlastní historii a mytologii neexistujících národů. Podle něj se laťka udržela a deska je spíše lepší.
