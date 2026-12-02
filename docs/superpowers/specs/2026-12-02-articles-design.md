@@ -15,7 +15,6 @@ Do sbírky Abduh přibude nový typ entity **článek**. Články se sbírají O
 
 - Silná ochrana. Gesto má asi 390 tisíc kombinací; šifrování brání běžnému čtenáři a automatickému sběru, odhodlaný útočník by gesto offline prolomil.
 - Články na detailech zemí, stylů, tagů a nástrojů a na homepage (jen dlaždice s počtem a položka v navigaci). Vazby se ale ukládají, takže jdou doplnit později.
-- Obrázky z článků (vzdálené odkazy z `![](…)` se z textu vypouštějí).
 - Zakládání nových kapel ze skillu `/abduh-articles` (jen se nahlásí).
 
 ## Ochrana a práva (omezení)
@@ -55,7 +54,7 @@ Odchylka od původního zadání („gesto napevno zadrátované v aplikaci“):
 - `store.js`: index článků podle kapely; `search.js`: články v hledání (název, shrnutí, autor).
 - Views: `articles.js` (seznam), `article.js` (hlavička, shrnutí, odkaz na zdroj, tlačítko „Číst text“ → mřížka s gestem → dešifrovaný text; po úspěchu se text drží v paměti do obnovení stránky, nikdy v `localStorage`), `band.js` (sekce „Články“).
 - Gesto: 3×3 mřížka, pointer events (myš i dotyk), minimálně 4 body, čára mezi body, při chybě zatřesení; bez prozrazení kolik je správných bodů.
-- Text se vykreslí z Markdownu malým bezpečným převodníkem (nadpisy, odstavce, tučné, kurzíva, odkazy, citace), bez surového HTML.
+- Text se vykreslí z Markdownu malým bezpečným převodníkem (nadpisy, odstavce, tučné, kurzíva, odkazy, citace, obrázky), bez surového HTML. Obrázky jsou jen vzdálené odkazy uvnitř zašifrovaného textu (nic se nestahuje do repa). YouTube (`![](watch url)`) je přehrávač `youtube-nocookie`, který se načte až po kliknutí.
 - Navigace: položka „Články“ v desktopové navigaci, dlaždice s počtem na homepage, ne v mobilní liště (je plná).
 
 ### Obsidian a skill

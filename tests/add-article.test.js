@@ -45,7 +45,7 @@ test('writes an article with encrypted text and the summary as body, with no pla
   assert.equal(e.body.trim(), 'Rozhovor o folku.');
   assert.equal(e.fields.author, 'UNI');
   assert.deepEqual(e.fields.bands, ['sam-lee']);
-  assert.equal(await decrypt(e.fields.text, G), SENTENCE);
+  assert.equal(await decrypt(e.fields.text, G), `![](https://x/a.jpg) ${SENTENCE}`);
 });
 
 test('moves the clipping to articles-text without the clippings tag', async () => {

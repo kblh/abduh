@@ -7,7 +7,7 @@ description: Zařadí články z Obsidian Web Clipperu (abduh-data/Clippings/) d
 
 Zpracuje složku `abduh-data/Clippings/` (články uložené Obsidian Web Clipperem) a zařadí je jako entity `article`. Nic necommituj. Soubory nikdy nepiš ručně, jen přes `scripts/add-article.js`.
 
-**Plný text je cizí autorské dílo a repo je veřejné.** Skript text zašifruje (klíč z gesta v `.env`) a čitelný originál uloží do gitignorované složky `abduh-data/articles-text/`. Nikdy nevypisuj, necommituj ani nevkládej do shrnutí delší citace z textu a nikdy neukazuj gesto (`ABDUH_ARTICLE_KEY`).
+**Plný text je cizí autorské dílo a repo je veřejné.** Skript text zašifruje (včetně obrázků a videí, viz níže) (klíč z gesta v `.env`) a čitelný originál uloží do gitignorované složky `abduh-data/articles-text/`. Nikdy nevypisuj, necommituj ani nevkládej do shrnutí delší citace z textu a nikdy neukazuj gesto (`ABDUH_ARTICLE_KEY`).
 
 ## Postup
 
@@ -26,3 +26,9 @@ Zpracuje složku `abduh-data/Clippings/` (články uložené Obsidian Web Clippe
    Vypíše `{id, created}`. Duplicitní zdroj (`source`) skript odmítne a clipping nechá. Skript odebere tag `clippings`, vloží zašifrovaný text do `abduh-data/articles/<id>.md` a čitelný originál přesune do `abduh-data/articles-text/<id>.md`.
 5. **Ověř:** `npm run build` (bez chyby), `git status` nesmí ukazovat `Clippings/`, `articles-text/` ani `.env`; `grep` věty z článku v `public/data.json` nesmí nic najít.
 6. **Shrň:** co bylo zařazeno (ID, vazby), které kapely se nenašly, co se přeskočilo.
+
+## Obrázky a videa
+
+- Obrázky z clippingu zůstávají v textu jako `![popisek](https://…)` (jen vzdálený odkaz, **nic se nestahuje do repa**; adresy jsou uvnitř zašifrovaného textu).
+- YouTube (`<iframe>`, odkaz, náhled v odkazu, holý odkaz na řádku) se přepíše na `![](https://www.youtube.com/watch?v=ID)`; aplikace z toho udělá přehrávač (`youtube-nocookie`, načte se až po kliknutí). Ostatní iframe se zahazují.
+- Změní-li se pravidla v `scripts/lib/clipping.js`, přešifruj už zařazené články z originálů: `node scripts/reencrypt-articles.js`.

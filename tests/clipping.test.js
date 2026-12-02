@@ -53,11 +53,22 @@ test('Rubriky line is removed from text and returned in rubriky', () => {
   assert.ok(!c.text.includes('Rubriky'));
 });
 
-test('images are removed from text, the sentence stays', () => {
+test('images are kept as Markdown with their remote URL', () => {
   const c = parseClipping(CLIP);
-  assert.ok(!c.text.includes('!['));
-  assert.ok(!c.text.includes('SLee2.jpg'));
-  assert.match(c.text, /^Před tím, než se stal zpěvákem/m);
+  assert.match(c.text, /!\[\]\(https:\/\/doruzka\.com\/wp-content\/uploads\/2025\/11\/SLee2\.jpg\) Před tím/);
+});
+
+test('raw <img> becomes a Markdown image', () => {
+  assert.match(parseClipping(CLIP.replace('Druhý odstavec.', '<img src="https://x.cz/a.jpg" alt="a">')).text, /!\[\]\(https:\/\/x\.cz\/a\.jpg\)/);
+});
+
+test('YouTube iframe, linked thumbnail and bare link all become ![](watch url)', () => {
+  const W = '![](https://www.youtube.com/watch?v=dQw4w9WgXcQ)';
+  const t = (x) => parseClipping(CLIP.replace('Druhý odstavec.', x)).text;
+  assert.ok(t('<iframe width="560" src="https://www.youtube.com/embed/dQw4w9WgXcQ?feature=oembed" allowfullscreen></iframe>').includes(W));
+  assert.ok(t('[![Video](https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg)](https://youtu.be/dQw4w9WgXcQ)').includes(W));
+  assert.ok(t('https://www.youtube.com/watch?v=dQw4w9WgXcQ').includes(W));
+  assert.ok(!t('<iframe src="http://www.facebook.com/plugins/like.php"></iframe>').includes('facebook'));
 });
 
 test('frontmatter is not part of text', () => {

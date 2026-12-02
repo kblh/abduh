@@ -49,3 +49,23 @@ test('unclosed emphasis markers stay as text', () => {
   assert.equal(flat(parseMarkdown('2 * 3 a **bez konce')[0].inline), '2 * 3 a **bez konce');
   assert.deepEqual(types('x'), ['p']);
 });
+
+test('image in a paragraph becomes its own block with https src and caption', () => {
+  const blocks = parseMarkdown('![foto](http://x.cz/a.jpg "(c) Autor") Text za obrázkem.');
+  assert.deepEqual(blocks.map((b) => b.type), ['img', 'p']);
+  assert.equal(blocks[0].src, 'https://x.cz/a.jpg');
+  assert.equal(blocks[0].caption, '(c) Autor');
+  assert.equal(flat(blocks[1].inline), 'Text za obrázkem.');
+});
+
+test('YouTube image URL becomes a video block, any watch/short form', () => {
+  for (const u of ['https://www.youtube.com/watch?v=dQw4w9WgXcQ', 'https://youtu.be/dQw4w9WgXcQ', 'https://www.youtube.com/embed/dQw4w9WgXcQ']) {
+    assert.deepEqual(parseMarkdown(`![](${u})`).map((b) => [b.type, b.id]), [['video', 'dQw4w9WgXcQ']], u);
+  }
+});
+
+test('image with a non-http URL is not rendered as an image', () => {
+  for (const u of ['javascript:alert(1)', 'data:image/svg+xml,x']) {
+    assert.ok(parseMarkdown(`![x](${u})`).every((b) => b.type === 'p'), u);
+  }
+});
