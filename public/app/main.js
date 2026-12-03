@@ -5,7 +5,8 @@ import { parseHash, buildHash } from './router.js';
 import { loadData, buildStore } from './store.js';
 import { buildIndex } from './search.js';
 
-const NAV = [['home', 'Domů', '#/'], ['bands', 'Kapely', '#/bands'], ['cds', 'CD', '#/cds'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['countries', 'Země', '#/countries'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles']];
+// order matches the tiles on the home page; the logo leads home
+const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles']];
 const SECTION = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles', search: 'search' };
 const MAP_GROUP = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' };
 const DETAIL_GROUP = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles' };
@@ -13,7 +14,7 @@ const SEARCH_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 
 let ctx = null;
 let headerInput = null;
-const TAB_ORDER = ['home', 'bands', 'shelves', 'styles', 'instruments', 'countries'];
+const TAB_ORDER = ['bands', 'countries', 'styles', 'instruments', 'shelves', 'tags', 'articles'];
 let navLinks = [];
 let tabLinks = [];
 const mount = h('main', { id: 'app', class: 'paper' });
