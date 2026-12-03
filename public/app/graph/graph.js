@@ -16,7 +16,7 @@ function entityName(store, kind, id) {
   return e?.name ?? id;
 }
 
-export function buildMap(store, { kind, id }, limits = DEFAULT_LIMITS) {
+export function buildGraph(store, { kind, id }, limits = DEFAULT_LIMITS) {
   const centre = store.byId[GROUP[kind]]?.get(id);
   if (!centre) return { nodes: [], edges: [] };
 

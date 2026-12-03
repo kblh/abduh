@@ -109,6 +109,6 @@ export function countryLinks(store, ids = []) {
   }));
 }
 
-export function mapLink(kind, id) {
-  return h('a', { class: 'stamp-link map-link', href: buildHash('map', { kind, id }), 'aria-label': 'Mapa souvislostí' }, 'MAPA');
+export function graphLink(kind, id) {
+  return h('a', { class: 'stamp-link graph-link', href: buildHash('graph', { kind, id }), 'aria-label': 'Graf souvislostí' }, 'GRAF');
 }

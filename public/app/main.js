@@ -8,7 +8,7 @@ import { buildIndex } from './search.js';
 // order matches the tiles on the home page; the logo leads home
 const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles']];
 const SECTION = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles', search: 'search' };
-const MAP_GROUP = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' };
+const GRAPH_GROUP = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' };
 const DETAIL_GROUP = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles' };
 const SEARCH_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
 
@@ -59,7 +59,7 @@ function buildShell() {
 }
 
 function setActive(route, kind) {
-  const key = route === 'home' ? 'home' : route === 'map' ? SECTION[kind] : SECTION[route] ?? route;
+  const key = route === 'home' ? 'home' : route === 'graph' ? SECTION[kind] : SECTION[route] ?? route;
   for (const a of [...navLinks, ...tabLinks]) {
     if (a.dataset.key === key) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
@@ -85,14 +85,14 @@ export async function render() {
   if (!ctx) return;
   const token = ++renderToken;
   let { route, id, query, kind } = parseHash(location.hash);
-  const group = route === 'map' ? MAP_GROUP[kind] : DETAIL_GROUP[route];
+  const group = route === 'graph' ? GRAPH_GROUP[kind] : DETAIL_GROUP[route];
   if (group && !ctx.store.byId[group].has(id)) route = 'notfound';
   setActive(route, kind);
   if (route !== 'search' && headerInput) headerInput.value = '';
   else if (headerInput && document.activeElement !== headerInput) headerInput.value = query.q ?? '';
   const view = await loadView(route);
   if (token !== renderToken) return;
-  // až teď: route-specific layout (např. celoplošná mapa) se nesmí projevit na staré stránce během načítání view
+  // až teď: route-specific layout (např. celoplošný graf) se nesmí projevit na staré stránce během načítání view
   document.body.dataset.route = route;
   const refocus = document.activeElement?.closest?.('.big-search') ? true : false;
   mount.replaceChildren(view.render({ ...ctx, params: { id, query, kind }, today: new Date() }));

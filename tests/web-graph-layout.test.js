@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { layoutRadial, LAYOUT } from '../public/app/map/layout.js';
+import { layoutRadial, LAYOUT } from '../public/app/graph/layout.js';
 
 const N = (key, level, parent) => ({ key, level, parent });
 const tree = () => {

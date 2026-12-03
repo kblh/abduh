@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { zoomAt, fitTransform, panBy, inertiaStep, exceedsDragThreshold, K_MIN, K_MAX } from '../public/app/map/viewport.js';
+import { zoomAt, fitTransform, panBy, inertiaStep, exceedsDragThreshold, K_MIN, K_MAX } from '../public/app/graph/viewport.js';
 
 const toWorld = (t, px, py) => ({ x: (px - t.x) / t.k, y: (py - t.y) / t.k });
 const near = (a, b, eps = 1e-6) => assert.ok(Math.abs(a - b) < eps, `${a} vs ${b}`);

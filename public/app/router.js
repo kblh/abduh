@@ -1,5 +1,5 @@
 const LISTS = { bands: 'band', cds: 'cd', styles: 'style', instruments: 'instrument', countries: 'country', shelves: 'shelf', tags: 'tag', articles: 'article' };
-const MAPPABLE = { bands: 'band', styles: 'style', instruments: 'instrument', tags: 'tag' };
+const GRAPHABLE = { bands: 'band', styles: 'style', instruments: 'instrument', tags: 'tag' };
 const NOTFOUND = { route: 'notfound', id: null, query: {} };
 
 export function parseHash(hash) {
@@ -17,7 +17,7 @@ export function parseHash(hash) {
     if (Object.hasOwn(LISTS, seg[0])) {
       if (seg.length === 1) return { route: seg[0], id: null, query };
       if (seg.length === 2) return { route: LISTS[seg[0]], id: seg[1], query };
-      if (seg.length === 3 && seg[2] === 'map' && MAPPABLE[seg[0]]) return { route: 'map', kind: MAPPABLE[seg[0]], id: seg[1], query };
+      if (seg.length === 3 && (seg[2] === 'graph' || seg[2] === 'map') && GRAPHABLE[seg[0]]) return { route: 'graph', kind: GRAPHABLE[seg[0]], id: seg[1], query };
     }
     return NOTFOUND;
   } catch {
@@ -26,9 +26,9 @@ export function parseHash(hash) {
 }
 
 export function buildHash(route, { id, kind, query = {} } = {}) {
-  if (route === 'map') {
-    const list = Object.entries(MAPPABLE).find(([, one]) => one === kind)?.[0];
-    return `#/${list}/${encodeURIComponent(id)}/map`;
+  if (route === 'graph') {
+    const list = Object.entries(GRAPHABLE).find(([, one]) => one === kind)?.[0];
+    return `#/${list}/${encodeURIComponent(id)}/graph`;
   }
   const seg = route === 'home' ? '' : route === 'search' ? 'search'
     : Object.entries(LISTS).find(([, one]) => one === route)?.[0] ?? route;
