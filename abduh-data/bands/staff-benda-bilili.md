@@ -4,6 +4,9 @@ aliases:
   - Staff Benda Bilili
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/staff-benda-bilili.avif
 image_source: https://www.deezer.com/search/staff-benda-bilili
 links:

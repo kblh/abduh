@@ -6,6 +6,9 @@ countries:
   - "[[mexico]]"
 styles:
   - "[[cumbia]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/celso-pina.avif
 image_source: https://commons.wikimedia.org/wiki/File:MX_TV_AÑO_DUAL_MEXICO-ALEMANIA_CELSO_PIÑA_(35052491012).jpg
 links:

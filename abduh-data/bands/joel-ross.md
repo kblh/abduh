@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[vibraphone]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/joel-ross.avif
 image_source: https://commons.wikimedia.org/wiki/File:Joel_Ross_Kongsberg_Jazzfestival_2023_(195514).jpg
 links:

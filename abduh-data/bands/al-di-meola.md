@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/al-di-meola.avif
 image_source: https://www.deezer.com/artist/8314
 links:

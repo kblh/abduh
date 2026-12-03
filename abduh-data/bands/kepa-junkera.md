@@ -4,6 +4,9 @@ aliases:
   - Kepa Junkera
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/kepa-junkera.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kepa_junkera_0001.jpg
 wikipedia: https://en.wikipedia.org/wiki/Kepa_Junkera

@@ -4,6 +4,9 @@ aliases:
   - Sayon Bamba
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 links:
   - type: other
     url: https://musiques-afrique.net/guinee/art-camara-sayonbamba.html

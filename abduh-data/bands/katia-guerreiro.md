@@ -4,6 +4,9 @@ aliases:
   - Katia Guerreiro
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/katia-guerreiro.avif
 image_source: https://www.deezer.com/artist/94047
 links:

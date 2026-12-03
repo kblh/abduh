@@ -8,6 +8,9 @@ members:
   - Ismaïla Touré
   - Sixu Tidiane Touré
   - Amadou Touré
+location:
+  - 14.35
+  - -14.51
 image: bands/toure-kunda.avif
 image_source: https://commons.wikimedia.org/wiki/File:Senegal-toure-kunda-01.jpg
 links:

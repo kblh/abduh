@@ -4,6 +4,9 @@ aliases:
   - Denez Prigent
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/denez-prigent.avif
 image_source: https://www.deezer.com/search/denez-prigent
 links:

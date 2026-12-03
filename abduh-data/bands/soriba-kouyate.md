@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 instruments:
   - "[[kora]]"
+location:
+  - 14.35
+  - -14.51
 tags:
   - "[[griot]]"
 image: bands/soriba-kouyate.avif

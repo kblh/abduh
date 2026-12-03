@@ -6,6 +6,9 @@ countries:
   - "[[syria]]"
 instruments:
   - "[[keyboard]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/omar-souleyman.avif
 image_source: https://www.deezer.com/artist/397079
 links:

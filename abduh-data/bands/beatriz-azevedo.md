@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[samba]]"
+location:
+  - -10.81
+  - -53.05
 tags:
   - "[[woman]]"
   - "[[poet]]"

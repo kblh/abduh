@@ -4,6 +4,9 @@ aliases:
   - Lajko Felix
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/lajko-felix.avif
 image_source: https://en.wikipedia.org/wiki/Félix_Lajkó
 links:

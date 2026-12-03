@@ -4,6 +4,9 @@ aliases:
   - Lenka Lichtenberg
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/lenka-lichtenberg.avif
 image_source: https://en.wikipedia.org/wiki/Lenka_Lichtenberg
 links:

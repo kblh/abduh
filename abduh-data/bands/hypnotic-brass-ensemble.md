@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[brass]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/hypnotic-brass-ensemble.avif
 image_source: https://en.wikipedia.org/wiki/Hypnotic_Brass_Ensemble
 links:

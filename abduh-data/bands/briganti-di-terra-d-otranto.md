@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/briganti-di-terra-d-otranto.avif
 image_source: https://www.deezer.com/artist/269424
 ---

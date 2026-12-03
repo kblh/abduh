@@ -4,6 +4,9 @@ aliases:
   - Lau
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/lau.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lau_at_Cropredy_2011.jpg
 links:

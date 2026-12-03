@@ -4,6 +4,9 @@ aliases:
   - Bijan Chemirani
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/bijan-chemirani.avif
 image_source: https://www.deezer.com/artist/2037001
 ---

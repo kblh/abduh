@@ -4,6 +4,9 @@ aliases:
   - Kadril
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/kadril.avif
 image_source: https://www.deezer.com/artist/82165
 links:

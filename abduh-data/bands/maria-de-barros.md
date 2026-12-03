@@ -4,6 +4,9 @@ aliases:
   - Maria de Barros
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/maria-de-barros.avif
 image_source: https://www.deezer.com/artist/12377
 links:

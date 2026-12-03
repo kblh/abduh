@@ -4,6 +4,9 @@ aliases:
   - Concha Buika
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/concha-buika.avif
 image_source: https://en.wikipedia.org/wiki/Concha_Buika
 links:

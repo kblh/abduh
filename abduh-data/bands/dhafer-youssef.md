@@ -6,6 +6,9 @@ countries:
   - "[[tunisia]]"
 instruments:
   - "[[oud]]"
+location:
+  - 34.17
+  - 9.53
 image: bands/dhafer-youssef.avif
 image_source: https://commons.wikimedia.org/wiki/File:Dhafer_Youssef,_Tunisia,_2023.jpg
 wikipedia: https://en.wikipedia.org/wiki/Dhafer_Youssef

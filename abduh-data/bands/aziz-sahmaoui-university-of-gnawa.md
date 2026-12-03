@@ -4,6 +4,9 @@ aliases:
   - Aziz Sahmaoui & University of Gnawa
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/aziz-sahmaoui-university-of-gnawa.avif
 image_source: https://www.deezer.com/artist/1218939
 links:

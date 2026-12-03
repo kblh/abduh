@@ -8,6 +8,9 @@ styles:
   - "[[country]]"
   - "[[bluegrass]]"
   - "[[appalachian]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/liz-carroll.avif
 image_source: https://en.wikipedia.org/wiki/Liz_Carroll
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/anna-cinzia-villani.avif
 image_source: https://iltaccodibacco.it/blog/26905.html
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/chopteeth-afrofunk-big-band.avif
 image_source: https://en.wikipedia.org/wiki/File:Chopteethkennedycenter.JPG
 links:

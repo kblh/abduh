@@ -4,6 +4,9 @@ aliases:
   - Afrissippi
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/afrissippi.avif
 image_source: https://www.deezer.com/artist/4711699
 ---

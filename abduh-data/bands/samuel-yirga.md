@@ -6,6 +6,9 @@ countries:
   - "[[ethiopia]]"
 instruments:
   - "[[piano]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/samuel-yirga.avif
 image_source: https://www.deezer.com/artist/1393614
 links:

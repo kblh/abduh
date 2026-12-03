@@ -4,6 +4,9 @@ aliases:
   - Cero39
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/cero39.avif
 image_source: https://es.wikipedia.org/wiki/Cero39
 links:

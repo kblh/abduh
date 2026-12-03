@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[folk]]"
+location:
+  - 9.55
+  - 8
 image: bands/tunji-oyelana.avif
 image_source: https://www.deezer.com/artist/369162
 ---

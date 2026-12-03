@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/suba.avif
 image_source: https://en.wikipedia.org/wiki/Mitar_Suboti%C4%87
 links:

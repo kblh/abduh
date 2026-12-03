@@ -4,6 +4,9 @@ aliases:
   - Geomungo Factory
 countries:
   - "[[south-korea]]"
+location:
+  - 36.43
+  - 127.82
 image: bands/geomungo-factory.avif
 image_source: https://www.deezer.com/search/geomungo-factory
 ---

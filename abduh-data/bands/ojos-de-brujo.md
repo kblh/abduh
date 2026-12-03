@@ -4,6 +4,9 @@ aliases:
   - Ojos De Brujo
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/ojos-de-brujo.avif
 image_source: https://www.deezer.com/artist/7629
 links:

@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/boubacar-traore.avif
 image_source: https://en.wikipedia.org/wiki/Boubacar_Traor%C3%A9_(musician)
 links:

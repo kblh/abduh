@@ -4,6 +4,9 @@ aliases:
   - Dakh Daughters Band
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/dakh-daughters-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Dakh_Daughters_Rudolstadt_18.jpg
 links:

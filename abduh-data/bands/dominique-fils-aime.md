@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[jazz]]"
   - "[[blues]]"
+location:
+  - 57.75
+  - -101.57
 tags:
   - "[[woman]]"
 image: bands/dominique-fils-aime.avif

@@ -4,6 +4,9 @@ aliases:
   - Antonina Krzyszton
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/antonina-krzyszton.avif
 image_source: https://www.deezer.com/artist/242468
 links:

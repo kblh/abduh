@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[iran]]"
   - "[[usa]]"
+location:
+  - 32.52
+  - 54.29
 tags:
   - "[[diaspora]]"
 image: bands/kiosk.avif

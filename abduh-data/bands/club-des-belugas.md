@@ -4,6 +4,9 @@ aliases:
   - Club Des Belugas
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/club-des-belugas.avif
 image_source: https://en.wikipedia.org/wiki/Club_des_Belugas
 links:

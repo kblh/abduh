@@ -4,6 +4,9 @@ aliases:
   - AfroCubism
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/AfroCubism

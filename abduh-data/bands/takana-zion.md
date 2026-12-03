@@ -4,6 +4,9 @@ aliases:
   - Takana Zion
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/takana-zion.avif
 image_source: https://fr.wikipedia.org/wiki/Takana_Zion
 links:

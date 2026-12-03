@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/minor-empire.avif
 image_source: https://www.womex.com/virtual/mainstage_management/minor_empire
 links:

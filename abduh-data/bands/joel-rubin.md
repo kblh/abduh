@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/joel-rubin.avif
 image_source: https://en.wikipedia.org/wiki/Joel_Rubin
 links:

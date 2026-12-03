@@ -6,6 +6,9 @@ countries:
   - "[[south-africa]]"
 styles:
   - "[[rap]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/ben-sharpa.avif
 image_source: https://www.deezer.com/artist/372169
 ---

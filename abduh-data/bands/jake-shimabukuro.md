@@ -4,6 +4,9 @@ aliases:
   - Jake Shimabukuro
 countries:
   - "[[hawaii]]"
+location:
+  - 20.8
+  - -156.5
 image: bands/jake-shimabukuro.avif
 image_source: https://www.deezer.com/artist/382003
 links:

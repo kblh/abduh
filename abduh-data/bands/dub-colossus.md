@@ -4,6 +4,9 @@ aliases:
   - Dub Colossus
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/dub-colossus.avif
 image_source: https://www.deezer.com/artist/818432
 ---

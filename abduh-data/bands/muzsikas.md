@@ -4,6 +4,9 @@ aliases:
   - Muzsikas
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/muzsikas.avif
 image_source: https://www.deezer.com/artist/372004
 links:

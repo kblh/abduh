@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[sitar]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/anoushka-shankar.avif
 image_source: https://en.wikipedia.org/wiki/Anoushka_Shankar
 links:

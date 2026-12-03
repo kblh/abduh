@@ -4,6 +4,9 @@ aliases:
   - Papa Wemba
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/papa-wemba.avif
 image_source: https://commons.wikimedia.org/wiki/File:Papa_Wemba.jpg
 wikipedia: https://en.wikipedia.org/wiki/Papa_Wemba

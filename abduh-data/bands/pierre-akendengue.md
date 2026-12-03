@@ -4,6 +4,9 @@ aliases:
   - Pierre Akendengue
 countries:
   - "[[gabon]]"
+location:
+  - -0.65
+  - 11.69
 image: bands/pierre-akendengue.avif
 image_source: https://commons.wikimedia.org/wiki/File:Pierre-akendegue.jpg
 links:

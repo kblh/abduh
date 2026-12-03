@@ -6,6 +6,9 @@ countries:
   - "[[syria]]"
 instruments:
   - "[[piano]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/aeham-ahmad.avif
 image_source: https://www.deezer.com/artist/13302437
 links:

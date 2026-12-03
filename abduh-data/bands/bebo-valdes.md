@@ -4,6 +4,9 @@ aliases:
   - Bebo Valdes
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/bebo-valdes.avif
 image_source: https://www.deezer.com/artist/69888
 wikipedia: https://en.wikipedia.org/wiki/Bebo_Valdés

@@ -4,6 +4,9 @@ aliases:
   - Gerardo Nunez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/gerardo-nunez.avif
 image_source: https://en.wikipedia.org/wiki/Gerardo_Núñez
 links:

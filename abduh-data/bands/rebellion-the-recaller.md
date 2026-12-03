@@ -4,6 +4,9 @@ aliases:
   - Rebellion The Recaller
 countries:
   - "[[gambia]]"
+location:
+  - 13.48
+  - -15.43
 image: bands/rebellion-the-recaller.avif
 image_source: https://www.deezer.com/search/rebellion-the-recaller
 ---

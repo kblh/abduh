@@ -9,6 +9,9 @@ styles:
 members:
   - Damian Marley
   - Ky-Mani Marley
+location:
+  - 18.14
+  - -77.32
 image: bands/bob-marley.avif
 image_source: https://en.wikipedia.org/wiki/Bob_Marley
 links:

@@ -4,6 +4,9 @@ aliases:
   - La Lupe
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/la-lupe.avif
 image_source: https://commons.wikimedia.org/wiki/File:Cuban_singer_La_Lupe_performing_in_New_York_City_LCCN2009632630_(cropped).jpg
 links:

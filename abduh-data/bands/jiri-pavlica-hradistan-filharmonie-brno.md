@@ -4,6 +4,9 @@ aliases:
   - Jiri Pavlica & Hradistan & Filharmonie Brno
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/jiri-pavlica-hradistan-filharmonie-brno.avif
 image_source: https://cs.wikipedia.org/wiki/Ji%C5%99%C3%AD_Pavlica
 links:

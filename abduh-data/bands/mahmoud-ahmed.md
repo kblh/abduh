@@ -4,6 +4,9 @@ aliases:
   - Mahmoud Ahmed
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/mahmoud-ahmed.avif
 image_source: https://en.wikipedia.org/wiki/Mahmoud_Ahmed
 links:

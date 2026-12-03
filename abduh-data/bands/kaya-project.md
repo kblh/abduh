@@ -4,6 +4,9 @@ aliases:
   - Kaya Project
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/kaya-project.avif
 image_source: https://www.deezer.com/artist/258848
 links:

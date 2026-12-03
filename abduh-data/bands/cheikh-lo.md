@@ -4,6 +4,9 @@ aliases:
   - Cheikh Lo
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/cheikh-lo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Cheikh_Lô_(de_sjeik_zelf).jpg
 links:

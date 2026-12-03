@@ -4,6 +4,9 @@ aliases:
   - Emilie Simon
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/emilie-simon.avif
 image_source: https://en.wikipedia.org/wiki/Émilie_Simon
 links:

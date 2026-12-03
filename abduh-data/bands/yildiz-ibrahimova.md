@@ -7,6 +7,9 @@ countries:
   - "[[turkey]]"
 styles:
   - "[[gipsy]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/yildiz-ibrahimova.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yaldaz_Ibrahimova_1984.jpg
 links:

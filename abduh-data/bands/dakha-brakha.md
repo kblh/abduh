@@ -4,6 +4,9 @@ aliases:
   - Dakha Brakha
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/dakha-brakha.avif
 image_source: https://www.deezer.com/artist/5492952
 wikipedia: https://en.wikipedia.org/wiki/Dakha_Brakha

@@ -4,6 +4,9 @@ aliases:
   - La Sabrosa Sabrosura
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/la-sabrosa-sabrosura.avif
 image_source: https://www.deezer.com/search/la-sabrosa-sabrosura
 ---

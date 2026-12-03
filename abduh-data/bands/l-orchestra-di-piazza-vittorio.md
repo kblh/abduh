@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/l-orchestra-di-piazza-vittorio.avif
 image_source: https://www.deezer.com/artist/153155
 links:

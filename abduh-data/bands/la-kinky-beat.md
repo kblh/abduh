@@ -4,6 +4,9 @@ aliases:
   - La Kinky Beat
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/la-kinky-beat.avif
 image_source: https://es.wikipedia.org/wiki/La_Kinky_Beat
 links:

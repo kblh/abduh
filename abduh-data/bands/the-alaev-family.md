@@ -5,4 +5,7 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[tajikistan]]"
+location:
+  - 31.48
+  - 35
 ---

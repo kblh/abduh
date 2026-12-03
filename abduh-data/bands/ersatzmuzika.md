@@ -4,6 +4,9 @@ aliases:
   - Ersatzmuzika
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 links:
   - type: bandcamp
     url: https://ersatzmusika.bandcamp.com

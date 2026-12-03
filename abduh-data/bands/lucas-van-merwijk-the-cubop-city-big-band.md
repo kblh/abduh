@@ -4,6 +4,9 @@ aliases:
   - Lucas Van Merwijk & The Cubop City Big Band
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/lucas-van-merwijk-the-cubop-city-big-band.avif
 image_source: https://www.deezer.com/artist/5940836
 links:

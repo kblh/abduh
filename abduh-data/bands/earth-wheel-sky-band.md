@@ -4,6 +4,9 @@ aliases:
   - Earth Wheel Sky Band
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/earth-wheel-sky-band.avif
 image_source: https://www.deezer.com/artist/182291
 ---

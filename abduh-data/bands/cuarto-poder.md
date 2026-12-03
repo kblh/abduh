@@ -4,6 +4,9 @@ aliases:
   - Cuarto Poder
 countries:
   - "[[venezuela]]"
+location:
+  - 7.16
+  - -66.16
 image: bands/cuarto-poder.avif
 image_source: https://www.deezer.com/artist/357476
 ---

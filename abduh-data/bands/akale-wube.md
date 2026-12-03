@@ -4,6 +4,9 @@ aliases:
   - Akale Wube
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/akale-wube.avif
 image_source: https://www.deezer.com/artist/436711
 links:

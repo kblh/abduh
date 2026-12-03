@@ -4,6 +4,9 @@ aliases:
   - Parno Graszt
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/parno-graszt.avif
 image_source: https://www.deezer.com/artist/288512
 links:

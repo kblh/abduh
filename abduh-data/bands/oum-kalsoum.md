@@ -4,6 +4,9 @@ aliases:
   - Oum Kalsoum
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/oum-kalsoum.avif
 image_source: https://www.deezer.com/artist/1236161
 links:

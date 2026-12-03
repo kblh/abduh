@@ -4,6 +4,9 @@ aliases:
   - Planxty
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/planxty.avif
 image_source: https://www.deezer.com/artist/103645
 links:

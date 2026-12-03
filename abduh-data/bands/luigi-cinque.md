@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/luigi-cinque.avif
 image_source: https://it.wikipedia.org/wiki/Luigi_Cinque
 links:

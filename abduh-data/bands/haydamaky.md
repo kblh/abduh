@@ -4,6 +4,9 @@ aliases:
   - Haydamaky
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/haydamaky.avif
 image_source: https://www.deezer.com/search/haydamaky
 links:

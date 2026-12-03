@@ -8,6 +8,9 @@ styles:
   - "[[songhai]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/sidi-toure.avif
 image_source: https://en.wikipedia.org/wiki/Sidi_Toure
 links:

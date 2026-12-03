@@ -9,6 +9,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/marisa-anderson.avif
 image_source: https://open.spotify.com/artist/5j2d5CS0sh2LTpFsrKAFcW
 links:

@@ -4,6 +4,9 @@ aliases:
   - Bela Lakatos & The Gypsy Youth Project
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/bela-lakatos-the-gypsy-youth-project.avif
 image_source: https://www.deezer.com/artist/1425270
 ---

@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 instruments:
   - "[[kora]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/ablaye-cissoko.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ablaye_Cissoko_-_Seminci_2012.jpg
 links:

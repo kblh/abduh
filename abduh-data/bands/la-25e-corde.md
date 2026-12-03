@@ -9,4 +9,7 @@ styles:
 instruments:
   - "[[kora]]"
   - "[[violin]]"
+location:
+  - -21.1
+  - 55.5
 ---

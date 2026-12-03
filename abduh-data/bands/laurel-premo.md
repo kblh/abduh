@@ -8,6 +8,9 @@ styles:
   - "[[folk]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/laurel-premo.avif
 image_source: https://open.spotify.com/artist/1xb97sU2gSPLt2TBtKQeVT
 links:

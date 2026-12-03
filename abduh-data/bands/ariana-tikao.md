@@ -4,6 +4,9 @@ aliases:
   - Ariana Tikao
 countries:
   - "[[new-zealand]]"
+location:
+  - -43.99
+  - 170.51
 image: bands/ariana-tikao.avif
 image_source: https://en.wikipedia.org/wiki/Ariana_Tikao
 links:

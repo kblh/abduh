@@ -4,6 +4,9 @@ aliases:
   - Bareto
 countries:
   - "[[peru]]"
+location:
+  - -9.19
+  - -74.39
 image: bands/bareto.avif
 image_source: https://www.deezer.com/artist/1336044
 links:

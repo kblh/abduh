@@ -4,6 +4,9 @@ aliases:
   - Diana Navarro
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/diana-navarro.avif
 image_source: https://www.deezer.com/search/diana-navarro
 links:

@@ -9,6 +9,9 @@ members:
   - Brian Finnegan
   - Ed Boyd
   - John Joe Kelly
+location:
+  - 53.88
+  - -2.66
 image: bands/flook.avif
 image_source: https://commons.wikimedia.org/wiki/File:Flook_wickham_20060806.jpg
 links:

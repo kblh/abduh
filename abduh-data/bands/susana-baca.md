@@ -4,6 +4,9 @@ aliases:
   - Susana Baca
 countries:
   - "[[peru]]"
+location:
+  - -9.19
+  - -74.39
 image: bands/susana-baca.avif
 image_source: https://www.deezer.com/artist/12491
 links:

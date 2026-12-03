@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/nala-sinephro.avif
 image_source: https://nalasinephro.bandcamp.com
 links:

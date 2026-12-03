@@ -4,6 +4,9 @@ aliases:
   - Zlatne Uste Balkan Brass Band
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/zlatne-uste-balkan-brass-band.avif
 image_source: https://www.deezer.com/artist/10112540
 ---

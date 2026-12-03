@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[raggae]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/doreen-shaffer.avif
 image_source: https://www.deezer.com/artist/143925
 links:

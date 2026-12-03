@@ -6,6 +6,9 @@ countries:
   - "[[cuba]]"
 instruments:
   - "[[bass]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/juan-formell.avif
 image_source: https://commons.wikimedia.org/wiki/File:Juan_Formell_2013.jpg
 links:

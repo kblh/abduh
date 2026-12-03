@@ -4,6 +4,9 @@ aliases:
   - Houria Aichi
 countries:
   - "[[algeria]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/houria-aichi.avif
 image_source: https://fr.wikipedia.org/wiki/Houria_A%C3%AFchi
 links:

@@ -4,6 +4,9 @@ aliases:
   - Lena Chamamyan
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/lena-chamamyan.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lena_Chamamyan,_WADA7_-_Jan_21,_2021.jpg
 links:

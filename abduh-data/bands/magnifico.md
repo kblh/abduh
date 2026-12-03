@@ -4,6 +4,9 @@ aliases:
   - Magnifico
 countries:
   - "[[slovenia]]"
+location:
+  - 46.13
+  - 14.94
 wikipedia: https://en.wikipedia.org/wiki/Magnifico_(musician)
 website: https://www.magnifico.si
 ---

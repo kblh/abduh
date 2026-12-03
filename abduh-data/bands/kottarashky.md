@@ -6,6 +6,9 @@ countries:
   - "[[bulgaria]]"
 styles:
   - "[[electronic]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/kottarashky.avif
 image_source: https://www.deezer.com/artist/350458
 links:

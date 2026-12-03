@@ -4,6 +4,9 @@ aliases:
   - Tarika
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Tarika_(band)

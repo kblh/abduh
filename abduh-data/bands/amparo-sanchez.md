@@ -4,6 +4,9 @@ aliases:
   - Amparo Sanchez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/amparo-sanchez.avif
 image_source: https://www.deezer.com/artist/338143
 links:

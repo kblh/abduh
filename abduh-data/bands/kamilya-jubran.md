@@ -6,6 +6,9 @@ countries:
   - "[[palestine]]"
 instruments:
   - "[[oud]]"
+location:
+  - 31.9
+  - 35.2
 image: bands/kamilya-jubran.avif
 image_source: https://the.akdn/
 links:

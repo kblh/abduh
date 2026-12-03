@@ -4,6 +4,9 @@ aliases:
   - Joseph Tawadros
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/joseph-tawadros.avif
 image_source: https://en.wikipedia.org/wiki/Joseph_Tawadros
 links:

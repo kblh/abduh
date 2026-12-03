@@ -4,6 +4,9 @@ aliases:
   - Diego El Cigala
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/diego-el-cigala.avif
 image_source: https://www.deezer.com/artist/160741
 links:

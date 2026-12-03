@@ -4,6 +4,9 @@ aliases:
   - Les Amazones de Guinee
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 wikipedia: https://en.wikipedia.org/wiki/Les_Amazones_de_Guin%C3%A9e
 ---
 

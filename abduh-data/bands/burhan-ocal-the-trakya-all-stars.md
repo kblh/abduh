@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/burhan-ocal-the-trakya-all-stars.avif
 image_source: https://www.deezer.com/artist/16858
 ---

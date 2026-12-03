@@ -4,6 +4,9 @@ aliases:
   - Gustavo Cordera
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/gustavo-cordera.avif
 image_source: https://www.deezer.com/artist/269767
 links:

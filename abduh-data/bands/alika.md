@@ -4,6 +4,9 @@ aliases:
   - Alika
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/alika.avif
 image_source: https://www.deezer.com/artist/13990
 ---

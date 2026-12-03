@@ -4,6 +4,9 @@ aliases:
   - Orchestre National de Barbes
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 links:
   - type: wikipedia
     url: https://fr.wikipedia.org/wiki/Orchestre_national_de_Barb%C3%A8s

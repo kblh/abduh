@@ -4,6 +4,9 @@ aliases:
   - Maria Kalaniemi
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/maria-kalaniemi.avif
 image_source: https://en.wikipedia.org/wiki/Maria_Kalaniemi
 links:

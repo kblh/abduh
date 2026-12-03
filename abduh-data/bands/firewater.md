@@ -4,6 +4,9 @@ aliases:
   - Firewater
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/firewater.avif
 image_source: https://www.deezer.com/artist/4043
 links:

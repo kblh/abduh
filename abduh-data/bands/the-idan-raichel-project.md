@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 instruments:
   - "[[piano]]"
+location:
+  - 31.48
+  - 35
 image: bands/the-idan-raichel-project.avif
 image_source: https://www.deezer.com/artist/289630
 links:

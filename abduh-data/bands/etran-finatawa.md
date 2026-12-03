@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[tuareg]]"
   - "[[wodaabe]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/etran-finatawa.avif
 image_source: https://en.wikipedia.org/wiki/Etran_Finatawa
 links:

@@ -4,6 +4,9 @@ aliases:
   - Kimi Djabate
 countries:
   - "[[guinea-bissau]]"
+location:
+  - 12.02
+  - -15.11
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Kimi_Djabat%C3%A9

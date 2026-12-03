@@ -4,6 +4,9 @@ aliases:
   - Positive Black Soul
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/positive-black-soul.avif
 image_source: https://www.deezer.com/artist/67520
 wikipedia: https://en.wikipedia.org/wiki/Positive_Black_Soul

@@ -4,6 +4,9 @@ aliases:
   - Gangbe Brass Band
 countries:
   - "[[benin]]"
+location:
+  - 9.65
+  - 2.34
 image: bands/gangbe-brass-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gangbe_Brass_Band-1,_Bardentreffen_2009_-_by_rs-foto.jpg
 links:

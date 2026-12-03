@@ -4,6 +4,9 @@ aliases:
   - Namgar
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/namgar.avif
 image_source: https://www.deezer.com/search/namgar
 links:

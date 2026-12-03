@@ -4,6 +4,9 @@ aliases:
   - Batata y su Rumba Palenquera
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/batata-y-su-rumba-palenquera.avif
 image_source: https://www.deezer.com/artist/1438370
 ---

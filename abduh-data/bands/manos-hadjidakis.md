@@ -4,6 +4,9 @@ aliases:
   - Manos Hadjidakis
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/manos-hadjidakis.avif
 image_source: https://en.wikipedia.org/wiki/Manos_Hatzidakis
 links:

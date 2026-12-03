@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 tags:
   - "[[woman]]"
 image: bands/hannah-peel.avif

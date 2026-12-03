@@ -4,6 +4,9 @@ aliases:
   - Quique Neira
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/quique-neira.avif
 image_source: https://en.wikipedia.org/wiki/Quique_Neira
 links:

@@ -4,6 +4,9 @@ aliases:
   - Khadja Nin
 countries:
   - "[[burundi]]"
+location:
+  - -3.38
+  - 29.91
 image: bands/khadja-nin.avif
 image_source: https://en.wikipedia.org/wiki/Khadja_Nin
 links:

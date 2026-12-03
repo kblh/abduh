@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 56.81
+  - 24.83
 image: bands/evija-vebere.avif
 image_source: https://evijavebere.bandcamp.com
 links:

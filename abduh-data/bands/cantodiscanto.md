@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/cantodiscanto.avif
 image_source: https://www.womex.com/virtual/medinsud_aps/cantodiscanto
 links:

@@ -4,6 +4,9 @@ aliases:
   - Victor Deme
 countries:
   - "[[burkina-faso]]"
+location:
+  - 12.31
+  - -1.78
 image: bands/victor-deme.avif
 image_source: https://www.deezer.com/artist/68684
 wikipedia: https://en.wikipedia.org/wiki/Victor_D%C3%A9m%C3%A9

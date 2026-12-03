@@ -4,6 +4,9 @@ aliases:
   - Ana Alcaide
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/ana-alcaide.avif
 image_source: https://www.deezer.com/artist/147752
 links:

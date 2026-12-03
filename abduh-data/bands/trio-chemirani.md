@@ -6,6 +6,9 @@ countries:
   - "[[iran]]"
 instruments:
   - "[[perc]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/trio-chemirani.avif
 image_source: https://www.deezer.com/artist/1263090
 links:

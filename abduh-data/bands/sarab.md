@@ -4,6 +4,9 @@ aliases:
   - Sarāb
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/sarab.avif
 image_source: https://sarab.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Abjeez
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/abjeez.avif
 image_source: https://www.deezer.com/artist/333991
 links:

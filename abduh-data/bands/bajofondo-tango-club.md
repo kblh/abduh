@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/bajofondo-tango-club.avif
 image_source: https://commons.wikimedia.org/wiki/File:Bajofondo_Tangoclub.jpg
 links:

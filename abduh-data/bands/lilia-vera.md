@@ -4,6 +4,9 @@ aliases:
   - Lilia Vera
 countries:
   - "[[venezuela]]"
+location:
+  - 7.16
+  - -66.16
 image: bands/lilia-vera.avif
 image_source: https://en.wikipedia.org/wiki/Lilia_Vera
 links:

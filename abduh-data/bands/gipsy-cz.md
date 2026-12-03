@@ -4,6 +4,9 @@ aliases:
   - Gipsy.cz
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/gipsy-cz.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gipsy_CZ_on_stage_at_the_South_Bank.jpg
 links:

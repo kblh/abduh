@@ -4,6 +4,9 @@ aliases:
   - Pepe Habichuela & The Bollywood Strings
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 wikipedia: https://en.wikipedia.org/wiki/Pepe_Habichuela
 ---
 

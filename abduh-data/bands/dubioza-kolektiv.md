@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[ska]]"
   - "[[brass]]"
+location:
+  - 44.18
+  - 17.82
 image: bands/dubioza-kolektiv.avif
 image_source: https://www.deezer.com/artist/334496
 links:

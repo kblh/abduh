@@ -4,6 +4,9 @@ aliases:
   - Vlatko Stefanovski & Miroslav Tadic
 countries:
   - "[[bulgaria]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/vlatko-stefanovski-miroslav-tadic.avif
 image_source: https://commons.wikimedia.org/wiki/File:Vlatko_Stefanovski_in_NYC.jpg
 links:

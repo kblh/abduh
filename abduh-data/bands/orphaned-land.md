@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[sephardic]]"
   - "[[rock]]"
+location:
+  - 31.48
+  - 35
 image: bands/orphaned-land.avif
 image_source: https://en.wikipedia.org/wiki/Orphaned_Land
 ---

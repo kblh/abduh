@@ -7,6 +7,9 @@ countries:
 members:
   - Richard Kroczek
   - Radek Pastrňák
+location:
+  - 49.78
+  - 15.33
 image: bands/buty.avif
 image_source: https://www.deezer.com/artist/1404115
 ---

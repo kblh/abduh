@@ -4,6 +4,9 @@ aliases:
   - Tomatito
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/tomatito.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tomatito_in_2016.jpg
 links:

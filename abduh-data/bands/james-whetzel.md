@@ -4,6 +4,9 @@ aliases:
   - James Whetzel
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/james-whetzel.avif
 image_source: https://www.deezer.com/artist/1065645
 ---

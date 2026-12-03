@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 3.93
+  - -73.08
 tags:
   - "[[woman]]"
 image: bands/lucrecia-dalt.avif

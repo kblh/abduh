@@ -4,6 +4,9 @@ aliases:
   - Radio Tarifa
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/radio-tarifa.avif
 image_source: https://www.deezer.com/artist/6789
 links:

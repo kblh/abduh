@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 9.55
+  - 8
 image: bands/segun-damisa.avif
 image_source: https://www.deezer.com/artist/69034242
 links:

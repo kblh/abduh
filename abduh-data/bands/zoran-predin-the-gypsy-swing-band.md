@@ -4,6 +4,9 @@ aliases:
   - Zoran Predin & The Gypsy Swing Band
 countries:
   - "[[slovenia]]"
+location:
+  - 46.13
+  - 14.94
 image: bands/zoran-predin-the-gypsy-swing-band.avif
 image_source: https://www.deezer.com/artist/309822
 links:

@@ -4,6 +4,9 @@ aliases:
   - East West Orchestra
 countries:
   - "[[bosnia]]"
+location:
+  - 44.18
+  - 17.82
 links:
   - type: website
     url: https://eastwest.ba/east-west-orchestra

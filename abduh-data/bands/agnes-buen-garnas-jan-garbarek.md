@@ -4,6 +4,9 @@ aliases:
   - Agnes Buen Garnas & Jan Garbarek
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/agnes-buen-garnas-jan-garbarek.avif
 image_source: https://www.deezer.com/artist/81022
 ---

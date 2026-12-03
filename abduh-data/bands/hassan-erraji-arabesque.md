@@ -4,6 +4,9 @@ aliases:
   - Hassan Erraji & Arabesque
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/hassan-erraji-arabesque.avif
 image_source: https://worldmusiccentral.org/artist-profiles-hassan-erraji/
 links:

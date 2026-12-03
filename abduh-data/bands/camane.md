@@ -4,6 +4,9 @@ aliases:
   - Camane
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/camane.avif
 image_source: https://www.deezer.com/artist/211401
 links:

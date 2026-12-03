@@ -4,6 +4,9 @@ aliases:
   - The Spy from Cairo
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 bandcamp: https://thespyfromcairo.bandcamp.com
 ---
 

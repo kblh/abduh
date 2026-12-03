@@ -6,6 +6,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[rock]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/king-crimson.avif
 image_source: https://www.treblezine.com/wp-content/uploads/2019/06/king-crimson-red1.jpg.webp
 links:

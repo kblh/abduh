@@ -4,6 +4,9 @@ aliases:
   - Egschiglen
 countries:
   - "[[mongolia]]"
+location:
+  - 46.82
+  - 102.95
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Egschiglen

@@ -4,6 +4,9 @@ aliases:
   - Debademba
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/debademba.avif
 image_source: https://www.deezer.com/artist/1054838
 ---

@@ -4,6 +4,9 @@ aliases:
   - Griff
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 links:
   - type: website
     url: https://www.remi-decker.be/project/griff/

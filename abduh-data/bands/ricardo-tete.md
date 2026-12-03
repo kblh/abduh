@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/ricardo-tete.avif
 image_source: https://www.deezer.com/artist/122622
 links:

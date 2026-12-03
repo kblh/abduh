@@ -4,6 +4,9 @@ aliases:
   - Les Cowboys Fringants
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/les-cowboys-fringants.avif
 image_source: https://www.deezer.com/search/les-cowboys-fringants
 links:

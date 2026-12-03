@@ -12,6 +12,9 @@ members:
   - René van Haren
   - Thomas Geerts
   - Abel de Vries
+location:
+  - 52.3
+  - 5.51
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Zorita_(band)

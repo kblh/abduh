@@ -4,6 +4,9 @@ aliases:
   - Thomas Fersen
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/thomas-fersen.avif
 image_source: https://en.wikipedia.org/wiki/Thomas_Fersen
 links:

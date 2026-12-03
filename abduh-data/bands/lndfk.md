@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[jazz]]"
   - "[[rap]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/lndfk.avif
 image_source: https://lndfk.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Ahmed ma hlad
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ahmed-ma-hlad.avif
 image_source: https://www.deezer.com/artist/97458062
 links:

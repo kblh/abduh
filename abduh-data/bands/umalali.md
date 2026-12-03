@@ -4,6 +4,9 @@ aliases:
   - Umalali
 countries:
   - "[[belize]]"
+location:
+  - 17.2
+  - -88.7
 image: bands/umalali.avif
 image_source: https://en.wikipedia.org/wiki/Umalali
 links:

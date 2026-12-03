@@ -4,6 +4,9 @@ aliases:
   - Beirut
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/beirut.avif
 image_source: https://www.deezer.com/artist/3905
 links:

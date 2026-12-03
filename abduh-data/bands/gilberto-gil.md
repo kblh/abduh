@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[tropicalismo]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/gilberto-gil.avif
 image_source: https://en.wikipedia.org/wiki/Gilberto_Gil
 links:

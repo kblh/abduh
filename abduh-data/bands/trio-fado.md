@@ -4,6 +4,9 @@ aliases:
   - Trio Fado
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/trio-fado.avif
 image_source: https://www.deezer.com/artist/397654
 ---

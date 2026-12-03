@@ -4,6 +4,9 @@ aliases:
   - Hilja Gronfors
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/hilja-gronfors.avif
 image_source: https://www.deezer.com/artist/4601040
 links:

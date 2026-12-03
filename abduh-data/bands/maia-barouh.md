@@ -9,6 +9,9 @@ styles:
   - "[[electronic]]"
   - "[[rap]]"
   - "[[folk]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/maia-barouh.avif
 image_source: https://maiabarouh.bandcamp.com
 links:

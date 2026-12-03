@@ -4,6 +4,9 @@ aliases:
   - Jamie Smith's Mabon
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/jamie-smith-s-mabon.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jamie_Smith%27s_Mabon_2016.jpg
 ---

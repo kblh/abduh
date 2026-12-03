@@ -4,6 +4,9 @@ aliases:
   - Kocani Orkestar
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/kocani-orkestar.avif
 image_source: https://www.deezer.com/artist/11640
 links:

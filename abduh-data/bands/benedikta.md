@@ -4,6 +4,9 @@ aliases:
   - Benedikta
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 links:
   - type: other
     url: https://www.allmusic.com/artist/benedikta-mn0000135454

@@ -8,6 +8,9 @@ styles:
   - "[[folk]]"
 instruments:
   - "[[violin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/sudan-archives.avif
 image_source: https://en.wikipedia.org/wiki/Sudan_Archives
 links:

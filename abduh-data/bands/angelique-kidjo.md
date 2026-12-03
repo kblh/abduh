@@ -4,6 +4,9 @@ aliases:
   - Angelique Kidjo
 countries:
   - "[[benin]]"
+location:
+  - 9.65
+  - 2.34
 image: bands/angelique-kidjo.avif
 image_source: https://en.wikipedia.org/wiki/Ang%C3%A9lique_Kidjo
 links:

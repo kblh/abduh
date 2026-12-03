@@ -4,6 +4,9 @@ aliases:
   - Gjallarhorn
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/gjallarhorn.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gjallarhorn_2.jpg
 links:

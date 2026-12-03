@@ -6,6 +6,9 @@ countries:
   - "[[morocco]]"
 styles:
   - "[[nayda]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/hoba-hoba-spirit.avif
 image_source: https://en.wikipedia.org/wiki/Hoba_Hoba_Spirit
 links:

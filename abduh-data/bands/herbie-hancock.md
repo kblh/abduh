@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/herbie-hancock.avif
 image_source: https://en.wikipedia.org/wiki/Herbie_Hancock
 links:

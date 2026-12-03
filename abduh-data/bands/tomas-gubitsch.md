@@ -4,6 +4,9 @@ aliases:
   - Tomas Gubitsch
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/tomas-gubitsch.avif
 image_source: https://www.deezer.com/artist/1611559
 links:

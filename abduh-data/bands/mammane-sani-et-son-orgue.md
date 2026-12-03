@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 instruments:
   - "[[organ]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/mammane-sani-et-son-orgue.avif
 image_source: https://www.deezer.com/artist/10409534
 ---

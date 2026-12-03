@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 9.65
+  - 2.34
 tags:
   - "[[diaspora]]"
 image: bands/lionel-loueke.avif

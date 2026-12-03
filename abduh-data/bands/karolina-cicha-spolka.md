@@ -4,6 +4,9 @@ aliases:
   - Karolina Cicha & Spolka
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/karolina-cicha-spolka.avif
 image_source: https://www.deezer.com/artist/5377332
 links:

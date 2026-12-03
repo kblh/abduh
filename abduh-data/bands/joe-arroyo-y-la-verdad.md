@@ -4,6 +4,9 @@ aliases:
   - Joe Arroyo y La Verdad
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/joe-arroyo-y-la-verdad.avif
 image_source: https://www.deezer.com/artist/1221505
 links:

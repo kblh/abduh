@@ -11,6 +11,9 @@ members:
   - Chris Stromquist
   - Guy Michael Davis
   - Amy Denio
+location:
+  - 39.5
+  - -99.06
 image: bands/kultur-shock.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kultur_Shock,_2011.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Intik
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/intik.avif
 image_source: https://www.deezer.com/artist/5034
 links:

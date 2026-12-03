@@ -4,6 +4,9 @@ aliases:
   - Pharaoh's Daughter
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/pharaoh-s-daughter.avif
 image_source: https://www.deezer.com/artist/106379
 links:

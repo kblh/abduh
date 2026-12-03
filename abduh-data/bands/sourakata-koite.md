@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 instruments:
   - "[[kora]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/sourakata-koite.avif
 image_source: https://www.deezer.com/artist/274815
 ---

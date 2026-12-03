@@ -4,6 +4,9 @@ aliases:
   - Nawal
 countries:
   - "[[comoros]]"
+location:
+  - -11.65
+  - 43.35
 image: bands/nawal.avif
 image_source: https://en.wikipedia.org/wiki/Nawal_(musician)
 links:

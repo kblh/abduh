@@ -4,6 +4,9 @@ aliases:
   - Huong Thanh
 countries:
   - "[[vietnam]]"
+location:
+  - 16.66
+  - 106.29
 image: bands/huong-thanh.avif
 image_source: https://commons.wikimedia.org/wiki/File:Flickr_-_dalbera_-_Huong_Thanh_Trio,_(mus%C3%A9e_Guimet,_Paris)_(8).jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mbongwana Star
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/mbongwana-star.avif
 image_source: https://www.deezer.com/artist/7632910
 links:

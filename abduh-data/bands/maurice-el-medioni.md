@@ -8,6 +8,9 @@ styles:
   - "[[chaabi]]"
 instruments:
   - "[[piano]]"
+location:
+  - 28.19
+  - 2.6
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Maurice_El_Medioni

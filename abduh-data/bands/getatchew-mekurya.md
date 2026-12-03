@@ -6,6 +6,9 @@ countries:
   - "[[ethiopia]]"
 instruments:
   - "[[sax]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/getatchew-mekurya.avif
 image_source: https://commons.wikimedia.org/wiki/File:Getatchew_Mekuria_(cropped).jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Said Chraibi
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/said-chraibi.avif
 image_source: https://www.deezer.com/artist/1263350
 ---

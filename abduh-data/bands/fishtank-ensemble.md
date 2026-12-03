@@ -4,6 +4,9 @@ aliases:
   - Fishtank Ensemble
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/fishtank-ensemble.avif
 image_source: https://en.wikipedia.org/wiki/Fishtank_Ensemble
 links:

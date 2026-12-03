@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/alif-hilal.avif
 image_source: https://lyrapramuk.bandcamp.com
 links:

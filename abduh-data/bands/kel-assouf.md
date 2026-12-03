@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 styles:
   - "[[tuareg]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/kel-assouf.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kel_Assouf_at_Womad_Fuerteventura.jpg
 links:

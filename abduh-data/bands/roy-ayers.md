@@ -9,6 +9,9 @@ styles:
   - "[[funk]]"
 instruments:
   - "[[vibraphone]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/roy-ayers.avif
 image_source: https://commons.wikimedia.org/wiki/File:Roy_Ayers_1.jpg
 links:

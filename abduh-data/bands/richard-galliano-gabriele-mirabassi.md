@@ -7,6 +7,9 @@ countries:
 members:
   - "[[richard-galliano]]"
   - Gabriele Mirabassi
+location:
+  - 46.61
+  - 2.34
 image: bands/richard-galliano-gabriele-mirabassi.avif
 image_source: https://commons.wikimedia.org/wiki/File:RichardGalliano_Stockholm20090715.jpg
 links:

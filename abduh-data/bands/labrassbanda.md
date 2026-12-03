@@ -4,6 +4,9 @@ aliases:
   - LaBrassBanda
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/labrassbanda.avif
 image_source: https://commons.wikimedia.org/wiki/File:LaBrassBanda_(ZMF_2017)_IMGP6852.jpg
 wikipedia: https://en.wikipedia.org/wiki/LaBrassBanda

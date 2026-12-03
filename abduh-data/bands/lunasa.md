@@ -4,6 +4,9 @@ aliases:
   - Lunasa
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/lunasa.avif
 image_source: https://commons.wikimedia.org/wiki/File:Photo_-_Festival_de_Cornouaille_2013_-_Lúnasa_en_concert_le_25_juillet_-_035.jpg
 links:

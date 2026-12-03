@@ -4,6 +4,9 @@ aliases:
   - Matt Molloy
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/matt-molloy.avif
 image_source: https://commons.wikimedia.org/wiki/File:Matt_Molloy.jpg
 ---

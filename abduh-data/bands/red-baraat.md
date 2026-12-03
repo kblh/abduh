@@ -4,6 +4,9 @@ aliases:
   - Red Baraat
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/red-baraat.avif
 image_source: https://commons.wikimedia.org/wiki/File:Red_Baraat_17.jpg
 links:

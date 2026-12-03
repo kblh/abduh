@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[kora]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/jayme-stone-mansa-sissoko.avif
 image_source: https://www.deezer.com/artist/99486662
 ---

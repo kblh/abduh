@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/floex.avif
 image_source: https://www.minorityrecords.com/upload/images/765_765/floex-2[2].png
 links:

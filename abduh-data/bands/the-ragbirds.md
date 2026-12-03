@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/the-ragbirds.avif
 image_source: https://en.wikipedia.org/wiki/The_Ragbirds
 links:

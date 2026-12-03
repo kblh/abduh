@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 styles:
   - "[[rap]]"
+location:
+  - 17.35
+  - 9.32
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Zara_Moussa

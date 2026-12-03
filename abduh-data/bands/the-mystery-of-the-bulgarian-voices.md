@@ -6,6 +6,9 @@ countries:
   - "[[bulgaria]]"
 styles:
   - "[[a-capella]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/the-mystery-of-the-bulgarian-voices.avif
 image_source: https://www.deezer.com/artist/13702949
 links:

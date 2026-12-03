@@ -4,6 +4,9 @@ aliases:
   - Balla Kouyate & World Vision
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[griot]]"
 ---

@@ -4,6 +4,9 @@ aliases:
   - Mamar Kassey
 countries:
   - "[[niger]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/mamar-kassey.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mamar_Kassey_-_Festival_du_Bout_du_Monde_2014_-_020.jpg
 links:

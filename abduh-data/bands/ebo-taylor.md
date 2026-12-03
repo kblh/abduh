@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/ebo-taylor.avif
 image_source: https://www.deezer.com/artist/336332
 links:

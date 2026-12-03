@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/geoff-berner.avif
 image_source: https://commons.wikimedia.org/wiki/File:Geoff_Berner_Hulen.jpg
 links:

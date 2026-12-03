@@ -4,6 +4,9 @@ aliases:
   - Francoise Atlan
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Fran%C3%A7oise_Atlan

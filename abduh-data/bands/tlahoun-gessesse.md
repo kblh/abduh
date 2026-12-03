@@ -4,6 +4,9 @@ aliases:
   - Tlahoun Gessesse
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/tlahoun-gessesse.avif
 image_source: https://en.wikipedia.org/wiki/Tilahun_Gessesse
 links:

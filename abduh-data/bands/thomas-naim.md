@@ -9,6 +9,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/thomas-naim.avif
 image_source: https://open.spotify.com/artist/7a1kUVqfVog6WvCtb65X6W
 links:

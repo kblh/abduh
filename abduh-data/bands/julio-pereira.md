@@ -4,6 +4,9 @@ aliases:
   - Julio Pereira
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/julio-pereira.avif
 image_source: https://www.deezer.com/artist/125812
 links:

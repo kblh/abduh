@@ -4,6 +4,9 @@ aliases:
   - Jimi Tenor and Kabukabu
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/jimi-tenor-and-kabukabu.avif
 image_source: https://commons.wikimedia.org/wiki/File:JimiTenor.jpg
 links:

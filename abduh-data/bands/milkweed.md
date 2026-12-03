@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[folk]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: spotify
     url: https://open.spotify.com/artist/2n8wLKXfDnrSoZ9hKffIVW

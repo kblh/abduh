@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/astor-piazzolla.avif
 image_source: https://commons.wikimedia.org/wiki/File:Astor_Piazzolla.jpg
 links:

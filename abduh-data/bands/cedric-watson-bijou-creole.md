@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[cajun]]"
   - "[[zydeco]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/cedric-watson-bijou-creole.avif
 image_source: https://commons.wikimedia.org/wiki/File:Cedric_Watson_(48764369323)_(cropped).jpg
 links:

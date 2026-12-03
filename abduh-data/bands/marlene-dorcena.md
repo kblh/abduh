@@ -4,6 +4,9 @@ aliases:
   - Marlene Dorcena
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/marlene-dorcena.avif
 image_source: https://www.deezer.com/artist/68866
 ---

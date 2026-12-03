@@ -4,6 +4,9 @@ aliases:
   - Bustan Abraham
 countries:
   - "[[israel]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[politic]]"
 image: bands/bustan-abraham.avif

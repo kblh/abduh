@@ -4,6 +4,9 @@ aliases:
   - Deolinda
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/deolinda.avif
 image_source: https://www.deezer.com/artist/99991
 links:

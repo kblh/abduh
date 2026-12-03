@@ -4,6 +4,9 @@ aliases:
   - Ilgi
 countries:
   - "[[latvia-lotyssko]]"
+location:
+  - 56.81
+  - 24.83
 image: bands/ilgi.avif
 image_source: https://www.deezer.com/artist/5353903
 links:

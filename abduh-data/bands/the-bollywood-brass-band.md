@@ -4,6 +4,9 @@ aliases:
   - The Bollywood Brass Band
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/The_Bollywood_Brass_Band

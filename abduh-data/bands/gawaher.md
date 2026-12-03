@@ -4,6 +4,9 @@ aliases:
   - Gawaher
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Gawaher

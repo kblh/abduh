@@ -4,6 +4,9 @@ aliases:
   - Carlos Puebla
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/carlos-puebla.avif
 image_source: https://es.wikipedia.org/wiki/Carlos_Puebla
 links:

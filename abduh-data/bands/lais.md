@@ -6,6 +6,9 @@ countries:
   - "[[belgium]]"
 styles:
   - "[[a-capella]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/lais.avif
 image_source: https://en.wikipedia.org/wiki/La%C3%AFs_(band)
 links:

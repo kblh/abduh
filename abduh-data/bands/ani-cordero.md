@@ -4,6 +4,9 @@ aliases:
   - Ani Cordero
 countries:
   - "[[puerto-rico]]"
+location:
+  - 18.2
+  - -66.5
 image: bands/ani-cordero.avif
 image_source: https://www.deezer.com/artist/5825620
 links:

@@ -4,6 +4,9 @@ aliases:
   - Roby Lakatos
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/roby-lakatos.avif
 image_source: https://commons.wikimedia.org/wiki/File:Roby_Lakatos_2014.jpg
 links:

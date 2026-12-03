@@ -4,6 +4,9 @@ aliases:
   - Kiril
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Kiril_D%C5%BEajkovski

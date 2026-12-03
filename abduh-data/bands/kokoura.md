@@ -4,6 +4,9 @@ aliases:
   - Kokoura
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 links:
   - type: other
     url: https://www.radiostar.club/artist/Kokoura

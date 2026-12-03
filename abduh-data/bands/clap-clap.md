@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/clap-clap.avif
 image_source: https://clapclap.bandcamp.com
 links:

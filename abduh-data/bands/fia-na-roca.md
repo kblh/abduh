@@ -4,6 +4,9 @@ aliases:
   - Fia na Roca
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://es.wikipedia.org/wiki/Fia_na_Roca

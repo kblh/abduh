@@ -4,6 +4,9 @@ aliases:
   - Sussan Deyhim
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/sussan-deyhim.avif
 image_source: https://www.deezer.com/artist/145168
 links:

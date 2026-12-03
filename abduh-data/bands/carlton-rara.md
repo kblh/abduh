@@ -4,6 +4,9 @@ aliases:
   - Carlton Rara
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/carlton-rara.avif
 image_source: https://www.deezer.com/artist/184756
 ---

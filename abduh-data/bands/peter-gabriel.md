@@ -4,6 +4,9 @@ aliases:
   - Peter Gabriel
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/peter-gabriel.avif
 image_source: https://www.deezer.com/artist/1048
 links:

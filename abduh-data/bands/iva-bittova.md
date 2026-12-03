@@ -4,6 +4,9 @@ aliases:
   - Iva Bittova
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/iva-bittova.avif
 image_source: https://www.deezer.com/artist/266670
 links:

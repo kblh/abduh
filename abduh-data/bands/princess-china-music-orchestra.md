@@ -4,4 +4,7 @@ aliases:
   - Princess China Music Orchestra
 countries:
   - "[[china]]"
+location:
+  - 36.61
+  - 103.87
 ---

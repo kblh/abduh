@@ -6,6 +6,9 @@ countries:
   - "[[ivory-coast-cote-d-ivoire]]"
 styles:
   - "[[raggae]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/tiken-jah-fakoly.avif
 image_source: https://en.wikipedia.org/wiki/Tiken_Jah_Fakoly
 links:

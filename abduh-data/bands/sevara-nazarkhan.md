@@ -4,6 +4,9 @@ aliases:
   - Sevara Nazarkhan
 countries:
   - "[[uzbekistan]]"
+location:
+  - 41.75
+  - 63.2
 image: bands/sevara-nazarkhan.avif
 image_source: https://en.wikipedia.org/wiki/Sevara_Nazarkhan
 links:

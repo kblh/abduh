@@ -4,6 +4,9 @@ aliases:
   - George Dalaras
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/george-dalaras.avif
 image_source: https://www.deezer.com/artist/10694
 ---

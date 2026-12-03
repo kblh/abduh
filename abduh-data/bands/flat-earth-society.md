@@ -4,6 +4,9 @@ aliases:
   - Flat Earth Society
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/flat-earth-society.avif
 image_source: https://www.deezer.com/artist/94865
 links:

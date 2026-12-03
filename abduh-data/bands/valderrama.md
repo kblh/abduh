@@ -4,6 +4,9 @@ aliases:
   - Valderrama
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://es.wikipedia.org/wiki/Valderrama_(cantante)

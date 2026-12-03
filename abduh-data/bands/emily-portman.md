@@ -4,6 +4,9 @@ aliases:
   - Emily Portman
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/emily-portman.avif
 image_source: https://en.wikipedia.org/wiki/Emily_Portman
 links:

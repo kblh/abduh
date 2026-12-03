@@ -4,6 +4,9 @@ aliases:
   - Camila Moreno
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Camila_Moreno

@@ -4,6 +4,9 @@ aliases:
   - Kal
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/kal.avif
 image_source: https://commons.wikimedia.org/wiki/File:ŠLF_2017-KAL_032.jpg
 links:

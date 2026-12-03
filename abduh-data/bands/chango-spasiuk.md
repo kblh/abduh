@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/chango-spasiuk.avif
 image_source: https://commons.wikimedia.org/wiki/File:Chango_spasiuk_Warszawa7mar2009.jpg
 links:

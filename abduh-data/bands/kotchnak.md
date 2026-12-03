@@ -4,6 +4,9 @@ aliases:
   - Kotchnak
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 image: bands/kotchnak.avif
 image_source: https://www.deezer.com/artist/1394911
 ---

@@ -4,6 +4,9 @@ aliases:
   - Sia Tolno
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/sia-tolno.avif
 image_source: https://www.deezer.com/search/sia-tolno
 links:

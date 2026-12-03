@@ -4,6 +4,9 @@ aliases:
   - Gabi Lunca
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 image: bands/gabi-lunca.avif
 image_source: https://www.deezer.com/artist/180037
 links:

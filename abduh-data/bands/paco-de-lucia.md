@@ -4,6 +4,9 @@ aliases:
   - Paco de Lucia
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/paco-de-lucia.avif
 image_source: https://commons.wikimedia.org/wiki/File:Paco_de_Luc%C3%ADa_4.jpg
 links:

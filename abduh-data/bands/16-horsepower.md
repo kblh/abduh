@@ -8,6 +8,9 @@ styles:
   - "[[country]]"
   - "[[bluegrass]]"
   - "[[appalachian]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/16-horsepower.avif
 image_source: https://www.deezer.com/artist/1414
 links:

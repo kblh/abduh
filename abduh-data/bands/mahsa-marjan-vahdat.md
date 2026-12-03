@@ -4,6 +4,9 @@ aliases:
   - Mahsa & Marjan Vahdat
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/mahsa-marjan-vahdat.avif
 image_source: https://commons.wikimedia.org/wiki/File:Persian_vocalist_Mahsa_Vahdat_2018.jpg
 links:

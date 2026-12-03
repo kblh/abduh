@@ -4,6 +4,9 @@ aliases:
   - Boni Gnahore
 countries:
   - "[[ivory-coast-cote-d-ivoire]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/boni-gnahore.avif
 image_source: https://www.deezer.com/artist/57064
 links:

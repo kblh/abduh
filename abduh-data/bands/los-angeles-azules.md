@@ -6,6 +6,9 @@ countries:
   - "[[mexico]]"
 styles:
   - "[[cumbia]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/los-angeles-azules.avif
 image_source: https://en.wikipedia.org/wiki/Los_%C3%81ngeles_Azules
 links:

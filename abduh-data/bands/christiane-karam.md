@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/christiane-karam.avif
 image_source: https://college.berklee.edu/node/1049267
 links:

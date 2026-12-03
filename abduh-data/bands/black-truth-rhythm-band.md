@@ -4,6 +4,9 @@ aliases:
   - Black Truth Rhythm Band
 countries:
   - "[[trinidad-and-tobago]]"
+location:
+  - 10.5
+  - -61.3
 image: bands/black-truth-rhythm-band.avif
 image_source: https://www.deezer.com/artist/1351505
 ---

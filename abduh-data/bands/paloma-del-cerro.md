@@ -4,6 +4,9 @@ aliases:
   - Paloma del Cerro
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 tags:
   - "[[woman]]"
 image: bands/paloma-del-cerro.avif

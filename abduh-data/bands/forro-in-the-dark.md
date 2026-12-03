@@ -7,6 +7,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Forro_in_the_Dark

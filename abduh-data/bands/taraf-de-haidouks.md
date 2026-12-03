@@ -4,6 +4,9 @@ aliases:
   - Taraf de Haidouks
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 image: bands/taraf-de-haidouks.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tarafdehaïdouks.jpg
 links:

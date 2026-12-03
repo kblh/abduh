@@ -4,6 +4,9 @@ aliases:
   - Zap Mama
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/zap-mama.avif
 image_source: https://www.deezer.com/artist/2078
 links:

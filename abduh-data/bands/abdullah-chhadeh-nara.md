@@ -4,6 +4,9 @@ aliases:
   - Abdullah Chhadeh & Nara
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/abdullah-chhadeh-nara.avif
 image_source: https://www.deezer.com/artist/178080167
 ---

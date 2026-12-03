@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/jakob-bro.avif
 image_source: https://open.spotify.com/artist/6slrkfC61k7yWM5Hl5USES
 links:

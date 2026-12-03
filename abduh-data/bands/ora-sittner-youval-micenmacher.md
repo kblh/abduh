@@ -7,4 +7,7 @@ countries:
   - "[[yemen]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 ---

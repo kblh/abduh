@@ -4,6 +4,9 @@ aliases:
   - Ultra High Flamenco
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/ultra-high-flamenco.avif
 image_source: https://www.deezer.com/artist/355464
 ---

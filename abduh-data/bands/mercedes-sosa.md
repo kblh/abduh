@@ -4,6 +4,9 @@ aliases:
   - Mercedes Sosa
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 tags:
   - "[[woman]]"
 image: bands/mercedes-sosa.avif

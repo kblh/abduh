@@ -4,6 +4,9 @@ aliases:
   - Hans Ludemann & Trio Ivoire
 countries:
   - "[[ivory-coast-cote-d-ivoire]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/hans-ludemann-trio-ivoire.avif
 image_source: https://www.deezer.com/artist/4024972
 ---

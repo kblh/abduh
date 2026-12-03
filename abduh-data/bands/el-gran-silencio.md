@@ -4,6 +4,9 @@ aliases:
   - El Gran Silencio
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/el-gran-silencio.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gran_silencio_mty.JPG
 links:

@@ -4,6 +4,9 @@ aliases:
   - Malia
 countries:
   - "[[malawi]]"
+location:
+  - -13.17
+  - 34.19
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Malia_(singer)

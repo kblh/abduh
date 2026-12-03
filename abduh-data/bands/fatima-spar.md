@@ -6,6 +6,9 @@ countries:
   - "[[austria]]"
 styles:
   - "[[jazz]]"
+location:
+  - 47.61
+  - 14.08
 tags:
   - "[[turkish]]"
 ---

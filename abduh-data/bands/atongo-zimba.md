@@ -4,6 +4,9 @@ aliases:
   - Atongo Zimba
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 wikipedia: https://en.wikipedia.org/wiki/Atongo_Zimba
 ---
 

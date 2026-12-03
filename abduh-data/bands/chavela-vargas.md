@@ -4,6 +4,9 @@ aliases:
   - Chavela Vargas
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/chavela-vargas.avif
 image_source: https://en.wikipedia.org/wiki/Chavela_Vargas
 links:

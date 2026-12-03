@@ -8,6 +8,9 @@ members:
   - Greta Bondesson
   - Stella Bondesson
   - Sunniva Bondesson
+location:
+  - 62.81
+  - 16.6
 image: bands/baskery.avif
 image_source: https://www.deezer.com/artist/333270
 links:

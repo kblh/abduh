@@ -8,6 +8,9 @@ members:
   - Ágnes Herczku
   - Ági Szalóki
   - Szilvia Bognár
+location:
+  - 47.2
+  - 19.36
 ---
 
 Společný projekt tří maďarských zpěvaček, Ágnes Herczku, Ági Szalókiové a Szilvie Bognárové. Jejich společné album Szájról szájra („Z huby do huby“) vyšlo v roce 2007 u labelu FolkEurópa.

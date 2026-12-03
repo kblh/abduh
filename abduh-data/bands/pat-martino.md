@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/pat-martino.avif
 image_source: https://open.spotify.com/artist/4DlMMgnldzX6OkCskmeGKz
 links:

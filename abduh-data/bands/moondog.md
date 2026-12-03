@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[new-york]]"
 image: bands/moondog.avif

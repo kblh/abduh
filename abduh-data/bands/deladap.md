@@ -4,6 +4,9 @@ aliases:
   - Deladap
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/deladap.avif
 image_source: https://www.deezer.com/artist/364867
 ---

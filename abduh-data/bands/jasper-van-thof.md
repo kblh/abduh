@@ -4,6 +4,9 @@ aliases:
   - Jasper Van 'tHof
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/jasper-van-thof.avif
 image_source: https://www.deezer.com/search/jasper-van-thof
 links:

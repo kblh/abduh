@@ -4,6 +4,9 @@ aliases:
   - Jeff Lang
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/jeff-lang.avif
 image_source: https://en.wikipedia.org/wiki/Jeff_Lang
 links:

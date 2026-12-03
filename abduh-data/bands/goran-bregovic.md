@@ -6,6 +6,9 @@ countries:
   - "[[bosnia]]"
 members:
   - Bijelo Dugme
+location:
+  - 44.18
+  - 17.82
 image: bands/goran-bregovic.avif
 image_source: https://www.deezer.com/artist/640
 links:

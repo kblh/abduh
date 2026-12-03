@@ -4,6 +4,9 @@ aliases:
   - Matto Congrio
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/matto-congrio.avif
 image_source: https://www.deezer.com/artist/115905
 links:

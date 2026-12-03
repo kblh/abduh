@@ -12,6 +12,9 @@ members:
   - Frédéric Peyron
   - Idir Derdiche
   - Grégory Mavridorakis
+location:
+  - 46.61
+  - 2.34
 image: bands/dub-incorporation.avif
 image_source: https://en.wikipedia.org/wiki/Dub_Inc
 links:

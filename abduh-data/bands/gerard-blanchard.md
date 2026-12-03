@@ -4,6 +4,9 @@ aliases:
   - Gerard Blanchard
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/gerard-blanchard.avif
 image_source: https://www.deezer.com/search/gerard-blanchard
 links:

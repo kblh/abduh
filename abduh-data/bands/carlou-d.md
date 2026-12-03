@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 styles:
   - "[[rap]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/carlou-d.avif
 image_source: https://carloud.bandcamp.com
 links:

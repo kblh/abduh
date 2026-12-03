@@ -4,6 +4,9 @@ aliases:
   - Ramiro Musotto
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/ramiro-musotto.avif
 image_source: https://www.deezer.com/artist/99975
 ---

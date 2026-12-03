@@ -4,6 +4,9 @@ aliases:
   - Manu Chao
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/manu-chao.avif
 image_source: https://commons.wikimedia.org/wiki/File:Manu_Chau_45.jpg
 wikipedia: https://en.wikipedia.org/wiki/Manu_Chao

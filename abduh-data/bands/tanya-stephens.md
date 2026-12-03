@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[raggae]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/tanya-stephens.avif
 image_source: https://en.wikipedia.org/wiki/Tanya_Stephens
 links:

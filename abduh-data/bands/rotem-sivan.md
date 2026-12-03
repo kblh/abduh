@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[new-york]]"
 image: bands/rotem-sivan.avif

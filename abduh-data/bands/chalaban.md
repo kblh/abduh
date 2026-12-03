@@ -4,6 +4,9 @@ aliases:
   - Chalaban
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/chalaban.avif
 image_source: https://www.deezer.com/artist/1290653
 ---

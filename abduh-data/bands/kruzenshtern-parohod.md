@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/kruzenshtern-parohod.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kruzenshtern_i_parohod_-_hutz-mi-ze_2_festival_-_kibbutz_Parod,Israel_-_22Aug2008.jpg
 links:

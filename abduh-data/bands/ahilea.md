@@ -4,6 +4,9 @@ aliases:
   - Ahilea
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/ahilea.avif
 image_source: https://www.deezer.com/artist/170123
 ---

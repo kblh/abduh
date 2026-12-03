@@ -4,6 +4,9 @@ aliases:
   - Roce
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/roce.avif
 image_source: https://commons.wikimedia.org/wiki/File:Roc%C3%A9_2013_studio.jpg
 links:

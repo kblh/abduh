@@ -4,6 +4,9 @@ aliases:
   - Tony Gatlif
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/tony-gatlif.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tony_Gatlif_(2016).jpg
 links:

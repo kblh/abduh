@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - 31.48
+  - 35
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Itamar_Borochov

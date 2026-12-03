@@ -4,6 +4,9 @@ aliases:
   - Djivan Gasparyan
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 image: bands/djivan-gasparyan.avif
 image_source: https://en.wikipedia.org/wiki/Djivan_Gasparyan
 links:

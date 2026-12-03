@@ -4,6 +4,9 @@ aliases:
   - Valentin Clastrier
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/valentin-clastrier.avif
 image_source: https://www.deezer.com/artist/4544803
 links:

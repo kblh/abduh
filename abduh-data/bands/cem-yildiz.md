@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/cem-yildiz.avif
 image_source: https://moods.ch/en/magazine/cem-yildiz-the-modern-day-asik
 links:

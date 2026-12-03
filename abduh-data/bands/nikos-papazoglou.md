@@ -4,6 +4,9 @@ aliases:
   - Nikos Papazoglou
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/nikos-papazoglou.avif
 image_source: https://www.deezer.com/artist/100348
 links:

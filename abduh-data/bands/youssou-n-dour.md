@@ -4,6 +4,9 @@ aliases:
   - Youssou N'Dour
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/youssou-n-dour.avif
 image_source: https://www.deezer.com/artist/203
 links:

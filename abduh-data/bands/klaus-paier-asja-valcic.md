@@ -4,6 +4,9 @@ aliases:
   - Klaus Paier & Asja Valcic
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/klaus-paier-asja-valcic.avif
 image_source: https://www.deezer.com/artist/4768845
 ---

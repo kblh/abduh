@@ -4,6 +4,9 @@ aliases:
   - Stoyan Yankoulov & Elitsa Todorova
 countries:
   - "[[bulgaria]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/stoyan-yankoulov-elitsa-todorova.avif
 image_source: https://www.deezer.com/artist/4611630
 links:

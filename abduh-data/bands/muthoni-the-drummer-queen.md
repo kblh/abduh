@@ -4,6 +4,9 @@ aliases:
   - Muthoni the Drummer Queen
 countries:
   - "[[kenya]]"
+location:
+  - 0.6
+  - 37.79
 image: bands/muthoni-the-drummer-queen.avif
 image_source: https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2019_-_Muthoni_Drummer_Queen_-_039.jpg
 wikipedia: https://en.wikipedia.org/wiki/Muthoni_Drummer_Queen

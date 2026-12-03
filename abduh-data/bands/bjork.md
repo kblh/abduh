@@ -4,6 +4,9 @@ aliases:
   - Bjork
 countries:
   - "[[island]]"
+location:
+  - 65.07
+  - -18.76
 image: bands/bjork.avif
 image_source: https://commons.wikimedia.org/wiki/File:Bjork_Orkestral_Paris_(cropped).png
 links:

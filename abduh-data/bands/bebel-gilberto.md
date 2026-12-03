@@ -4,6 +4,9 @@ aliases:
   - Bebel Gilberto
 countries:
   - "[[brasil]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/bebel-gilberto.avif
 image_source: https://www.deezer.com/artist/1918
 links:

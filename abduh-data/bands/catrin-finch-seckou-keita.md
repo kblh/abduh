@@ -4,6 +4,9 @@ aliases:
   - Catrin Finch, Seckou Keita
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/catrin-finch-seckou-keita.avif
 image_source: https://www.deezer.com/artist/419801
 wikipedia: https://en.wikipedia.org/wiki/Catrin_Finch

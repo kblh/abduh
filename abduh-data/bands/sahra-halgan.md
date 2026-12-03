@@ -4,6 +4,9 @@ aliases:
   - Sahra Halgan
 countries:
   - "[[somalia]]"
+location:
+  - 4.75
+  - 45.73
 image: bands/sahra-halgan.avif
 image_source: https://www.deezer.com/artist/4065585
 wikipedia: https://en.wikipedia.org/wiki/Sahra_Halgan

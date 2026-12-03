@@ -9,6 +9,9 @@ members:
   - Jean-Philippe Marthély
   - Jean-Claude Naimro
   - Georges Décimus
+location:
+  - 46.61
+  - 2.34
 image: bands/kassav.avif
 image_source: https://www.deezer.com/artist/16242
 links:

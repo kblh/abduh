@@ -4,6 +4,9 @@ aliases:
   - Hamon Martin Quintet
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/hamon-martin-quintet.avif
 image_source: https://www.deezer.com/artist/875469
 links:

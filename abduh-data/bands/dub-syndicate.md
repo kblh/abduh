@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[dub]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/dub-syndicate.avif
 image_source: https://www.deezer.com/artist/9127
 ---

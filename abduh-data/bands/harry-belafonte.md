@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[calypso]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/harry-belafonte.avif
 image_source: https://commons.wikimedia.org/wiki/File:Harry_Belafonte_1983.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Rim Banna
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 image: bands/rim-banna.avif
 image_source: https://commons.wikimedia.org/wiki/File:Musikk_for_Gaza,_Oslo_3.9.2014_(cropped).jpg
 wikipedia: https://en.wikipedia.org/wiki/Rim_Banna

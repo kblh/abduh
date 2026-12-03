@@ -4,6 +4,9 @@ aliases:
   - Maddy Prior & Carnival Band
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/maddy-prior-carnival-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Maddy_Prior_7_(cropped).jpg
 links:

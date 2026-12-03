@@ -4,6 +4,9 @@ aliases:
   - Oreka TX
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/oreka-tx.avif
 image_source: https://www.deezer.com/artist/115419
 ---

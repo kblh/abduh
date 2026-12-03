@@ -4,6 +4,9 @@ aliases:
   - Ulla Pirttijarvi
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/ulla-pirttijarvi.avif
 image_source: https://www.deezer.com/artist/1492417
 links:

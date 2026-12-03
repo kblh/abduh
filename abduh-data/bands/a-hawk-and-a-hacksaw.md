@@ -4,6 +4,9 @@ aliases:
   - A Hawk And A Hacksaw
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/a-hawk-and-a-hacksaw.avif
 image_source: https://www.deezer.com/artist/419514
 links:

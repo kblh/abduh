@@ -4,6 +4,9 @@ aliases:
   - Sierra Maestra
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/sierra-maestra.avif
 image_source: https://www.deezer.com/artist/12404
 links:

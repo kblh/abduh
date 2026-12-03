@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/yasmin-levy.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yasmin_Levy_-_Festival_du_Bout_du_Monde_2013_-_012.jpg
 links:

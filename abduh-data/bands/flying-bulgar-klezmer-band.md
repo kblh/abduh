@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Flying_Bulgar_Klezmer_Band

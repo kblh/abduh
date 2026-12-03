@@ -4,6 +4,9 @@ aliases:
   - Savourna Stevenson
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Savourna_Stevenson

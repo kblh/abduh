@@ -4,6 +4,9 @@ aliases:
   - Celia Cruz
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/celia-cruz.avif
 image_source: https://commons.wikimedia.org/wiki/File:Celia_Cruz_1957_color.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[greenland]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 74.77
+  - -41.5
 image: bands/rasmus-lyberth-band.avif
 image_source: https://www.deezer.com/artist/4051056
 links:

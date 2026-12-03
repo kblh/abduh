@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[violin]]"
+location:
+  - 22.93
+  - 79.59
 wikipedia: https://en.wikipedia.org/wiki/Kala_Ramnath
 ---
 

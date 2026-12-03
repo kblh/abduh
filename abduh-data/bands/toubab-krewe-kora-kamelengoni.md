@@ -4,6 +4,9 @@ aliases:
   - Toubab Krewe @kora @kamelengoni
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/toubab-krewe-kora-kamelengoni.avif
 image_source: https://www.deezer.com/artist/390582
 ---

@@ -4,6 +4,9 @@ aliases:
   - Uusikuu
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/uusikuu.avif
 image_source: https://www.deezer.com/artist/416691
 links:

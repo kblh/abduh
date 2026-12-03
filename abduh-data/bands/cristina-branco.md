@@ -4,6 +4,9 @@ aliases:
   - Cristina Branco
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/cristina-branco.avif
 image_source: https://www.deezer.com/artist/4684
 ---

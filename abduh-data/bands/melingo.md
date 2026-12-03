@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/melingo.avif
 image_source: https://commons.wikimedia.org/wiki/File:20070816_116_Melingo_Central-2.jpg
 links:

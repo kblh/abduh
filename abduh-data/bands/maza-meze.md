@@ -4,6 +4,9 @@ aliases:
   - Maza Meze
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/maza-meze.avif
 image_source: https://www.deezer.com/artist/1697889
 ---

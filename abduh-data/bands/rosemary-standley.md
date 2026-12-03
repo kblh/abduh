@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[france]]"
   - "[[usa]]"
+location:
+  - 46.61
+  - 2.34
 tags:
   - "[[woman]]"
 image: bands/rosemary-standley.avif

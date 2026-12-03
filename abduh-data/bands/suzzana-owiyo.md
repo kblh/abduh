@@ -4,6 +4,9 @@ aliases:
   - Suzzana Owiyo
 countries:
   - "[[kenya]]"
+location:
+  - 0.6
+  - 37.79
 image: bands/suzzana-owiyo.avif
 image_source: https://www.deezer.com/artist/300245
 links:

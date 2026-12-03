@@ -4,6 +4,9 @@ aliases:
   - Osvaldo Montes & Anibal Arias
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/osvaldo-montes-anibal-arias.avif
 image_source: https://www.deezer.com/artist/107150
 links:

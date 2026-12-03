@@ -4,6 +4,9 @@ aliases:
   - Zita Swoon Group
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 wikipedia: https://en.wikipedia.org/wiki/Zita_Swoon
 ---
 

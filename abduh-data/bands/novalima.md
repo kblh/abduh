@@ -4,6 +4,9 @@ aliases:
   - Novalima
 countries:
   - "[[peru]]"
+location:
+  - -9.19
+  - -74.39
 image: bands/novalima.avif
 image_source: https://www.deezer.com/artist/16870
 ---

@@ -4,6 +4,9 @@ aliases:
   - Chants Sacres Gitans en Povence
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/chants-sacres-gitans-en-povence.avif
 image_source: https://mediaterranee.com/2612011-escale-marseille-des-chants-sacres-en-provence.html
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mahotella Queens
 countries:
   - "[[south-africa]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/mahotella-queens.avif
 image_source: https://www.deezer.com/artist/12494
 links:

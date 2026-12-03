@@ -4,6 +4,9 @@ aliases:
   - Stockholm Lisboa Project
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Stockholm_Lisboa_Project

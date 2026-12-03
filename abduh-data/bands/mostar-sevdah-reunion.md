@@ -6,6 +6,9 @@ countries:
   - "[[bosnia]]"
 styles:
   - "[[sevdah]]"
+location:
+  - 44.18
+  - 17.82
 image: bands/mostar-sevdah-reunion.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mostar_Sevdah_Reunion_and_Dragi_Sestic.jpg
 links:

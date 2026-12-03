@@ -4,6 +4,9 @@ aliases:
   - Pekko Kappi
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/pekko-kappi.avif
 image_source: https://www.deezer.com/artist/5147028
 links:

@@ -4,6 +4,9 @@ aliases:
   - Dawda Jobarteh
 countries:
   - "[[gambia]]"
+location:
+  - 13.48
+  - -15.43
 image: bands/dawda-jobarteh.avif
 image_source: https://www.deezer.com/artist/1411420
 ---

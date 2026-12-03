@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[folk]]"
   - "[[rock]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 image: bands/ani-difranco.avif

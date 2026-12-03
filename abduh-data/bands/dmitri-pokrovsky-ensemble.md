@@ -4,6 +4,9 @@ aliases:
   - Dmitri Pokrovsky Ensemble
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/dmitri-pokrovsky-ensemble.avif
 image_source: https://en.wikipedia.org/wiki/Dmitri_Pokrovsky_Ensemble
 links:

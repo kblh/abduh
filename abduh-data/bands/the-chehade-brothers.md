@@ -4,6 +4,9 @@ aliases:
   - The Chehade Brothers
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 wikipedia: https://en.wikipedia.org/wiki/The_Chehade_Brothers
 ---
 

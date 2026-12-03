@@ -4,6 +4,9 @@ aliases:
   - Lo'Jo
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lo-jo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lo'Jo.jpg
 wikipedia: https://en.wikipedia.org/wiki/Lo'Jo

@@ -6,6 +6,9 @@ countries:
   - "[[uruguay]]"
 styles:
   - "[[rap]]"
+location:
+  - -32.78
+  - -56
 image: bands/dostrescinco.avif
 image_source: https://www.deezer.com/artist/12209660
 ---

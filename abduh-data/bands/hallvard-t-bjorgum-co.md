@@ -4,6 +4,9 @@ aliases:
   - Hallvard T. Bjorgum & Co.
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 links:
   - type: website
     url: https://grappa.no/en/?p=1639

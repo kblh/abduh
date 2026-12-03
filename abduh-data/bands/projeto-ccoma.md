@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/projeto-ccoma.avif
 image_source: https://catracalivre.com.br/criatividade/projeto-ccoma-jazz-musica-eletronica-e-raizes-tupiniquins/
 ---

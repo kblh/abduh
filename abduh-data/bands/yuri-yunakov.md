@@ -9,6 +9,9 @@ styles:
 instruments:
   - "[[clarinet]]"
   - "[[sax]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/yuri-yunakov.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yuri_Yunakov_Ensemble_1_copy.jpg
 links:

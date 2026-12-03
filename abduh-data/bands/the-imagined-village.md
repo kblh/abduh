@@ -4,6 +4,9 @@ aliases:
   - The Imagined Village
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/the-imagined-village.avif
 image_source: https://www.deezer.com/artist/806719
 links:

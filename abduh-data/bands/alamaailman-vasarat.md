@@ -4,6 +4,9 @@ aliases:
   - Alamaailman Vasarat
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/alamaailman-vasarat.avif
 image_source: https://commons.wikimedia.org/wiki/File:Alamaailman_Vasarat_Roskilde_Festival_2009.JPG
 links:

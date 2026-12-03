@@ -4,6 +4,9 @@ aliases:
   - Majid Bekkas
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/majid-bekkas.avif
 image_source: https://www.deezer.com/artist/111696
 links:

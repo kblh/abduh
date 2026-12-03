@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 tags:
   - "[[woman]]"
 image: bands/anelis-assumpcao.avif

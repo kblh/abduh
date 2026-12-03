@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/antibalas.avif
 image_source: https://commons.wikimedia.org/wiki/File:Antibalas_afrobeat_orchestra.jpg
 links:

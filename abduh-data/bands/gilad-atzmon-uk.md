@@ -8,6 +8,9 @@ styles:
   - "[[sephardic]]"
 instruments:
   - "[[sax]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[diaspora]]"
 image: bands/gilad-atzmon-uk.avif

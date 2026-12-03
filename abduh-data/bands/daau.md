@@ -9,6 +9,9 @@ members:
   - Han Stubbe
   - Hannes D'Hoine
   - Jeroen Stevens
+location:
+  - 50.65
+  - 4.58
 image: bands/daau.avif
 image_source: https://www.deezer.com/artist/3267
 links:

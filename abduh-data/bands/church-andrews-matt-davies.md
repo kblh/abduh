@@ -11,6 +11,9 @@ styles:
 members:
   - Kirk Barley
   - Matt Davies
+location:
+  - 53.88
+  - -2.66
 image: bands/church-andrews-matt-davies.avif
 image_source: https://churchandrews.bandcamp.com
 links:

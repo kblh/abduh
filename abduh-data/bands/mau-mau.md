@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/mau-mau.avif
 image_source: https://commons.wikimedia.org/wiki/File:Maumau_2006.jpg
 links:

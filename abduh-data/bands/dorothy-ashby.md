@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[harp]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 image: bands/dorothy-ashby.avif

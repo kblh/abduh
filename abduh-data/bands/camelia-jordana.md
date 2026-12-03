@@ -4,6 +4,9 @@ aliases:
   - Camelia Jordana
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/camelia-jordana.avif
 image_source: https://commons.wikimedia.org/wiki/File:Cam%C3%A9lia_Jordan-69975.jpg
 links:

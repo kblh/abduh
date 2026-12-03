@@ -4,6 +4,9 @@ aliases:
   - Ruba Shamshoum
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 tags:
   - "[[woman]]"
   - "[[dublin]]"

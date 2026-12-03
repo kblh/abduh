@@ -4,6 +4,9 @@ aliases:
   - Natacha Atlas
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/natacha-atlas.avif
 image_source: https://commons.wikimedia.org/wiki/File:Natacha_Atlas_2008_Budapest.jpg
 links:

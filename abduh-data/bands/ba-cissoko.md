@@ -6,6 +6,9 @@ countries:
   - "[[guinea]]"
 instruments:
   - "[[kora]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/ba-cissoko.avif
 image_source: https://www.deezer.com/artist/14040
 links:

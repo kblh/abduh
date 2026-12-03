@@ -4,6 +4,9 @@ aliases:
   - Odezenne
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/odezenne.avif
 image_source: https://www.deezer.com/artist/1202456
 ---

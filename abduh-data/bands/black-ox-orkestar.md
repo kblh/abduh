@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/black-ox-orkestar.avif
 image_source: https://www.deezer.com/artist/1224326
 links:

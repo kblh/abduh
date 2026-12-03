@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[brass]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/youngblood-brass-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Youngbloodbrassband.jpg
 links:

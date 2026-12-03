@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/rojda.avif
 image_source: https://en.wikipedia.org/wiki/Rojda
 links:

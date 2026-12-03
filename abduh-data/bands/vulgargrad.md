@@ -4,6 +4,9 @@ aliases:
   - VulgarGrad
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/vulgargrad.avif
 image_source: https://www.deezer.com/artist/1588639
 ---

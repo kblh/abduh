@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/joe-zawinul.avif
 image_source: https://en.wikipedia.org/wiki/Joe_Zawinul
 links:

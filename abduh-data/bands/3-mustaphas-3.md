@@ -4,6 +4,9 @@ aliases:
   - 3 Mustaphas 3
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/3_Mustaphas_3

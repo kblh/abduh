@@ -4,6 +4,9 @@ aliases:
   - Maria Tanase
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 image: bands/maria-tanase.avif
 image_source: https://commons.wikimedia.org/wiki/File:Maria_T%C4%83nase_2.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[pakistan]]"
 styles:
   - "[[punjabi]]"
+location:
+  - 29.97
+  - 69.41
 image: bands/arif-lohar.avif
 image_source: https://commons.wikimedia.org/wiki/File:Arif_Lohar_2021.png
 links:

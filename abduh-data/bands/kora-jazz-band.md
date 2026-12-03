@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[kora]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/kora-jazz-band.avif
 image_source: https://www.deezer.com/album/233565692
 ---

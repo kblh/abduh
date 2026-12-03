@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/roy-paci-aretuska.avif
 image_source: https://en.wikipedia.org/wiki/Roy_Paci
 links:

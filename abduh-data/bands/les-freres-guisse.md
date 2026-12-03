@@ -4,6 +4,9 @@ aliases:
   - Les Freres Guisse
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/les-freres-guisse.avif
 image_source: https://www.deezer.com/artist/74509
 links:

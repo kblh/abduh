@@ -4,6 +4,9 @@ aliases:
   - Blue King Brown
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/blue-king-brown.avif
 image_source: https://www.deezer.com/artist/367209
 links:

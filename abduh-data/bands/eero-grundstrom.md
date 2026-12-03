@@ -7,6 +7,9 @@ countries:
 instruments:
   - "[[harmonica]]"
   - "[[harmonium]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/eero-grundstrom.avif
 image_source: https://www.deezer.com/artist/2493021
 ---

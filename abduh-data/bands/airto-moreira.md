@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[drums]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/airto-moreira.avif
 image_source: https://commons.wikimedia.org/wiki/File:Airto_Moreira.jpg
 links:

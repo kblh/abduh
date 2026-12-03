@@ -6,6 +6,9 @@ countries:
   - "[[cuba]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/manuel-galban.avif
 image_source: https://www.deezer.com/artist/2712921
 links:

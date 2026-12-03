@@ -4,6 +4,9 @@ aliases:
   - Inti-Illimani
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/inti-illimani.avif
 image_source: https://www.deezer.com/search/inti-illimani
 links:

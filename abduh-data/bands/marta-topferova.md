@@ -4,6 +4,9 @@ aliases:
   - Marta Topferova
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/marta-topferova.avif
 image_source: https://www.deezer.com/artist/1074499
 links:

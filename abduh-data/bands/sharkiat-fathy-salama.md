@@ -4,6 +4,9 @@ aliases:
   - Sharkiat Fathy Salama
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/sharkiat-fathy-salama.avif
 image_source: https://www.deezer.com/artist/12531
 ---

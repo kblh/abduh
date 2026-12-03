@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/canzoniere-grecanico-salentino.avif
 image_source: https://commons.wikimedia.org/wiki/File:Canzoniere_Grecanico_Salentino.jpg
 links:

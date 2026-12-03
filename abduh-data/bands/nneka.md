@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[raggae]]"
+location:
+  - 9.55
+  - 8
 image: bands/nneka.avif
 image_source: https://commons.wikimedia.org/wiki/File:Nneka_@_cargo,_london_(cropped).jpg
 links:

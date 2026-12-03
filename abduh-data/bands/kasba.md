@@ -4,6 +4,9 @@ aliases:
   - Kasba
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/kasba.avif
 image_source: https://www.deezer.com/artist/359318
 ---

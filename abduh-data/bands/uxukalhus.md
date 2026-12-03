@@ -4,6 +4,9 @@ aliases:
   - Uxukalhus
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/uxukalhus.avif
 image_source: https://www.deezer.com/artist/6762713
 ---

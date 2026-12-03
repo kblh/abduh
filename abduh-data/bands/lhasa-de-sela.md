@@ -4,6 +4,9 @@ aliases:
   - Lhasa de Sela
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/lhasa-de-sela.avif
 image_source: https://www.deezer.com/artist/453638
 links:

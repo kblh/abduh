@@ -4,6 +4,9 @@ aliases:
   - Henri Guedon
 countries:
   - "[[martinique-france]]"
+location:
+  - 14.65
+  - -61
 image: bands/henri-guedon.avif
 image_source: https://www.deezer.com/artist/55269
 links:

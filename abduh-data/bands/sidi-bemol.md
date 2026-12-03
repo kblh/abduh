@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[france]]"
   - "[[algeria]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/sidi-bemol.avif
 image_source: https://fr.wikipedia.org/wiki/Cheikh_Sidi_B%C3%A9mol
 links:

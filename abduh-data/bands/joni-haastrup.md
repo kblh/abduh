@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afro-funk]]"
+location:
+  - 9.55
+  - 8
 links:
   - type: other
     url: https://en.wikipedia.org/wiki/MonoMono

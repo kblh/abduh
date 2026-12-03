@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 styles:
   - "[[rap]]"
+location:
+  - 7.93
+  - -1.24
 tags:
   - "[[diaspora]]"
 image: bands/blitz-the-ambassador.avif

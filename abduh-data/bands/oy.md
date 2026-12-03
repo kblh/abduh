@@ -4,6 +4,9 @@ aliases:
   - OY
 countries:
   - "[[switzerland]]"
+location:
+  - 46.79
+  - 8.12
 image: bands/oy.avif
 image_source: https://www.deezer.com/artist/91686
 links:

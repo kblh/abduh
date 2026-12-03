@@ -4,6 +4,9 @@ aliases:
   - Autorickshaw
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Autorickshaw_(band)

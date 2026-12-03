@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 41.8
+  - 1.6
 tags:
   - "[[woman]]"
 image: bands/marina-herlop.avif

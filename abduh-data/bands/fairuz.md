@@ -4,6 +4,9 @@ aliases:
   - Fairuz
 countries:
   - "[[lebanon]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/fairuz.avif
 image_source: https://commons.wikimedia.org/wiki/File:Fairuz_1971.jpg
 ---

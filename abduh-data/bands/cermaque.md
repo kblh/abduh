@@ -4,6 +4,9 @@ aliases:
   - Cermaque
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/cermaque.avif
 image_source: https://www.deezer.com/artist/4413172
 ---

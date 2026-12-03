@@ -4,6 +4,9 @@ aliases:
   - Elliot Goldenthal
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/elliot-goldenthal.avif
 image_source: https://www.deezer.com/artist/7414
 links:

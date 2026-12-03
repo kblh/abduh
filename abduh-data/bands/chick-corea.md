@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/chick-corea.avif
 image_source: https://commons.wikimedia.org/wiki/File:Chick_Corea_1976.JPG
 links:

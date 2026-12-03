@@ -4,6 +4,9 @@ aliases:
   - Toorama
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/toorama.avif
 image_source: https://commons.wikimedia.org/wiki/File:Torama90.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Sam Lee
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/sam-lee.avif
 image_source: https://commons.wikimedia.org/wiki/File:Sam_Lee_(folk_musician).jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Peyoti For President
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: bandcamp
     url: https://peyotiforpresident.bandcamp.com

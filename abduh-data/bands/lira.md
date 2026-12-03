@@ -4,6 +4,9 @@ aliases:
   - Lira
 countries:
   - "[[south-africa]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/lira.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lira_(South_African_singer).jpg
 links:

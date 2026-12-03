@@ -4,6 +4,9 @@ aliases:
   - Slobo Horo
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/slobo-horo.avif
 image_source: https://www.deezer.com/artist/4328158
 links:

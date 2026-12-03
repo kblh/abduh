@@ -4,6 +4,9 @@ aliases:
   - Ska-P
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/ska-p.avif
 image_source: https://en.wikipedia.org/wiki/Ska-P
 links:

@@ -4,6 +4,9 @@ aliases:
   - Monica Molina
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/monica-molina.avif
 image_source: https://www.deezer.com/artist/241629
 links:

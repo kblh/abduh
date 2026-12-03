@@ -4,6 +4,9 @@ aliases:
   - Wimme
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/wimme.avif
 image_source: https://commons.wikimedia.org/wiki/File:Wimme_Saari.jpg
 links:

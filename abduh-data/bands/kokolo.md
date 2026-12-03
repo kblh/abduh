@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/kokolo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Live_at_the_Montreal_Jazz_festival.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Tamara Obrovac Quartet
 countries:
   - "[[croatia]]"
+location:
+  - 45.02
+  - 16.57
 image: bands/tamara-obrovac-quartet.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tamara_obrovac_byMilin.jpg
 links:

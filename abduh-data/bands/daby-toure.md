@@ -7,6 +7,9 @@ countries:
   - "[[senegal]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 20.21
+  - -10.33
 image: bands/daby-toure.avif
 image_source: https://www.deezer.com/artist/10020
 links:

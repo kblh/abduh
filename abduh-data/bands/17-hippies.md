@@ -4,6 +4,9 @@ aliases:
   - 17 Hippies
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/17-hippies.avif
 image_source: https://www.deezer.com/artist/6799
 links:

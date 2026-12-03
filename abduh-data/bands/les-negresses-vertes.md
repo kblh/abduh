@@ -4,6 +4,9 @@ aliases:
   - Les Negresses Vertes
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/les-negresses-vertes.avif
 image_source: https://www.deezer.com/artist/6785
 links:

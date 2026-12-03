@@ -4,6 +4,9 @@ aliases:
   - Mahala Rai Banda
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 image: bands/mahala-rai-banda.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mahala_Rai_Banda_(6001899688).jpg
 links:

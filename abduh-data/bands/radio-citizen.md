@@ -6,6 +6,9 @@ countries:
   - "[[germany]]"
 members:
   - Niko Schabel
+location:
+  - 51.13
+  - 10.29
 tags:
   - "[[berlin]]"
 image: bands/radio-citizen.avif

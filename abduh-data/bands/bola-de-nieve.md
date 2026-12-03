@@ -4,6 +4,9 @@ aliases:
   - Bola de Nieve
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/bola-de-nieve.avif
 image_source: https://en.wikipedia.org/wiki/Bola_de_Nieve
 links:

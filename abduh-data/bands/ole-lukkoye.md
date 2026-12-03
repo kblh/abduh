@@ -4,6 +4,9 @@ aliases:
   - Ole Lukkoye
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/ole-lukkoye.avif
 image_source: https://www.deezer.com/artist/200493
 ---

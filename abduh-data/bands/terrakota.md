@@ -4,6 +4,9 @@ aliases:
   - Terrakota
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/terrakota.avif
 image_source: https://www.deezer.com/artist/13562
 ---

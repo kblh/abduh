@@ -6,6 +6,9 @@ countries:
   - "[[china]]"
 instruments:
   - "[[pipa]]"
+location:
+  - 36.61
+  - 103.87
 image: bands/wu-man.avif
 image_source: https://www.deezer.com/artist/421170
 links:

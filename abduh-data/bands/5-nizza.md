@@ -4,6 +4,9 @@ aliases:
   - 5'nizza
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/5-nizza.avif
 image_source: https://www.deezer.com/artist/13927
 wikipedia: https://en.wikipedia.org/wiki/5%27Nizza

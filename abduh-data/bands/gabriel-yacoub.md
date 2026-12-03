@@ -4,6 +4,9 @@ aliases:
   - Gabriel Yacoub
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/gabriel-yacoub.avif
 image_source: https://www.deezer.com/artist/84739
 links:

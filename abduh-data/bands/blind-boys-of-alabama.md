@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/blind-boys-of-alabama.avif
 image_source: https://en.wikipedia.org/wiki/The_Blind_Boys_of_Alabama
 links:

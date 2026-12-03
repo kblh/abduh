@@ -7,6 +7,9 @@ countries:
 members:
   - Osloob
   - "[[naissam-jalal]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/al-akhareen.avif
 image_source: https://www.deezer.com/artist/14135503
 links:

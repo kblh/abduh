@@ -4,6 +4,9 @@ aliases:
   - Kristi Stassinopoulou
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/kristi-stassinopoulou.avif
 image_source: https://www.deezer.com/artist/4738522
 links:

@@ -7,6 +7,9 @@ countries:
   - "[[catalonia]]"
 styles:
   - "[[flamenco]]"
+location:
+  - 40.35
+  - -3.62
 tags:
   - "[[woman]]"
 image: bands/rosalia-vila-tobella.avif

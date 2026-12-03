@@ -4,6 +4,9 @@ aliases:
   - Mano Negra
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/mano-negra.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mano_negra.jpg
 wikipedia: https://en.wikipedia.org/wiki/Mano_Negra_(band)

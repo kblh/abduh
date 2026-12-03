@@ -4,6 +4,9 @@ aliases:
   - Omar Pene
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/omar-pene.avif
 image_source: https://en.wikipedia.org/wiki/Omar_Pène
 links:

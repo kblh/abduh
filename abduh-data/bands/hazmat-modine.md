@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[blues]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/hazmat-modine.avif
 image_source: https://en.wikipedia.org/wiki/Hazmat_Modine
 links:

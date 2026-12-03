@@ -9,6 +9,9 @@ styles:
 instruments:
   - "[[drums]]"
   - "[[perc]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/trilok-gurtu-garbarek-zawinul-laswell.avif
 image_source: https://commons.wikimedia.org/wiki/File:Trilok_Gurtu_WarszawaSep2007.jpg
 wikipedia: https://en.wikipedia.org/wiki/Trilok_Gurtu

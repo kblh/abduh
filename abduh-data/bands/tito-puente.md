@@ -9,6 +9,9 @@ styles:
   - "[[latin]]"
 instruments:
   - "[[congos]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/tito-puente.avif
 image_source: https://en.wikipedia.org/wiki/Tito_Puente
 links:

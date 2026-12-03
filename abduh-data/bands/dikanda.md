@@ -4,6 +4,9 @@ aliases:
   - Dikanda
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/dikanda.avif
 image_source: https://www.deezer.com/artist/159569
 links:

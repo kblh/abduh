@@ -4,6 +4,9 @@ aliases:
   - Speed Caravan
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/speed-caravan.avif
 image_source: https://www.deezer.com/artist/161207
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mad Professor
 countries:
   - "[[guyana]]"
+location:
+  - 4.79
+  - -58.97
 image: bands/mad-professor.avif
 image_source: https://en.wikipedia.org/wiki/Mad_Professor
 links:

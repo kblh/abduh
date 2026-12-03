@@ -4,6 +4,9 @@ aliases:
   - United Flavour
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/united-flavour.avif
 image_source: https://www.deezer.com/artist/77183
 ---

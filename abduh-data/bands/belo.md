@@ -4,6 +4,9 @@ aliases:
   - BelO
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/belo.avif
 image_source: https://www.deezer.com/artist/5858154
 links:

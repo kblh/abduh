@@ -4,6 +4,9 @@ aliases:
   - Asala Nasri
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/asala-nasri.avif
 image_source: https://www.deezer.com/artist/4134443
 links:

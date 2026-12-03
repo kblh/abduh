@@ -4,6 +4,9 @@ aliases:
   - Kunbe
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 links:
   - type: bandcamp
     url: https://kunbe.bandcamp.com

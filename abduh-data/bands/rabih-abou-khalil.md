@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 instruments:
   - "[[oud]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/rabih-abou-khalil.avif
 image_source: https://en.wikipedia.org/wiki/Rabih_Abou-Khalil
 links:

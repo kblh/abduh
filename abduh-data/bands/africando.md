@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/africando.avif
 image_source: https://www.deezer.com/artist/5618
 links:

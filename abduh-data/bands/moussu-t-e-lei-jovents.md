@@ -4,6 +4,9 @@ aliases:
   - Moussu T e Lei Jovents
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/moussu-t-e-lei-jovents.avif
 image_source: https://fr.wikipedia.org/wiki/Moussu_T_e_lei_Jovents
 links:

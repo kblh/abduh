@@ -4,6 +4,9 @@ aliases:
   - Kayah
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/kayah.avif
 image_source: https://en.wikipedia.org/wiki/Kayah_(singer)
 links:

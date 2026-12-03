@@ -4,6 +4,9 @@ aliases:
   - Pape Fall & African Salsa
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/pape-fall-african-salsa.avif
 image_source: https://www.deezer.com/artist/12572
 ---

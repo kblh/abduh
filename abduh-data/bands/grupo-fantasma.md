@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/grupo-fantasma.avif
 image_source: https://en.wikipedia.org/wiki/Grupo_Fantasma
 links:

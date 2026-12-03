@@ -4,6 +4,9 @@ aliases:
   - Tsuumi Sound System
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/tsuumi-sound-system.avif
 image_source: https://www.deezer.com/search/tsuumi-sound-system
 ---

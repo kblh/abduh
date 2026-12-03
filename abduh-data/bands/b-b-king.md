@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/b-b-king.avif
 image_source: https://open.spotify.com/artist/5xLSa7l4IV1gsQfhAMvl0U
 links:

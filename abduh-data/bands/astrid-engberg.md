@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[jazz]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/astrid-engberg.avif
 image_source: https://astridengberg.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - A Naifa
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/A_Naifa

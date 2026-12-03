@@ -4,6 +4,9 @@ aliases:
   - Baloji
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/baloji.avif
 image_source: https://www.deezer.com/artist/211454
 links:

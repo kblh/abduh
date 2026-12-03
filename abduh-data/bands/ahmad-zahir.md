@@ -4,6 +4,9 @@ aliases:
   - Ahmad Zahir
 countries:
   - "[[afghanistan]]"
+location:
+  - 33.86
+  - 66.09
 image: bands/ahmad-zahir.avif
 image_source: https://www.deezer.com/artist/205422
 links:

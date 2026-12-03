@@ -4,6 +4,9 @@ aliases:
   - Urban Trad
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Urban_Trad

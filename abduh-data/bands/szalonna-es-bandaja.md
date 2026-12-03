@@ -4,6 +4,9 @@ aliases:
   - Szalonna es bandaja
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 links:
   - type: wikipedia
     url: https://hu.wikipedia.org/wiki/P%C3%A1l_Istv%C3%A1n_(n%C3%A9pzen%C3%A9sz)

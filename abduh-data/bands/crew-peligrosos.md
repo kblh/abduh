@@ -4,6 +4,9 @@ aliases:
   - Crew Peligrosos
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/crew-peligrosos.avif
 image_source: https://www.deezer.com/artist/2102281
 ---

@@ -11,6 +11,9 @@ members:
   - Sandy Chamoun
   - Farah Kaddour
   - Anthony Sahyoun
+location:
+  - 33.91
+  - 35.87
 image: bands/sanam.avif
 image_source: https://sanambeirut.bandcamp.com
 links:

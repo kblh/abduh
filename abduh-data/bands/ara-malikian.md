@@ -10,6 +10,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[violin]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/ara-malikian.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ara_Malikian_(Teatro_Moderno_de_Guadalajara,_2015).jpg
 links:

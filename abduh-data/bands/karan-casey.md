@@ -4,6 +4,9 @@ aliases:
   - Karan Casey
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/karan-casey.avif
 image_source: https://commons.wikimedia.org/wiki/File:Karan_2019_photo.jpg
 links:

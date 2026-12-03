@@ -4,6 +4,9 @@ aliases:
   - Badume's Band
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/badume-s-band.avif
 image_source: https://www.deezer.com/artist/56200
 links:

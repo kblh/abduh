@@ -4,6 +4,9 @@ aliases:
   - Savina Yannatou
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/savina-yannatou.avif
 image_source: https://en.wikipedia.org/wiki/Savina_Yannatou
 links:

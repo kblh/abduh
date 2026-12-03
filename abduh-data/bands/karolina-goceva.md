@@ -4,6 +4,9 @@ aliases:
   - Karolina Goceva
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/karolina-goceva.avif
 image_source: https://commons.wikimedia.org/wiki/File:Каролина_Гочева5.jpg
 wikipedia: https://en.wikipedia.org/wiki/Karolina_Go%C4%8Deva

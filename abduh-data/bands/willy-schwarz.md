@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/willy-schwarz.avif
 image_source: https://www.deezer.com/artist/132271
 ---

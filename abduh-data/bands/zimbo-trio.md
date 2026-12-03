@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/zimbo-trio.avif
 image_source: https://commons.wikimedia.org/wiki/File:Amilton_Godoy_-_Zimbo_Trio_(2457862164).jpg
 links:

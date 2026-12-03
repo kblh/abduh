@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/sofie-birch.avif
 image_source: https://sofiebirch.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Aniada a Noar
 countries:
   - "[[austria]]"
+location:
+  - 47.61
+  - 14.08
 image: bands/aniada-a-noar.avif
 image_source: https://www.deezer.com/artist/404524
 ---

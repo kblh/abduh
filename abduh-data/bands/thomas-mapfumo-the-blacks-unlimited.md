@@ -4,6 +4,9 @@ aliases:
   - Thomas Mapfumo & The Blacks Unlimited
 countries:
   - "[[zimbabwe]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/thomas-mapfumo-the-blacks-unlimited.avif
 image_source: https://commons.wikimedia.org/wiki/File:ThomasMapfumo2011.jpg
 links:

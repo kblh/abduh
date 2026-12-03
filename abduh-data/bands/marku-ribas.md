@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 links:
   - type: wikipedia
     url: https://pt.wikipedia.org/wiki/Marku_Ribas

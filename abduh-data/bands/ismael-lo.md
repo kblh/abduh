@@ -4,6 +4,9 @@ aliases:
   - Ismael Lo
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/ismael-lo.avif
 image_source: https://www.deezer.com/artist/6911
 links:

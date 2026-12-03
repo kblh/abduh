@@ -4,6 +4,9 @@ aliases:
   - Mercedes Peon
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/mercedes-peon.avif
 image_source: https://www.deezer.com/artist/348455
 wikipedia: https://es.wikipedia.org/wiki/Mercedes_Peón

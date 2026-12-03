@@ -4,6 +4,9 @@ aliases:
   - Chambao
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/chambao.avif
 image_source: https://www.deezer.com/artist/6623
 links:

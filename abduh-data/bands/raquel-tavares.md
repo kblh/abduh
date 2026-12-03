@@ -4,6 +4,9 @@ aliases:
   - Raquel Tavares
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/raquel-tavares.avif
 image_source: https://www.deezer.com/artist/396785
 links:

@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/dewey-martino.avif
 image_source: https://deweymartino2.bandcamp.com/album/los-desamores-de-dewey-martino
 links:

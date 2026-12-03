@@ -4,6 +4,9 @@ aliases:
   - Malika Zarra
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 wikipedia: https://en.wikipedia.org/wiki/Malika_Zarra
 ---
 

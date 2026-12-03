@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[berber]]"
   - "[[gnawa]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/raina-rai.avif
 image_source: https://en.wikipedia.org/wiki/Ra%C3%AFna_Ra%C3%AF
 links:

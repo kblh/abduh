@@ -4,6 +4,9 @@ aliases:
   - Katerina Papadopoulou
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/katerina-papadopoulou.avif
 image_source: https://www.deezer.com/artist/346512
 ---

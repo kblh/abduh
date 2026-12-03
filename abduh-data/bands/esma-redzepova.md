@@ -4,6 +4,9 @@ aliases:
   - Esma Redzepova
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/esma-redzepova.avif
 image_source: https://en.wikipedia.org/wiki/Esma_Red%C5%BEepova
 links:

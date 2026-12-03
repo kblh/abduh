@@ -4,6 +4,9 @@ aliases:
   - Ayo
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/ayo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ayo_warsaw_november2008.jpg
 wikipedia: https://en.wikipedia.org/wiki/Ay%E1%BB%8D_(singer)

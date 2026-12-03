@@ -11,6 +11,9 @@ members:
   - Ibrahim Ferrer Jr
   - Manuel Guajiro Mirabal
   - Ruben Gonzalez
+location:
+  - 21.63
+  - -78.96
 image: bands/buena-vista-social-club.avif
 image_source: https://www.deezer.com/artist/2799
 links:

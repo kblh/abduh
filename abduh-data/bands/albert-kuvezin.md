@@ -4,6 +4,9 @@ aliases:
   - Albert Kuvezin
 countries:
   - "[[tuva-russia]]"
+location:
+  - 51.7
+  - 94.4
 image: bands/albert-kuvezin.avif
 image_source: https://commons.wikimedia.org/wiki/File:Albert_Kuvezin_02.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/frank-london.avif
 image_source: https://en.wikipedia.org/wiki/Frank_London
 links:

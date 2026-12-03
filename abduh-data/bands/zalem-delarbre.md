@@ -4,6 +4,9 @@ aliases:
   - Zalem Delarbre
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/zalem-delarbre.avif
 image_source: https://www.deezer.com/artist/994424
 ---

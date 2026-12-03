@@ -4,6 +4,9 @@ aliases:
   - The Growth Eternal
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/the-growth-eternal.avif
 image_source: https://open.spotify.com/artist/7Mb2dw6lrp0Hn2H9HJf0Tw
 links:

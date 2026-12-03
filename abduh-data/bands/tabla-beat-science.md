@@ -10,6 +10,9 @@ members:
   - "[[karsh-kale]]"
   - Trilok Gurtu
   - "[[talvin-singh]]"
+location:
+  - 22.93
+  - 79.59
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Tabla_Beat_Science

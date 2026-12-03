@@ -4,6 +4,9 @@ aliases:
   - Edith Piaf
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/edith-piaf.avif
 image_source: https://en.wikipedia.org/wiki/%C3%89dith_Piaf
 links:

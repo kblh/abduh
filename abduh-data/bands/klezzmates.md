@@ -4,6 +4,9 @@ aliases:
   - Klezzmates
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 links:
   - type: wikipedia
     url: https://pl.wikipedia.org/wiki/Klezzmates

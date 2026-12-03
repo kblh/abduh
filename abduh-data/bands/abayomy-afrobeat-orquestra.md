@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/abayomy-afrobeat-orquestra.avif
 image_source: https://www.deezer.com/artist/4587749
 ---

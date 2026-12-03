@@ -7,6 +7,9 @@ countries:
   - "[[cuba]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: other
     url: https://worldmusiccentral.org/?p=2729

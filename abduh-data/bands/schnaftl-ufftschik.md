@@ -4,6 +4,9 @@ aliases:
   - Schnaftl Ufftschik
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/schnaftl-ufftschik.avif
 image_source: https://www.deezer.com/artist/8121353
 links:

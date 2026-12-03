@@ -4,6 +4,9 @@ aliases:
   - Adjiri Odametey
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/adjiri-odametey.avif
 image_source: https://www.deezer.com/artist/466434
 links:

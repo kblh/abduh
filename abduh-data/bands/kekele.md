@@ -4,6 +4,9 @@ aliases:
   - Kekele
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/K%C3%A9k%C3%A9l%C3%A9

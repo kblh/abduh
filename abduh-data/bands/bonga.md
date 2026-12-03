@@ -4,6 +4,9 @@ aliases:
   - Bonga
 countries:
   - "[[angola]]"
+location:
+  - -12.29
+  - 17.5
 tags:
   - "[[politic]]"
 image: bands/bonga.avif

@@ -6,6 +6,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[rap]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/goya-gumbani.avif
 image_source: https://goyagumbani.bandcamp.com
 links:

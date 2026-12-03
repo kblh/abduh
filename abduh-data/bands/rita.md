@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[iran]]"
+location:
+  - 31.48
+  - 35
 image: bands/rita.avif
 image_source: https://commons.wikimedia.org/wiki/File:RITA_gy_2015.jpg
 links:

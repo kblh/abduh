@@ -4,6 +4,9 @@ aliases:
   - Maak's Spirit & Gnawa Express
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 wikipedia: https://en.wikipedia.org/wiki/M%C3%A2%C3%A4k%27s_Spirit
 ---
 

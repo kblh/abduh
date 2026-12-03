@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[balafon]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[griot]]"
 image: bands/kouyate-neerman.avif

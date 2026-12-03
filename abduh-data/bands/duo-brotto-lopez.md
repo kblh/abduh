@@ -4,6 +4,9 @@ aliases:
   - Duo Brotto-Lopez
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/duo-brotto-lopez.avif
 image_source: https://www.deezer.com/artist/2808071
 ---

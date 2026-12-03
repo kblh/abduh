@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/tim-maia.avif
 image_source: https://en.wikipedia.org/wiki/Tim_Maia
 links:

@@ -4,6 +4,9 @@ aliases:
   - Dhol Foundation
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/dhol-foundation.avif
 image_source: https://www.deezer.com/artist/210636
 links:

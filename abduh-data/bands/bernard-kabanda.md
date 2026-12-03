@@ -6,6 +6,9 @@ countries:
   - "[[uganda]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 1.3
+  - 32.36
 image: bands/bernard-kabanda.avif
 image_source: https://www.deezer.com/artist/2174491
 links:

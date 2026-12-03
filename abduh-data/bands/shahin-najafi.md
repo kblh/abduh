@@ -4,6 +4,9 @@ aliases:
   - Shahin Najafi
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/shahin-najafi.avif
 image_source: https://en.wikipedia.org/wiki/Shahin_Najafi
 links:

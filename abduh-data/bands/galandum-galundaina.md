@@ -4,6 +4,9 @@ aliases:
   - Galandum Galundaina
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 links:
   - type: wikipedia
     url: https://pt.wikipedia.org/wiki/Galandum_Galundaina

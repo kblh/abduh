@@ -8,6 +8,9 @@ styles:
   - "[[experimental]]"
   - "[[funk]]"
   - "[[duo]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/c-mon-tigre.avif
 image_source: https://cmontigrek7.bandcamp.com
 links:

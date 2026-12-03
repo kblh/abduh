@@ -4,6 +4,9 @@ aliases:
   - Cheick Tidiane Seck
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Cheick_Tidiane_Seck

@@ -4,6 +4,9 @@ aliases:
   - The Shaolin Afronauts
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 wikipedia: https://en.wikipedia.org/wiki/The_Shaolin_Afronauts
 ---
 

@@ -4,6 +4,9 @@ aliases:
   - M.A.K.U Sound System
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/m-a-k-u-sound-system.avif
 image_source: https://www.deezer.com/artist/4393296
 ---

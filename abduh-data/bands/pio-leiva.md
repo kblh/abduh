@@ -4,6 +4,9 @@ aliases:
   - Pio Leiva
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/pio-leiva.avif
 image_source: https://www.deezer.com/artist/113260
 links:

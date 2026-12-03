@@ -4,6 +4,9 @@ aliases:
   - Ferus Mustafov
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/ferus-mustafov.avif
 image_source: https://en.wikipedia.org/wiki/Ferus_Mustafov
 links:

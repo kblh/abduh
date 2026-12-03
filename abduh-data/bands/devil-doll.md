@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[blues]]"
   - "[[rockabilly]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/devil-doll.avif
 image_source: https://commons.wikimedia.org/wiki/File:Devil_Doll_(12).jpg
 links:

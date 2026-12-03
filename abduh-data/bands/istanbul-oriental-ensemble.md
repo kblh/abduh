@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/istanbul-oriental-ensemble.avif
 image_source: https://commons.wikimedia.org/wiki/File:BurhanOcalInstanbulOrientalEnsemble20080916.jpg
 links:

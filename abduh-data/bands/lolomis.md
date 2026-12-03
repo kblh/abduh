@@ -9,6 +9,9 @@ styles:
 instruments:
   - "[[flute]]"
   - "[[harp]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lolomis.avif
 image_source: https://fr.wikipedia.org/wiki/Lolomis
 links:

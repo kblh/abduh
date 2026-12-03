@@ -4,4 +4,7 @@ aliases:
   - Bakos Arpad & Friends
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 ---

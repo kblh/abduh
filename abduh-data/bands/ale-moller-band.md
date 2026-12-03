@@ -4,6 +4,9 @@ aliases:
   - Ale Moller Band
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/ale-moller-band.avif
 image_source: https://www.deezer.com/artist/421793
 links:

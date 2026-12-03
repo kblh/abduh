@@ -4,6 +4,9 @@ aliases:
   - M'Toro Chamou
 countries:
   - "[[mayotte]]"
+location:
+  - -12.8
+  - 45.15
 image: bands/m-toro-chamou.avif
 image_source: https://www.deezer.com/artist/7306220
 ---

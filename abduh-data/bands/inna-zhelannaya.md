@@ -4,6 +4,9 @@ aliases:
   - Inna Zhelannaya
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/inna-zhelannaya.avif
 image_source: https://www.deezer.com/artist/4328836
 links:

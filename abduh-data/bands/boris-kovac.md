@@ -4,6 +4,9 @@ aliases:
   - Boris Kovac
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/boris-kovac.avif
 image_source: https://commons.wikimedia.org/wiki/File:Boris_Kovač.jpg
 links:

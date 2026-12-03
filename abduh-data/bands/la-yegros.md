@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[cumbia]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/la-yegros.avif
 image_source: https://en.wikipedia.org/wiki/La_Yegros
 links:

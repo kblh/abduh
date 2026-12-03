@@ -4,6 +4,9 @@ aliases:
   - Bittova
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/bittova.avif
 image_source: https://commons.wikimedia.org/wiki/File:Iva_Bittova_2103.jpg
 links:

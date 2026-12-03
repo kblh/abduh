@@ -4,6 +4,9 @@ aliases:
   - Jitka Suranska
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/jitka-suranska.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jitka-Šuranská-Brno2014l.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/etta-scollo.avif
 image_source: https://en.wikipedia.org/wiki/Etta_Scollo
 links:

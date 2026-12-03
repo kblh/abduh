@@ -6,6 +6,9 @@ countries:
   - "[[zimbabwe]]"
 instruments:
   - "[[mbira]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/chiwoniso.avif
 image_source: https://commons.wikimedia.org/wiki/File:ChiwonisoMaraire.JPG
 links:

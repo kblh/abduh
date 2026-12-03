@@ -4,6 +4,9 @@ aliases:
   - Mikidache
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 image: bands/mikidache.avif
 image_source: https://www.deezer.com/artist/55963
 links:

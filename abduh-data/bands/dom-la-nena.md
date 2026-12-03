@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/dom-la-nena.avif
 image_source: https://commons.wikimedia.org/wiki/File:Dom_La_Nena_at_TAFFF_2026.jpg
 links:

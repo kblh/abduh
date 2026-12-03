@@ -6,6 +6,9 @@ countries:
   - "[[mexico]]"
 styles:
   - "[[rap]]"
+location:
+  - 23.94
+  - -102.58
 tags:
   - "[[woman]]"
 ---

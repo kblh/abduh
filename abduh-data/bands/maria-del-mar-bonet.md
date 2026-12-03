@@ -4,6 +4,9 @@ aliases:
   - Maria del Mar Bonet
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/maria-del-mar-bonet.avif
 image_source: https://www.deezer.com/artist/77943
 links:

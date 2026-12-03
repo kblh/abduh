@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[dub]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/king-tubby.avif
 image_source: https://en.wikipedia.org/wiki/King_Tubby
 links:

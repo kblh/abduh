@@ -4,6 +4,9 @@ aliases:
   - Philip Koutev
 countries:
   - "[[bulgaria]]"
+location:
+  - 42.75
+  - 25.2
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Philip_Koutev

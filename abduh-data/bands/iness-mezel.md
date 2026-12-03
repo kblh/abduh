@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[berber]]"
   - "[[gnawa]]"
+location:
+  - 28.19
+  - 2.6
 links:
   - type: other
     url: https://afropop.org/articles/iness-mezel-a-french-algerian-musician-blends-tamazight-with-rock

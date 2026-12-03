@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
   - "[[experimental]]"
   - "[[fusion]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/sam-gendel.avif
 image_source: https://samgendel.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Guy Marchand
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/guy-marchand.avif
 image_source: https://www.deezer.com/artist/16549
 ---

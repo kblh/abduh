@@ -4,6 +4,9 @@ aliases:
   - Tonolec
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/tonolec.avif
 image_source: https://www.deezer.com/artist/123313
 ---

@@ -4,6 +4,9 @@ aliases:
   - Enzo Enzo
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/enzo-enzo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Enzo_Enzo_20101005_Aix-en-Provence_35.jpg
 links:

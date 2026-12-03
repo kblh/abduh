@@ -9,6 +9,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/jerry-gonzalez.avif
 image_source: https://en.wikipedia.org/wiki/Jerry_Gonz%C3%A1lez
 links:

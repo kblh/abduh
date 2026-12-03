@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Trio_Mocot%C3%B3

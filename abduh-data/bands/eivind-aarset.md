@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/eivind-aarset.avif
 image_source: https://open.spotify.com/artist/0VqQFqLcy0bBMPDnKB25vC
 links:

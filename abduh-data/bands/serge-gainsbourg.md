@@ -4,6 +4,9 @@ aliases:
   - Serge Gainsbourg
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/serge-gainsbourg.avif
 image_source: https://commons.wikimedia.org/wiki/File:Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg
 wikipedia: https://en.wikipedia.org/wiki/Serge_Gainsbourg

@@ -4,6 +4,9 @@ aliases:
   - Abida Parveen "Queen of Sufi music"
 countries:
   - "[[pakistan]]"
+location:
+  - 29.97
+  - 69.41
 tags:
   - "[[woman]]"
 image: bands/abida-parveen-queen-of-sufi-music.avif

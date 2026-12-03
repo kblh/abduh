@@ -4,6 +4,9 @@ aliases:
   - Karsh Kale
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/karsh-kale.avif
 image_source: https://www.deezer.com/artist/7126
 links:

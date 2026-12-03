@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[electronic]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/bonde-do-role.avif
 image_source: https://en.wikipedia.org/wiki/Bonde_do_Rol%C3%AA
 links:

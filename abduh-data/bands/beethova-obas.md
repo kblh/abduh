@@ -4,6 +4,9 @@ aliases:
   - Beethova Obas
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/beethova-obas.avif
 image_source: https://www.deezer.com/artist/12696
 ---

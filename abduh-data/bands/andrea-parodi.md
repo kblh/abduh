@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/andrea-parodi.avif
 image_source: https://commons.wikimedia.org/wiki/File:ANDREA_PARODI.jpg
 links:

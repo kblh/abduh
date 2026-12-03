@@ -9,6 +9,9 @@ styles:
   - "[[fusion]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/justin-adams.avif
 image_source: https://commons.wikimedia.org/wiki/File:Justin_Adams.jpg
 links:

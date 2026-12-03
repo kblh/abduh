@@ -4,6 +4,9 @@ aliases:
   - Zdob si Zdub
 countries:
   - "[[moldova]]"
+location:
+  - 47.2
+  - 28.41
 image: bands/zdob-si-zdub.avif
 image_source: https://www.deezer.com/artist/466643
 links:

@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[piano]]"
+location:
+  - 34.17
+  - 9.53
 image: bands/wajdi-cherif.avif
 image_source: https://www.deezer.com/artist/256615
 ---

@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[flute]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/shabaka.avif
 image_source: https://en.wikipedia.org/wiki/Shabaka_Hutchings
 links:

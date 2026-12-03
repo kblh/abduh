@@ -4,6 +4,9 @@ aliases:
   - Flairck
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/flairck.avif
 image_source: https://commons.wikimedia.org/wiki/File:Flairck_1980.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Ayub Ogada
 countries:
   - "[[kenya]]"
+location:
+  - 0.6
+  - 37.79
 wikipedia: https://en.wikipedia.org/wiki/Ayub_Ogada
 ---
 

@@ -9,6 +9,9 @@ members:
   - Wende K. Blass
   - Kurt Dahlke
   - Lukas Ligeti
+location:
+  - 12.31
+  - -1.78
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Burkina_Electric

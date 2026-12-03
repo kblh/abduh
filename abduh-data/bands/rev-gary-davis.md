@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: spotify
     url: https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv

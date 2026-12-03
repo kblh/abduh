@@ -4,6 +4,9 @@ aliases:
   - Shahab Tolouie
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/shahab-tolouie.avif
 image_source: https://www.deezer.com/artist/1093955
 ---

@@ -6,4 +6,7 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 ---

@@ -6,6 +6,9 @@ countries:
   - "[[ivory-coast-cote-d-ivoire]]"
 instruments:
   - "[[balafon]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/aly-keita.avif
 image_source: https://www.deezer.com/artist/68699
 ---

@@ -4,6 +4,9 @@ aliases:
   - Fawzy Al Aiedy
 countries:
   - "[[iraq]]"
+location:
+  - 33.04
+  - 43.76
 image: bands/fawzy-al-aiedy.avif
 image_source: https://www.deezer.com/artist/311460
 ---

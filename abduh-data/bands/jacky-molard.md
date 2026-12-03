@@ -4,6 +4,9 @@ aliases:
   - Jacky Molard
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/jacky-molard.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jacky_Molard_2010.jpg
 ---

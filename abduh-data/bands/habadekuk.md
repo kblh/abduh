@@ -4,6 +4,9 @@ aliases:
   - Habadekuk
 countries:
   - "[[denmark]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/habadekuk.avif
 image_source: https://www.deezer.com/artist/1411492
 ---

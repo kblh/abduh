@@ -4,6 +4,9 @@ aliases:
   - The Souljazz Orchestra
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/the-souljazz-orchestra.avif
 image_source: https://www.deezer.com/artist/470018
 links:

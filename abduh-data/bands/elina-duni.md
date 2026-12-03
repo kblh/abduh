@@ -4,6 +4,9 @@ aliases:
   - Elina Duni
 countries:
   - "[[albania]]"
+location:
+  - 41.14
+  - 20.03
 image: bands/elina-duni.avif
 image_source: https://www.deezer.com/artist/180586
 links:

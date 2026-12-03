@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 instruments:
   - "[[biram]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/mamane-barka.avif
 image_source: https://commons.wikimedia.org/wiki/File:Malam_Maman_Barka.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Cacique'97
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/cacique-97.avif
 image_source: https://www.deezer.com/artist/300398
 ---

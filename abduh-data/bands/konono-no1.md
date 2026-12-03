@@ -4,6 +4,9 @@ aliases:
   - Konono No1
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/konono-no1.avif
 image_source: https://commons.wikimedia.org/wiki/File:KononoN°1.jpg
 links:

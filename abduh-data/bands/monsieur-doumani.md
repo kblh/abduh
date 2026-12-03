@@ -4,6 +4,9 @@ aliases:
   - Monsieur Doumani
 countries:
   - "[[cyprus]]"
+location:
+  - 34.91
+  - 33.04
 image: bands/monsieur-doumani.avif
 image_source: https://www.deezer.com/search/monsieur-doumani
 links:

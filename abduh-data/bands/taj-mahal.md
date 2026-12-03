@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[blues]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/taj-mahal.avif
 image_source: https://en.wikipedia.org/wiki/Taj_Mahal_(musician)
 links:

@@ -4,6 +4,9 @@ aliases:
   - Kaly Live Dub
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/kaly-live-dub.avif
 image_source: https://kalylivedub.bandcamp.com
 links:

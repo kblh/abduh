@@ -4,6 +4,9 @@ aliases:
   - Jah Wobble & The Chinese Dub Orchestra
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Jah_Wobble

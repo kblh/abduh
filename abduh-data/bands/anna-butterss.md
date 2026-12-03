@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/anna-butterss.avif
 image_source: https://annabutterss.bandcamp.com
 links:

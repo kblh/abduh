@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[ska]]"
+location:
+  - 18.14
+  - -77.32
 tags:
   - "[[woman]]"
 links:

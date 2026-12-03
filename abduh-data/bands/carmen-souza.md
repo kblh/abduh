@@ -4,6 +4,9 @@ aliases:
   - Carmen Souza
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/carmen-souza.avif
 image_source: https://www.deezer.com/artist/56077
 links:

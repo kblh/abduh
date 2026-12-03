@@ -4,6 +4,9 @@ aliases:
   - Oni Wytars
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/oni-wytars.avif
 image_source: https://www.deezer.com/artist/8415352
 links:

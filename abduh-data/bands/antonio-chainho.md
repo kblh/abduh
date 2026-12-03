@@ -4,6 +4,9 @@ aliases:
   - Antonio Chainho
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 wikipedia: https://en.wikipedia.org/wiki/António_Chainho
 ---
 

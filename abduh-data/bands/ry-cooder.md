@@ -4,6 +4,9 @@ aliases:
   - Ry Cooder
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/ry-cooder.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ry_Cooder_playing.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Eneida Marta
 countries:
   - "[[guinea-bissau]]"
+location:
+  - 12.02
+  - -15.11
 image: bands/eneida-marta.avif
 image_source: https://commons.wikimedia.org/wiki/File:Eneida_Marta_au_FEMUA_17_Image_17.jpg
 wikipedia: https://en.wikipedia.org/wiki/Eneida_Marta

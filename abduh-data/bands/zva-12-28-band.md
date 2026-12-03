@@ -4,6 +4,9 @@ aliases:
   - ZVA 12-28 Band
 countries:
   - "[[slovakia]]"
+location:
+  - 48.73
+  - 19.51
 image: bands/zva-12-28-band.avif
 image_source: https://www.deezer.com/artist/101331
 ---

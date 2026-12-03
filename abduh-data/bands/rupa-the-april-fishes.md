@@ -4,6 +4,9 @@ aliases:
   - Rupa & the April Fishes
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/rupa-the-april-fishes.avif
 image_source: https://www.deezer.com/search/rupa-the-april-fishes
 links:

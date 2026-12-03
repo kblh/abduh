@@ -4,6 +4,9 @@ aliases:
   - Lila Downs
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/lila-downs.avif
 image_source: https://www.deezer.com/artist/1525
 links:

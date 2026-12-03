@@ -6,4 +6,7 @@ countries:
   - "[[bosnia]]"
 styles:
   - "[[sevdah]]"
+location:
+  - 44.18
+  - 17.82
 ---

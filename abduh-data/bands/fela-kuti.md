@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 9.55
+  - 8
 image: bands/fela-kuti.avif
 image_source: https://en.wikipedia.org/wiki/Fela_Kuti
 links:

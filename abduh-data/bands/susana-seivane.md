@@ -4,6 +4,9 @@ aliases:
   - Susana Seivane
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/susana-seivane.avif
 image_source: https://commons.wikimedia.org/wiki/File:Seivane1.jpg
 links:

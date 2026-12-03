@@ -4,6 +4,9 @@ aliases:
   - Hoven Droven
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/hoven-droven.avif
 image_source: https://commons.wikimedia.org/wiki/File:HovenDroven_Backafestival08_1.jpg
 links:

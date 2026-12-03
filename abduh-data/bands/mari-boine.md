@@ -4,6 +4,9 @@ aliases:
   - Mari Boine
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/mari-boine.avif
 image_source: https://commons.wikimedia.org/wiki/File:Riddu_Riđđu_18_Mari_Boine-9633_(42694423734)_crop_oaivi.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Idrissa Soumaoro
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/idrissa-soumaoro.avif
 image_source: https://www.deezer.com/artist/55408
 links:

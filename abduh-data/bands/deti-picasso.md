@@ -4,6 +4,9 @@ aliases:
   - Deti Picasso
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/deti-picasso.avif
 image_source: https://www.deezer.com/artist/409319
 ---

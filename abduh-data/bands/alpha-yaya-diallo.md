@@ -4,6 +4,9 @@ aliases:
   - Alpha Yaya Diallo
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/alpha-yaya-diallo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Alpha_Yaya_Diallo.jpg
 links:

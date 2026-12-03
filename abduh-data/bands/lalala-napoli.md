@@ -4,6 +4,9 @@ aliases:
   - Lalala Napoli
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lalala-napoli.avif
 image_source: https://www.deezer.com/artist/7917252
 ---

@@ -4,6 +4,9 @@ aliases:
   - Nikos Kypourgos
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/nikos-kypourgos.avif
 image_source: https://www.deezer.com/artist/328802
 ---

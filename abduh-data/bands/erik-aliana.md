@@ -4,6 +4,9 @@ aliases:
   - Erik Aliana
 countries:
   - "[[cameroon]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/erik-aliana.avif
 image_source: https://www.deezer.com/artist/1206128
 ---

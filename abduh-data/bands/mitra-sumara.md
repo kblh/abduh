@@ -8,6 +8,9 @@ countries:
 styles:
   - "[[farsi]]"
   - "[[funk]]"
+location:
+  - 32.52
+  - 54.29
 tags:
   - "[[diaspora]]"
 ---

@@ -6,6 +6,9 @@ countries:
   - "[[belgium]]"
 instruments:
   - "[[accordion]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/kv-express.avif
 image_source: https://www.deezer.com/artist/82158
 ---

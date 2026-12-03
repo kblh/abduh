@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/samba-toure.avif
 image_source: https://www.deezer.com/artist/1261405
 links:

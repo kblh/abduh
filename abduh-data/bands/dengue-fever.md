@@ -4,6 +4,9 @@ aliases:
   - Dengue Fever
 countries:
   - "[[cambodia]]"
+location:
+  - 12.68
+  - 104.88
 image: bands/dengue-fever.avif
 image_source: https://www.deezer.com/artist/6572
 links:

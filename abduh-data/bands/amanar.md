@@ -4,6 +4,9 @@ aliases:
   - Amanar
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/amanar.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ahmed_ag_Kaedy_in_Leipzig_in_2022.jpg
 ---

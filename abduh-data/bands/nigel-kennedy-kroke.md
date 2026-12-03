@@ -4,6 +4,9 @@ aliases:
   - Nigel Kennedy & Kroke
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/nigel-kennedy-kroke.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kroke_at_Mieres.jpg
 ---

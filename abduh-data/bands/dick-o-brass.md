@@ -4,6 +4,9 @@ aliases:
   - Dick O'Brass
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/dick-o-brass.avif
 image_source: https://www.deezer.com/artist/122314
 ---

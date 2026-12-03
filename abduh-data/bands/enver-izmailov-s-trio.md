@@ -4,6 +4,9 @@ aliases:
   - Enver Izmailov's Trio
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/enver-izmailov-s-trio.avif
 image_source: https://en.wikipedia.org/wiki/Enver_Izmaylov
 links:

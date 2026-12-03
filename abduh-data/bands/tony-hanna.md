@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/tony-hanna.avif
 image_source: https://www.deezer.com/artist/4792923
 ---

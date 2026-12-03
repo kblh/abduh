@@ -4,6 +4,9 @@ aliases:
   - Mah Damba
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[woman]]"
 image: bands/mah-damba.avif

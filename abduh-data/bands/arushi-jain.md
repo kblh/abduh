@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/arushi-jain.avif
 image_source: https://arushijain.bandcamp.com
 links:

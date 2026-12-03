@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/spanish-harlem-orchestra.avif
 image_source: https://en.wikipedia.org/wiki/Spanish_Harlem_Orchestra
 links:

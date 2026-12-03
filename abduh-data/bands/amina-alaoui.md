@@ -4,6 +4,9 @@ aliases:
   - Amina Alaoui
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/amina-alaoui.avif
 image_source: https://www.deezer.com/artist/1041451
 links:

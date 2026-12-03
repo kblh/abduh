@@ -4,6 +4,9 @@ aliases:
   - Teofilo Chantre
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/teofilo-chantre.avif
 image_source: https://www.deezer.com/artist/12508
 links:

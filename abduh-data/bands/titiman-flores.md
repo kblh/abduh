@@ -4,6 +4,9 @@ aliases:
   - Titiman Flores
 countries:
   - "[[belize]]"
+location:
+  - 17.2
+  - -88.7
 image: bands/titiman-flores.avif
 image_source: https://www.deezer.com/artist/107539
 ---

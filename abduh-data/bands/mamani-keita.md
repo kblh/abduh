@@ -4,6 +4,9 @@ aliases:
   - Mamani Keita
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[woman]]"
 image: bands/mamani-keita.avif

@@ -4,6 +4,9 @@ aliases:
   - Sara Tavares
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/sara-tavares.avif
 image_source: https://www.deezer.com/artist/146607
 links:

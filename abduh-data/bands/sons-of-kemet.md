@@ -6,6 +6,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[jazz]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/sons-of-kemet.avif
 image_source: https://en.wikipedia.org/wiki/Sons_of_Kemet
 links:

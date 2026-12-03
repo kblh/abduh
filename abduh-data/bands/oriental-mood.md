@@ -4,6 +4,9 @@ aliases:
   - Oriental Mood
 countries:
   - "[[denmark]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/oriental-mood.avif
 image_source: https://www.deezer.com/artist/1200198
 ---

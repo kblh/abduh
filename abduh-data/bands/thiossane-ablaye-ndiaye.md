@@ -4,6 +4,9 @@ aliases:
   - Thiossane Ablaye Ndiaye
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/thiossane-ablaye-ndiaye.avif
 image_source: https://www.deezer.com/artist/4163898
 ---

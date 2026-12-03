@@ -8,6 +8,9 @@ members:
   - Jonny Hardie
   - Aaron Jones
   - Donald Hay
+location:
+  - 53.88
+  - -2.66
 image: bands/old-blind-dogs.avif
 image_source: https://commons.wikimedia.org/wiki/File:Old_Blind_Dogs_blacksheep_2016_0439.jpg
 links:

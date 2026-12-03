@@ -4,6 +4,9 @@ aliases:
   - Bako Dagnon
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/bako-dagnon.avif
 image_source: https://www.deezer.com/artist/372130
 wikipedia: https://en.wikipedia.org/wiki/Bako_Dagnon

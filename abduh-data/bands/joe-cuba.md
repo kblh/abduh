@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[boogaloo]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Joe_Cuba

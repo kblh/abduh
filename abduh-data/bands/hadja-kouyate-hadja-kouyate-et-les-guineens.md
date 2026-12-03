@@ -4,6 +4,9 @@ aliases:
   - Hadja Kouyate Hadja Kouyate et Les Guineens
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 tags:
   - "[[griot]]"
 links:

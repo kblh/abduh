@@ -4,6 +4,9 @@ aliases:
   - Oi Va Voi
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/oi-va-voi.avif
 image_source: https://commons.wikimedia.org/wiki/File:Oi_Va_Voi_Cambridge_2009.jpg
 links:

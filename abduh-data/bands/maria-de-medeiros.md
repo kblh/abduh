@@ -4,6 +4,9 @@ aliases:
   - Maria De Medeiros
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/maria-de-medeiros.avif
 image_source: https://www.deezer.com/search/maria-de-medeiros
 links:

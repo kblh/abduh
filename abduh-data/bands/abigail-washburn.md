@@ -8,6 +8,9 @@ styles:
   - "[[country]]"
   - "[[bluegrass]]"
   - "[[appalachian]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/abigail-washburn.avif
 image_source: https://www.deezer.com/artist/524283
 ---

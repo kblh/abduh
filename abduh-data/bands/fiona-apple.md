@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/fiona-apple.avif
 image_source: https://en.wikipedia.org/wiki/Fiona_Apple
 links:

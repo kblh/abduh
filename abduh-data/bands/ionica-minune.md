@@ -4,6 +4,9 @@ aliases:
   - Ionica Minune
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Ionic%C4%83_Minune

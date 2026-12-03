@@ -4,6 +4,9 @@ aliases:
   - Grannar
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/grannar.avif
 image_source: https://www.womex.com/virtual/evolving_traditions/grannar
 links:

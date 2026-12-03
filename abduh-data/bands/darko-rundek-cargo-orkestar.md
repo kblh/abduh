@@ -4,6 +4,9 @@ aliases:
   - Darko Rundek & Cargo Orkestar
 countries:
   - "[[croatia]]"
+location:
+  - 45.02
+  - 16.57
 image: bands/darko-rundek-cargo-orkestar.avif
 image_source: https://en.wikipedia.org/wiki/Darko_Rundek
 links:

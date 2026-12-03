@@ -4,6 +4,9 @@ aliases:
   - Monajat Yultchieva
 countries:
   - "[[uzbekistan]]"
+location:
+  - 41.75
+  - 63.2
 image: bands/monajat-yultchieva.avif
 image_source: https://commons.wikimedia.org/wiki/File:Munojotxon_Yulchiyeva.jpg
 links:

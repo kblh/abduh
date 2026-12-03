@@ -4,6 +4,9 @@ aliases:
   - Maria Joao
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/maria-joao.avif
 image_source: https://commons.wikimedia.org/wiki/File:Maria_João.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[south-africa]]"
 styles:
   - "[[raggae]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/lucky-dube.avif
 image_source: https://en.wikipedia.org/wiki/Lucky_Dube
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[madagascar]]"
 instruments:
   - "[[accordion]]"
+location:
+  - -19.36
+  - 46.69
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/R%C3%A9gis_Gizavo

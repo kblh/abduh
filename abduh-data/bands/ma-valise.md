@@ -4,6 +4,9 @@ aliases:
   - Ma Valise
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/ma-valise.avif
 image_source: https://www.womex.com/virtual/musique_cameleon/ma_valise
 ---

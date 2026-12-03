@@ -4,6 +4,9 @@ aliases:
   - Sekouba Bambino
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/sekouba-bambino.avif
 image_source: https://www.deezer.com/artist/55427
 ---

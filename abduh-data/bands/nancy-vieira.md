@@ -4,6 +4,9 @@ aliases:
   - Nancy Vieira
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/nancy-vieira.avif
 image_source: https://en.wikipedia.org/wiki/Nancy_Vieira
 links:

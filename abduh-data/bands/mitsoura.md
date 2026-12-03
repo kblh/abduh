@@ -4,6 +4,9 @@ aliases:
   - Mitsoura
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/mitsoura.avif
 image_source: https://www.deezer.com/artist/412331
 links:

@@ -4,6 +4,9 @@ aliases:
   - Hector Zazou
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/hector-zazou.avif
 image_source: https://commons.wikimedia.org/wiki/File:Hector_Zazou.png
 links:

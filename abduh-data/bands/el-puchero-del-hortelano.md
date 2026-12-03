@@ -4,6 +4,9 @@ aliases:
   - El Puchero del Hortelano
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/el-puchero-del-hortelano.avif
 image_source: https://www.deezer.com/artist/400075
 ---

@@ -11,6 +11,9 @@ members:
   - Nebojša Stijačić
   - Natalia B. Radušić
   - Marko Meštrović
+location:
+  - 45.02
+  - 16.57
 links:
   - type: wikipedia
     url: https://hr.wikipedia.org/wiki/Cinku%C5%A1i

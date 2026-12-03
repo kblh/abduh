@@ -4,6 +4,9 @@ aliases:
   - Aziza Mustafa Zadeh
 countries:
   - "[[azerbaijan]]"
+location:
+  - 40.28
+  - 47.68
 image: bands/aziza-mustafa-zadeh.avif
 image_source: https://commons.wikimedia.org/wiki/File:Aziza_BakuJazz2007.jpg
 links:

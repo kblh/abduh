@@ -4,6 +4,9 @@ aliases:
   - Yellow Sisters
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/yellow-sisters.avif
 image_source: https://en.wikipedia.org/wiki/Yellow_Sisters
 links:

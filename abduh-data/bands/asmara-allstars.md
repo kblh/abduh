@@ -4,6 +4,9 @@ aliases:
   - Asmara Allstars
 countries:
   - "[[eritrea]]"
+location:
+  - 15.43
+  - 38.68
 image: bands/asmara-allstars.avif
 image_source: https://www.deezer.com/artist/1662591
 ---

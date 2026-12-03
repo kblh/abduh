@@ -4,6 +4,9 @@ aliases:
   - Vashti Bunyan
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/vashti-bunyan.avif
 image_source: https://www.deezer.com/artist/7249
 links:

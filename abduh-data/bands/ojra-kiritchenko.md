@@ -4,6 +4,9 @@ aliases:
   - Ojra & Kiritchenko
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/ojra-kiritchenko.avif
 image_source: https://www.deezer.com/artist/354657
 ---

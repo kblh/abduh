@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[blues]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/curtis-eller-s-american-circus.avif
 image_source: https://www.deezer.com/artist/4685103
 ---

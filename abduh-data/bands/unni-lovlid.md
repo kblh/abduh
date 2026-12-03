@@ -4,6 +4,9 @@ aliases:
   - Unni Lovlid
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Unni_L%C3%B8vlid

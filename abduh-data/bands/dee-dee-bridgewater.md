@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/dee-dee-bridgewater.avif
 image_source: https://www.deezer.com/artist/14864
 ---

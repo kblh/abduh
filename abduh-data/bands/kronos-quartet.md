@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[usa]]"
   - "[[finland]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/kronos-quartet.avif
 image_source: https://en.wikipedia.org/wiki/Kronos_Quartet
 links:

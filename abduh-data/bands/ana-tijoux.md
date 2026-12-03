@@ -6,6 +6,9 @@ countries:
   - "[[chile]]"
 styles:
   - "[[rap]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/ana-tijoux.avif
 image_source: https://www.deezer.com/artist/466533
 links:

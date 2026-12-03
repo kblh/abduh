@@ -4,6 +4,9 @@ aliases:
   - Orchestra Ethiopia
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/orchestra-ethiopia.avif
 image_source: https://www.deezer.com/artist/54985
 links:

@@ -8,6 +8,9 @@ members:
   - Gloria "Goyo" Martínez
   - Miguel "Slow" Martínez
   - Carlos "Tostao" Valencia
+location:
+  - 3.93
+  - -73.08
 image: bands/choc-quib-town.avif
 image_source: https://www.deezer.com/artist/76884
 links:

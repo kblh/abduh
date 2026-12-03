@@ -4,4 +4,7 @@ aliases:
   - Frontline Guerrilla Sonora
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 ---

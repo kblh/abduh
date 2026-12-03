@@ -4,6 +4,9 @@ aliases:
   - Kila
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/K%C3%ADla

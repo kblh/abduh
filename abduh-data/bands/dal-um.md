@@ -9,6 +9,9 @@ styles:
 members:
   - Ha Suyean
   - Hwang Hyeyoung
+location:
+  - 36.43
+  - 127.82
 image: bands/dal-um.avif
 image_source: https://alicecph.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Kase.O
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/kase-o.avif
 image_source: https://www.deezer.com/artist/346661
 links:

@@ -4,6 +4,9 @@ aliases:
   - Al Jawala
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/al-jawala.avif
 image_source: https://www.womex.com/virtual/derapage_prod/al_jawala
 ---

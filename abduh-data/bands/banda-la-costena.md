@@ -6,6 +6,9 @@ countries:
   - "[[mexico]]"
 styles:
   - "[[brass]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/banda-la-costena.avif
 image_source: https://www.deezer.com/artist/96648
 ---

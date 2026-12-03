@@ -7,6 +7,9 @@ countries:
   - "[[spain]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/mor-karbasi.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mor_Karbasi_(2661681445).jpg
 links:

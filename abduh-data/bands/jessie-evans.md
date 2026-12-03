@@ -4,6 +4,9 @@ aliases:
   - Jessie Evans
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/jessie-evans.avif
 image_source: https://www.deezer.com/artist/412051
 ---

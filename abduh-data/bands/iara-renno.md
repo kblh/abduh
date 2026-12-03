@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/iara-renno.avif
 image_source: https://en.wikipedia.org/wiki/Iara_Renn%C3%B3
 links:

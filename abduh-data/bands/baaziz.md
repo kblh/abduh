@@ -4,6 +4,9 @@ aliases:
   - Baaziz
 countries:
   - "[[algeria]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/baaziz.avif
 image_source: https://www.deezer.com/artist/58673
 links:

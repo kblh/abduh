@@ -4,6 +4,9 @@ aliases:
   - Afion
 countries:
   - "[[croatia]]"
+location:
+  - 45.02
+  - 16.57
 image: bands/afion.avif
 image_source: https://www.deezer.com/artist/346281
 links:

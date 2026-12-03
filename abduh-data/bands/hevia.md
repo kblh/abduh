@@ -4,6 +4,9 @@ aliases:
   - Hevia
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/hevia.avif
 image_source: https://en.wikipedia.org/wiki/Hevia
 links:

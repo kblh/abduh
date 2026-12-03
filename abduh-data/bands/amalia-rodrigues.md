@@ -4,6 +4,9 @@ aliases:
   - Amalia Rodrigues
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/amalia-rodrigues.avif
 image_source: https://www.deezer.com/artist/5005
 links:

@@ -4,6 +4,9 @@ aliases:
   - Krar Collective
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/krar-collective.avif
 image_source: https://www.deezer.com/artist/410973
 ---

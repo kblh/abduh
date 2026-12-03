@@ -4,6 +4,9 @@ aliases:
   - Boban i Marko Markovic
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/boban-i-marko-markovic.avif
 image_source: https://en.wikipedia.org/wiki/Boban_Marković
 links:

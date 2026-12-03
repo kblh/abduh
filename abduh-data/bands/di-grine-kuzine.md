@@ -4,6 +4,9 @@ aliases:
   - Di Grine Kuzine
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/di-grine-kuzine.avif
 image_source: https://commons.wikimedia.org/wiki/File:Di_Grine_Kuzine_-_Buskers_Bern_2007.jpg
 links:

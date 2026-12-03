@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 image: bands/aynur.avif
 image_source: https://commons.wikimedia.org/wiki/File:Aynur_Dogan.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Ragnhild Furebotten
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/ragnhild-furebotten.avif
 image_source: https://en.wikipedia.org/wiki/Ragnhild_Furebotten
 links:

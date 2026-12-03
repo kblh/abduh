@@ -7,6 +7,9 @@ countries:
 members:
   - Markus Binder
   - Hans-Peter Falkner
+location:
+  - 47.61
+  - 14.08
 image: bands/attwenger.avif
 image_source: https://commons.wikimedia.org/wiki/File:Attwenger_MQ_13.11.2008.jpg
 links:

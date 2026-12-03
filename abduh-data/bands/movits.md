@@ -4,6 +4,9 @@ aliases:
   - Movits!
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/movits.avif
 image_source: https://commons.wikimedia.org/wiki/File:Movits_at_SXSW.jpg
 links:

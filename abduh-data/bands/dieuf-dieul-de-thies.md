@@ -4,6 +4,9 @@ aliases:
   - Dieuf-Dieul De Thies
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/dieuf-dieul-de-thies.avif
 image_source: https://www.deezer.com/artist/7024609
 ---

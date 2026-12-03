@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[berber]]"
   - "[[gnawa]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/akli-d.avif
 image_source: https://www.deezer.com/artist/70470
 ---

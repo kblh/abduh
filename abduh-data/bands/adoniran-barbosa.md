@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[samba]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/adoniran-barbosa.avif
 image_source: https://www.deezer.com/artist/242185
 links:

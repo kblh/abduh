@@ -4,6 +4,9 @@ aliases:
   - Richard Bona
 countries:
   - "[[cameroon]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/richard-bona.avif
 image_source: https://www.deezer.com/artist/13921
 links:

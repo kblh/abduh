@@ -4,6 +4,9 @@ aliases:
   - Tri Yann
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/tri-yann.avif
 image_source: https://www.deezer.com/artist/4203
 links:

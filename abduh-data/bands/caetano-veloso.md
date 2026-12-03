@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[tropicalismo]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/caetano-veloso.avif
 image_source: https://commons.wikimedia.org/wiki/File:Caetano_Veloso_(cropped).jpg
 links:

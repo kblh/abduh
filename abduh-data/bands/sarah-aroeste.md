@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[klezmer]]"
   - "[[ladino]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 image: bands/sarah-aroeste.avif

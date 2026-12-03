@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
   - "[[experimental]]"
   - "[[rock]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/jeff-parker.avif
 image_source: https://jeffparker.bandcamp.com
 links:

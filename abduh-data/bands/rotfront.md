@@ -4,6 +4,9 @@ aliases:
   - Rotfront
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/rotfront.avif
 image_source: https://www.deezer.com/artist/250767
 links:

@@ -4,6 +4,9 @@ aliases:
   - Vesna Petkovic
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/vesna-petkovic.avif
 image_source: https://www.deezer.com/artist/140241
 ---

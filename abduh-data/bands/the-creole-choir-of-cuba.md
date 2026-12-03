@@ -4,6 +4,9 @@ aliases:
   - The Creole Choir of Cuba
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/the-creole-choir-of-cuba.avif
 image_source: https://www.deezer.com/artist/807858
 wikipedia: https://en.wikipedia.org/wiki/The_Creole_Choir_of_Cuba

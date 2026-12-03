@@ -4,6 +4,9 @@ aliases:
   - Lord Mouse & The Kalypso Cats
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/lord-mouse-the-kalypso-cats.avif
 image_source: https://en.wikipedia.org/wiki/Lord_Mouse_and_the_Kalypso_Katz
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[wassalou]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/issa-bagayogo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Issa_Bagayogo_kamale_ngoni.jpg
 links:

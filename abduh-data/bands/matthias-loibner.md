@@ -6,6 +6,9 @@ countries:
   - "[[austria]]"
 instruments:
   - "[[hurdy-gurdy]]"
+location:
+  - 47.61
+  - 14.08
 wikipedia: https://de.wikipedia.org/wiki/Matthias_Loibner
 ---
 

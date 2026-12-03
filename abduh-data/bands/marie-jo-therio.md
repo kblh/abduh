@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[blues]]"
+location:
+  - 57.75
+  - -101.57
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Marie-Jo_Thério

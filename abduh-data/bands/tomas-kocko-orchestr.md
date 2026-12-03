@@ -4,6 +4,9 @@ aliases:
   - Tomas Kocko & Orchestr
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 links:
   - type: wikipedia
     url: https://cs.wikipedia.org/wiki/Tomáš_Kočko

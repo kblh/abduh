@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - 53.88
+  - -2.66
 tags:
   - "[[manchester]]"
 links:

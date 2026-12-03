@@ -4,6 +4,9 @@ aliases:
   - Lala Njava
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 image: bands/lala-njava.avif
 image_source: https://www.deezer.com/artist/4405905
 ---

@@ -4,6 +4,9 @@ aliases:
   - Soema Montenegro
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/soema-montenegro.avif
 image_source: https://www.deezer.com/search/soema-montenegro
 links:

@@ -4,6 +4,9 @@ aliases:
   - Bill Whelan
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/bill-whelan.avif
 image_source: https://www.deezer.com/artist/5225
 links:

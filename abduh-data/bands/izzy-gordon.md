@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 links:
   - type: other
     url: https://novabrasilfm.com.br/notas-musicais/o-reino-musical-de-izzy-gordon-no-mais-preta

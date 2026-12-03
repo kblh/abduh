@@ -6,6 +6,9 @@ countries:
   - "[[egypt]]"
 styles:
   - "[[jazz]]"
+location:
+  - 26.51
+  - 29.84
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Salah_Ragab

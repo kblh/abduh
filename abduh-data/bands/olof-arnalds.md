@@ -4,6 +4,9 @@ aliases:
   - Olof Arnalds
 countries:
   - "[[island]]"
+location:
+  - 65.07
+  - -18.76
 image: bands/olof-arnalds.avif
 image_source: https://commons.wikimedia.org/wiki/File:Olof_swedish_american_hall_san_francisco.jpg
 links:

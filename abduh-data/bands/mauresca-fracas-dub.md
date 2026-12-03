@@ -4,6 +4,9 @@ aliases:
   - Mauresca Fracas Dub
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/mauresca-fracas-dub.avif
 image_source: https://www.deezer.com/artist/302932
 ---

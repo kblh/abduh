@@ -8,6 +8,9 @@ members:
   - Frédéric Rollat
   - Hervé Jegousso
   - Jessy Adjaoud
+location:
+  - 46.61
+  - 2.34
 image: bands/karpatt.avif
 image_source: https://www.deezer.com/artist/3965
 links:

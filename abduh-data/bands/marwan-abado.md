@@ -4,6 +4,9 @@ aliases:
   - Marwan Abado
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 image: bands/marwan-abado.avif
 image_source: https://www.deezer.com/artist/55606
 links:

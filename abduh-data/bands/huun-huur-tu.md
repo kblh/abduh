@@ -4,6 +4,9 @@ aliases:
   - Huun-Huur-Tu
 countries:
   - "[[tuva-russia]]"
+location:
+  - 51.7
+  - 94.4
 image: bands/huun-huur-tu.avif
 image_source: https://www.deezer.com/artist/8084
 links:

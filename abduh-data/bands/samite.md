@@ -8,6 +8,9 @@ countries:
 instruments:
   - "[[flute]]"
   - "[[kalimba]]"
+location:
+  - 1.3
+  - 32.36
 image: bands/samite.avif
 image_source: https://www.deezer.com/artist/12645
 ---

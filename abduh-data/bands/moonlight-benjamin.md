@@ -6,6 +6,9 @@ countries:
   - "[[haiti]]"
 styles:
   - "[[voodoo]]"
+location:
+  - 18.9
+  - -72.66
 tags:
   - "[[woman]]"
 ---

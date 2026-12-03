@@ -4,6 +4,9 @@ aliases:
   - Sierra Leone's Refugee All Stars
 countries:
   - "[[sierra-leone]]"
+location:
+  - 8.53
+  - -11.8
 image: bands/sierra-leone-s-refugee-all-stars.avif
 image_source: https://www.deezer.com/artist/198439
 links:

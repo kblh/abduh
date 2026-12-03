@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[bass]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/moussa-diallo.avif
 image_source: https://www.deezer.com/artist/113644
 ---

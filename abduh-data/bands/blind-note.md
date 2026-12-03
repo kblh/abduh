@@ -6,6 +6,9 @@ countries:
   - "[[belgium]]"
 styles:
   - "[[fusion]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/blind-note.avif
 image_source: https://www.deezer.com/artist/515731
 ---

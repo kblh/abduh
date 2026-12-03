@@ -10,6 +10,9 @@ styles:
 members:
   - Antony Ryan
   - Robin Saville
+location:
+  - 53.88
+  - -2.66
 image: bands/isan.avif
 image_source: https://isan.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Hijazz & Omar Al-musfi
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 links:
   - type: other
     url: https://drummerszone.com/artists/omar-al-musfi/13052/profile/

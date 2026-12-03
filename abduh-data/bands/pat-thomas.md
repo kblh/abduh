@@ -4,6 +4,9 @@ aliases:
   - Pat Thomas
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/pat-thomas.avif
 image_source: https://www.deezer.com/artist/300491
 links:

@@ -4,6 +4,9 @@ aliases:
   - Balogh Kalman
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/balogh-kalman.avif
 image_source: https://commons.wikimedia.org/wiki/File:Balogh_K%C3%A1lm%C3%A1n,_Luk%C3%A1cs_Mikl%C3%B3s_Gipsy_Cimbalom_Duo.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Yat-Kha
 countries:
   - "[[tuva-russia]]"
+location:
+  - 51.7
+  - 94.4
 image: bands/yat-kha.avif
 image_source: https://www.deezer.com/artist/8083
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mustapha Teddy Addy
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Mustapha_Tettey_Addy

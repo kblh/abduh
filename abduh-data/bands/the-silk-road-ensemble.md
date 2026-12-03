@@ -4,6 +4,9 @@ aliases:
   - The Silk Road Ensemble
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/the-silk-road-ensemble.avif
 image_source: https://www.deezer.com/search/the-silk-road-ensemble
 ---

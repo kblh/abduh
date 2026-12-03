@@ -4,6 +4,9 @@ aliases:
   - Muluken Melesse
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/muluken-melesse.avif
 image_source: https://www.deezer.com/search/muluken-melesse
 ---

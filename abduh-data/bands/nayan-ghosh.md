@@ -7,6 +7,9 @@ countries:
 instruments:
   - "[[tabla]]"
   - "[[sitar]]"
+location:
+  - 22.93
+  - 79.59
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Nayan_Ghosh

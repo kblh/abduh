@@ -4,6 +4,9 @@ aliases:
   - Ami Koita
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 wikipedia: https://en.wikipedia.org/wiki/Amy_Koita
 ---
 

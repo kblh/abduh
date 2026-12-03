@@ -7,6 +7,9 @@ countries:
 members:
   - Bruck Tesfaye
   - Danny Mekonnen
+location:
+  - 8.65
+  - 39.55
 image: bands/debo-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Debo_Band_Philly_2016.jpg
 links:

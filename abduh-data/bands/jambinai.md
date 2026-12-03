@@ -10,6 +10,9 @@ members:
   - Sim Eun-yong
   - Yu Byeong-koo
   - Choi Jae-hyuk
+location:
+  - 36.43
+  - 127.82
 image: bands/jambinai.avif
 image_source: https://commons.wikimedia.org/wiki/File:20160708-Rudolstadt-Festival-Jambinai-04849.jpg
 links:

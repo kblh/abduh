@@ -6,6 +6,9 @@ countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
 instruments:
   - "[[guitar]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/franco.avif
 image_source: https://en.wikipedia.org/wiki/Franco_Luambo
 links:

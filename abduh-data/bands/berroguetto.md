@@ -4,6 +4,9 @@ aliases:
   - Berroguetto
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/berroguetto.avif
 image_source: https://en.wikipedia.org/wiki/Berrog%C3%BCetto
 links:

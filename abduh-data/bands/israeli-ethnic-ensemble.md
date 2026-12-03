@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 links:
   - type: other
     url: https://artsmidwest.org/get-support/world-fest/artists/the-israeli-ethnic-ensemble/

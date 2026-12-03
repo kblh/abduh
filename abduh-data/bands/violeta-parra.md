@@ -4,6 +4,9 @@ aliases:
   - Violeta Parra
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/violeta-parra.avif
 image_source: https://www.deezer.com/artist/55106
 links:

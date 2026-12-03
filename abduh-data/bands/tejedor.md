@@ -4,6 +4,9 @@ aliases:
   - Tejedor
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/tejedor.avif
 image_source: https://www.deezer.com/artist/114392
 ---

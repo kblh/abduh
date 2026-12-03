@@ -6,6 +6,9 @@ countries:
   - "[[bosnia]]"
 styles:
   - "[[sevdah]]"
+location:
+  - 44.18
+  - 17.82
 image: bands/amira.avif
 image_source: https://commons.wikimedia.org/wiki/File:Medunjanin.jpg
 wikipedia: https://en.wikipedia.org/wiki/Amira_Medunjanin

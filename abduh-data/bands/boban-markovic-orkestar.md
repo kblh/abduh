@@ -4,6 +4,9 @@ aliases:
   - Boban Markovic Orkestar
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/boban-markovic-orkestar.avif
 image_source: https://commons.wikimedia.org/wiki/File:Festival_du_Bout_du_Monde_2017_-_Boban_Markovic_Orkestar_-_001.jpg
 links:

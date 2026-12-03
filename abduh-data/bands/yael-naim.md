@@ -4,6 +4,9 @@ aliases:
   - Yael Naim
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/yael-naim.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yael_Naim_2016.jpg
 links:

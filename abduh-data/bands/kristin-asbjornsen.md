@@ -4,6 +4,9 @@ aliases:
   - Kristin Asbjornsen
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/kristin-asbjornsen.avif
 image_source: https://en.wikipedia.org/wiki/Kristin_Asbj%C3%B8rnsen
 links:

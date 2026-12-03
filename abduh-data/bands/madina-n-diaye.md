@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[kora]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[woman]]"
   - "[[blind]]"

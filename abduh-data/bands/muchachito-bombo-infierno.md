@@ -7,6 +7,9 @@ countries:
 members:
   - Jairo Perera
   - Silvano Cirujano
+location:
+  - 40.35
+  - -3.62
 image: bands/muchachito-bombo-infierno.avif
 image_source: https://commons.wikimedia.org/wiki/File:Puerta-del-Angel_Muchachito.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Gothart
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/gothart.avif
 image_source: https://www.deezer.com/artist/127703
 links:

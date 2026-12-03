@@ -4,6 +4,9 @@ aliases:
   - Habib Faye
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Habib_Faye

@@ -4,6 +4,9 @@ aliases:
   - Zegar Zivi
 countries:
   - "[[croatia]]"
+location:
+  - 45.02
+  - 16.57
 image: bands/zegar-zivi.avif
 image_source: https://www.womex.com/virtual/cloud_valley_music/zegar_zivi/zegar_zivi
 ---

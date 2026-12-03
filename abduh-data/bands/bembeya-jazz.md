@@ -4,6 +4,9 @@ aliases:
   - Bembeya Jazz
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/bembeya-jazz.avif
 image_source: https://www.deezer.com/artist/55398
 links:

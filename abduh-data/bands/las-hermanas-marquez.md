@@ -4,6 +4,9 @@ aliases:
   - Las Hermanas Marquez
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Las_Hermanas_M%C3%A1rquez

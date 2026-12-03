@@ -9,6 +9,9 @@ members:
   - Matt Labesse
   - Suprem Clem
   - Nassim Kouti
+location:
+  - 46.61
+  - 2.34
 image: bands/watcha-clan.avif
 image_source: https://commons.wikimedia.org/wiki/File:Watcha_Clan_Chicago-2009.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Alaw
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/alaw.avif
 image_source: https://www.deezer.com/artist/5212792
 ---

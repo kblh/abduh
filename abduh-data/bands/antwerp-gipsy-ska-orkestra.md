@@ -4,6 +4,9 @@ aliases:
   - Antwerp Gipsy-Ska Orkestra
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 links:
   - type: wikipedia
     url: https://nl.wikipedia.org/wiki/Antwerp_Gipsy-Ska_Orkestra

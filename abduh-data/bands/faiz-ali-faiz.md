@@ -6,6 +6,9 @@ countries:
   - "[[pakistan]]"
 styles:
   - "[[qawali]]"
+location:
+  - 29.97
+  - 69.41
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Faiz_Ali_Faiz

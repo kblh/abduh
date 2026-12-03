@@ -4,6 +4,9 @@ aliases:
   - Shelta
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/shelta.avif
 image_source: https://shelta-music.bandcamp.com
 links:

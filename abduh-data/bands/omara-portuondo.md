@@ -4,6 +4,9 @@ aliases:
   - Omara Portuondo
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/omara-portuondo.avif
 image_source: https://www.deezer.com/artist/9611
 links:

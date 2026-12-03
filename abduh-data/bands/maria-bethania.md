@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/maria-bethania.avif
 image_source: https://en.wikipedia.org/wiki/Maria_Bethânia
 links:

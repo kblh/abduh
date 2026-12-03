@@ -4,6 +4,9 @@ aliases:
   - Vera Bila
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/vera-bila.avif
 image_source: https://www.deezer.com/artist/1399288
 links:

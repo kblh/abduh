@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[surf]]"
+location:
+  - 31.48
+  - 35
 image: bands/boom-pam.avif
 image_source: https://www.google.com/search?q=Boom+Pam
 links:

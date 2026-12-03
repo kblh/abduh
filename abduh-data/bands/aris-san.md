@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[greece]]"
   - "[[israel]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/aris-san.avif
 image_source: https://commons.wikimedia.org/wiki/File:Famous_Greek_singer_Aris_San_(FL61714663).jpg
 links:

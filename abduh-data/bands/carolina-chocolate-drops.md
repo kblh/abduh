@@ -8,6 +8,9 @@ styles:
   - "[[country]]"
   - "[[bluegrass]]"
   - "[[appalachian]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/carolina-chocolate-drops.avif
 image_source: https://commons.wikimedia.org/wiki/File:Carolinachocolatedrops.jpg
 links:

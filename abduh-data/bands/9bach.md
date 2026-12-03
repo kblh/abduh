@@ -4,6 +4,9 @@ aliases:
   - 9bach
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/9bach.avif
 image_source: https://www.deezer.com/artist/260526
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/cocorosie.avif
 image_source: https://www.deezer.com/artist/1096
 ---

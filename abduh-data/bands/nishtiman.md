@@ -7,6 +7,9 @@ countries:
 members:
   - Hussein Hajar Zahawy
   - Sohrab Pournazeri
+location:
+  - 36.5
+  - 43.5
 image: bands/nishtiman.avif
 image_source: https://www.deezer.com/artist/11218958
 ---

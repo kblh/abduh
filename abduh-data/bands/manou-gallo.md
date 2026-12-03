@@ -6,6 +6,9 @@ countries:
   - "[[ivory-coast-cote-d-ivoire]]"
 instruments:
   - "[[bass]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/manou-gallo.avif
 image_source: https://en.wikipedia.org/wiki/Manou_Gallo
 links:

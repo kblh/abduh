@@ -4,6 +4,9 @@ aliases:
   - Rokia Traore
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/rokia-traore.avif
 image_source: https://www.deezer.com/artist/789
 links:

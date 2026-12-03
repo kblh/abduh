@@ -4,6 +4,9 @@ aliases:
   - L'herbe Folle
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/l-herbe-folle.avif
 image_source: https://www.deezer.com/artist/336024
 links:

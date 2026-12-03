@@ -4,6 +4,9 @@ aliases:
   - Vershki da Koreshki
 countries:
   - "[[tuva-russia]]"
+location:
+  - 51.7
+  - 94.4
 image: bands/vershki-da-koreshki.avif
 image_source: https://www.deezer.com/artist/1394904
 ---

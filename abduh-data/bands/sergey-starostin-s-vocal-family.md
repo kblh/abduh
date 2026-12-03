@@ -4,6 +4,9 @@ aliases:
   - Sergey Starostin's Vocal Family
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/sergey-starostin-s-vocal-family.avif
 image_source: https://www.deezer.com/artist/132756
 ---

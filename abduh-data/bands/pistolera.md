@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/pistolera.avif
 image_source: https://en.wikipedia.org/wiki/Pistolera_(band)
 ---

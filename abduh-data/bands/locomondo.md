@@ -4,6 +4,9 @@ aliases:
   - Locomondo
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/locomondo.avif
 image_source: https://www.deezer.com/artist/100990
 links:

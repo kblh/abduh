@@ -4,6 +4,9 @@ aliases:
   - Rachel Magoola
 countries:
   - "[[uganda]]"
+location:
+  - 1.3
+  - 32.36
 tags:
   - "[[woman]]"
 links:

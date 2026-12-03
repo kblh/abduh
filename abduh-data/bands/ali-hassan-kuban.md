@@ -6,6 +6,9 @@ countries:
   - "[[egypt]]"
 styles:
   - "[[nubia]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/ali-hassan-kuban.avif
 image_source: https://www.deezer.com/artist/12679
 links:

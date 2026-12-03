@@ -4,6 +4,9 @@ aliases:
   - Carel Kraayenhof
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/carel-kraayenhof.avif
 image_source: https://www.deezer.com/artist/13971
 links:

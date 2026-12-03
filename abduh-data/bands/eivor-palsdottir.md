@@ -4,6 +4,9 @@ aliases:
   - Eivor Palsdottir
 countries:
   - "[[faroe-islands]]"
+location:
+  - 62
+  - -6.9
 image: bands/eivor-palsdottir.avif
 image_source: https://commons.wikimedia.org/wiki/File:Eivør_Täubchenthal_Leipzig_2022_15.jpg
 links:

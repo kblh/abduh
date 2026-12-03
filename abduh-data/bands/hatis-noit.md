@@ -6,6 +6,9 @@ countries:
   - "[[japan]]"
 styles:
   - "[[experimental]]"
+location:
+  - 36.02
+  - 136.88
 tags:
   - "[[woman]]"
 image: bands/hatis-noit.avif

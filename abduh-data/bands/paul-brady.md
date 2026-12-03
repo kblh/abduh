@@ -4,6 +4,9 @@ aliases:
   - Paul Brady
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/paul-brady.avif
 image_source: https://en.wikipedia.org/wiki/Paul_Brady
 links:

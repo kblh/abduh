@@ -4,6 +4,9 @@ aliases:
   - The Bombay Royale
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/the-bombay-royale.avif
 image_source: https://www.deezer.com/artist/1436149
 links:

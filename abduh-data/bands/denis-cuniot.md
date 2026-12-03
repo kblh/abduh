@@ -4,6 +4,9 @@ aliases:
   - Denis Cuniot
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/denis-cuniot.avif
 image_source: https://www.deezer.com/artist/57844
 links:

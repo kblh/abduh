@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[electronic]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/baiana-system.avif
 image_source: https://commons.wikimedia.org/wiki/File:Concert_in_Goiania14.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Milladoiro
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/milladoiro.avif
 image_source: https://commons.wikimedia.org/wiki/File:Milladoiro_en_Pontevedra_%2814735376580%29.jpg
 links:

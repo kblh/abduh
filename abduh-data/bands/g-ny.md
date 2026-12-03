@@ -4,6 +4,9 @@ aliases:
   - G'Ny
 countries:
   - "[[guadeloupe-france]]"
+location:
+  - 16.2
+  - -61.5
 image: bands/g-ny.avif
 image_source: https://www.deezer.com/artist/1510548
 ---

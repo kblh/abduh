@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[berber]]"
   - "[[gnawa]]"
+location:
+  - 28.19
+  - 2.6
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Hasna_El-Bacharia

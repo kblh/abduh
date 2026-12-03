@@ -4,6 +4,9 @@ aliases:
   - Yasmine Hamdan
 countries:
   - "[[lebanon]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/yasmine-hamdan.avif
 image_source: https://www.deezer.com/artist/1632428
 links:

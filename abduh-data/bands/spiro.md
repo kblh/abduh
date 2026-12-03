@@ -4,6 +4,9 @@ aliases:
   - Spiro
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/spiro.avif
 image_source: https://commons.wikimedia.org/wiki/File:3_of_4_Spiros_(25437968294).jpg
 wikipedia: https://en.wikipedia.org/wiki/Spiro_(band)

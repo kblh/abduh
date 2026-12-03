@@ -4,6 +4,9 @@ aliases:
   - Slavic Soul Party
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/slavic-soul-party.avif
 image_source: https://www.deezer.com/artist/288506
 links:

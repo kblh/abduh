@@ -4,6 +4,9 @@ aliases:
   - Pressburger Klezmer Band
 countries:
   - "[[slovakia]]"
+location:
+  - 48.73
+  - 19.51
 image: bands/pressburger-klezmer-band.avif
 image_source: https://www.deezer.com/artist/1463464
 ---

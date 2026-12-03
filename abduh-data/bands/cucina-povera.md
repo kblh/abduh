@@ -4,6 +4,9 @@ aliases:
   - Cucina Povera
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/cucina-povera.avif
 image_source: https://cucinapovera.bandcamp.com
 links:

@@ -4,6 +4,9 @@ aliases:
   - Guillaume Perret & The Electric Epic
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/guillaume-perret-the-electric-epic.avif
 image_source: https://en.wikipedia.org/wiki/Guillaume_Perret
 links:

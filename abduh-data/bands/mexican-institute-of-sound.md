@@ -4,6 +4,9 @@ aliases:
   - Mexican Institute of Sound
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/mexican-institute-of-sound.avif
 image_source: https://en.wikipedia.org/wiki/Mexican_Institute_of_Sound
 links:

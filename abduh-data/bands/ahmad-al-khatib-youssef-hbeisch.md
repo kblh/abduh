@@ -7,6 +7,9 @@ countries:
 members:
   - Ahmad Al Khatib
   - Youssef Hbeisch
+location:
+  - 31.9
+  - 35.2
 image: bands/ahmad-al-khatib-youssef-hbeisch.avif
 image_source: https://www.deezer.com/artist/5521295
 ---

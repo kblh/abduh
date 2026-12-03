@@ -4,6 +4,9 @@ aliases:
   - Maria Pomianowska
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/maria-pomianowska.avif
 image_source: https://commons.wikimedia.org/wiki/File:Maria_Pomianowska_2024.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Sheva
 countries:
   - "[[israel]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[politic]]"
 links:

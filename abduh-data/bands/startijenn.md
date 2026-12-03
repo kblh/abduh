@@ -4,6 +4,9 @@ aliases:
   - Startijenn
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/startijenn.avif
 image_source: https://www.deezer.com/artist/95675
 ---

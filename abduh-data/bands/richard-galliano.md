@@ -4,6 +4,9 @@ aliases:
   - Richard Galliano
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/richard-galliano.avif
 image_source: https://www.deezer.com/artist/7888
 links:

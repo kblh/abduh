@@ -6,6 +6,9 @@ countries:
   - "[[algeria]]"
 styles:
   - "[[rai]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/cheb-mami.avif
 image_source: https://commons.wikimedia.org/wiki/File:Cheb_Mami_en_1986.jpg
 links:

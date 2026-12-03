@@ -4,6 +4,9 @@ aliases:
   - Reelroad
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/reelroad.avif
 image_source: https://www.deezer.com/artist/9653402
 ---

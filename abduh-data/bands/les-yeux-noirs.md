@@ -4,6 +4,9 @@ aliases:
   - Les Yeux Noirs
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/les-yeux-noirs.avif
 image_source: https://commons.wikimedia.org/wiki/File:Sommerfest_013.jpg
 wikipedia: https://en.wikipedia.org/wiki/Les_Yeux_Noirs

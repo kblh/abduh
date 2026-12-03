@@ -4,6 +4,9 @@ aliases:
   - Jacky Molard Quartet & Foune Diarra Trio
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/jacky-molard-quartet-foune-diarra-trio.avif
 image_source: https://www.deezer.com/artist/394669
 ---

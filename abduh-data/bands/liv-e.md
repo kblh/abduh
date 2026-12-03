@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[jazz]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/liv-e.avif
 image_source: https://o-liv.bandcamp.com
 links:

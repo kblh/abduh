@@ -4,6 +4,9 @@ aliases:
   - Tomatito & Michel Camilo
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Michel_Camilo

@@ -4,6 +4,9 @@ aliases:
   - Bombay Dub Orchestra
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/bombay-dub-orchestra.avif
 image_source: https://www.deezer.com/search/bombay-dub-orchestra
 links:

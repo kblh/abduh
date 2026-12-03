@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Joanne_Shenandoah

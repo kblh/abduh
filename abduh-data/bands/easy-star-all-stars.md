@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[latin]]"
   - "[[raggae]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/easy-star-all-stars.avif
 image_source: https://www.deezer.com/artist/2762
 links:

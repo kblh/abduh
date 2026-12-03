@@ -4,6 +4,9 @@ aliases:
   - Shazalakazoo
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/shazalakazoo.avif
 image_source: https://www.deezer.com/search/shazalakazoo
 ---

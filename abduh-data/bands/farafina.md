@@ -4,6 +4,9 @@ aliases:
   - Farafina
 countries:
   - "[[burkina-faso]]"
+location:
+  - 12.31
+  - -1.78
 image: bands/farafina.avif
 image_source: https://www.deezer.com/artist/243678
 links:

@@ -4,6 +4,9 @@ aliases:
   - Sainkho Namtchylak
 countries:
   - "[[tuva-russia]]"
+location:
+  - 51.7
+  - 94.4
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Sainkho_Namtchylak

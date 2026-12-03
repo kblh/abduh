@@ -4,6 +4,9 @@ aliases:
   - La Musgana
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/la-musgana.avif
 image_source: https://commons.wikimedia.org/wiki/File:La_Musgaña.jpg
 links:

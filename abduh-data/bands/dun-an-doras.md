@@ -4,6 +4,9 @@ aliases:
   - Dun an Doras
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/dun-an-doras.avif
 image_source: https://www.deezer.com/artist/101425
 links:

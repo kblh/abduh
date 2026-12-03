@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: apple-music
     url: https://music.apple.com/us/artist/julian-lage/6937093

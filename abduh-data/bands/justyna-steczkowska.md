@@ -4,6 +4,9 @@ aliases:
   - Justyna Steczkowska
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/justyna-steczkowska.avif
 image_source: https://www.deezer.com/artist/244766
 links:

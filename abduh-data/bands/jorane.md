@@ -4,6 +4,9 @@ aliases:
   - Jorane
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/jorane.avif
 image_source: https://www.deezer.com/artist/6418
 links:

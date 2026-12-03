@@ -4,6 +4,9 @@ aliases:
   - Traband
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/traband.avif
 image_source: https://www.deezer.com/artist/101632
 ---

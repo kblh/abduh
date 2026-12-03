@@ -4,6 +4,9 @@ aliases:
   - Meridian Brothers
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 wikipedia: https://en.wikipedia.org/wiki/Meridian_Brothers
 ---
 

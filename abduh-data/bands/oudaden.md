@@ -4,6 +4,9 @@ aliases:
   - Oudaden
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Oudaden

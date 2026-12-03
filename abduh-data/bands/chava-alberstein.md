@@ -4,6 +4,9 @@ aliases:
   - Chava Alberstein
 countries:
   - "[[israel]]"
+location:
+  - 31.48
+  - 35
 image: bands/chava-alberstein.avif
 image_source: https://commons.wikimedia.org/wiki/File:Chava_Alberstein_tight_composition.jpg
 links:

@@ -8,6 +8,9 @@ members:
   - Janusz Wojtarowicz
   - Marcin Gałażyn
   - Paweł Baranek
+location:
+  - 52.15
+  - 19.31
 image: bands/motion-trio.avif
 image_source: https://www.deezer.com/artist/182295
 links:

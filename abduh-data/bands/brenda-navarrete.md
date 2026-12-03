@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[perc]]"
+location:
+  - 21.63
+  - -78.96
 tags:
   - "[[woman]]"
 image: bands/brenda-navarrete.avif

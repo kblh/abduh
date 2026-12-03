@@ -4,6 +4,9 @@ aliases:
   - Minino Garay
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/minino-garay.avif
 image_source: https://www.deezer.com/artist/152236
 ---

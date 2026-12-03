@@ -4,6 +4,9 @@ aliases:
   - I Muvrini
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/i-muvrini.avif
 image_source: https://commons.wikimedia.org/wiki/File:Festival_du_bout_du_Monde_2011_-_I_Muvrini_en_concert_le_6_août-_021.jpg
 wikipedia: https://en.wikipedia.org/wiki/I_Muvrini

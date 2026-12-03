@@ -4,6 +4,9 @@ aliases:
   - Haidouti Orkestar
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/haidouti-orkestar.avif
 image_source: https://commons.wikimedia.org/wiki/File:Haïdouti_Orkestar.jpg
 links:

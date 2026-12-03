@@ -9,6 +9,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[sax]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/daniele-sepe.avif
 image_source: https://www.deezer.com/artist/83241
 ---

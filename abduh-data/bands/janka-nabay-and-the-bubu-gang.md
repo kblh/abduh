@@ -4,6 +4,9 @@ aliases:
   - Janka Nabay and the Bubu Gang
 countries:
   - "[[sierra-leone]]"
+location:
+  - 8.53
+  - -11.8
 image: bands/janka-nabay-and-the-bubu-gang.avif
 image_source: https://www.deezer.com/artist/4388126
 links:

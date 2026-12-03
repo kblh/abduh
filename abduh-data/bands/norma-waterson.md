@@ -4,6 +4,9 @@ aliases:
   - Norma Waterson
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/norma-waterson.avif
 image_source: https://www.deezer.com/artist/248138
 links:

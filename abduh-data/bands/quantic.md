@@ -4,6 +4,9 @@ aliases:
   - Quantic
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/quantic.avif
 image_source: https://www.deezer.com/artist/8098
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[uruguay]]"
 styles:
   - "[[rap]]"
+location:
+  - -32.78
+  - -56
 image: bands/santi-mostaffa.avif
 image_source: https://www.deezer.com/artist/7694566
 ---

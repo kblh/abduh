@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 styles:
   - "[[rap]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/fokn-bois.avif
 image_source: https://www.deezer.com/artist/1618261
 ---

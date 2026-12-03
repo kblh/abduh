@@ -4,6 +4,9 @@ aliases:
   - Hasmik Harutyunyan
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Hasmik_Harutyunyan

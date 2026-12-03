@@ -4,6 +4,9 @@ aliases:
   - Violentango
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 wikipedia: https://es.wikipedia.org/wiki/Violentango
 ---
 

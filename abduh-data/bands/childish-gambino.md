@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[folk]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/childish-gambino.avif
 image_source: https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg
 links:

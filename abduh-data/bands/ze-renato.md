@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/ze-renato.avif
 image_source: https://commons.wikimedia.org/wiki/File:Z%C3%A9_Renato.jpg
 links:

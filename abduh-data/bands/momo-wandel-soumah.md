@@ -4,6 +4,9 @@ aliases:
   - Momo Wandel Soumah
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/momo-wandel-soumah.avif
 image_source: https://www.deezer.com/artist/54654
 links:

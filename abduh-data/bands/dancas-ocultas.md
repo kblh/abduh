@@ -4,6 +4,9 @@ aliases:
   - Dancas Ocultas
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/dancas-ocultas.avif
 image_source: https://www.deezer.com/artist/356378
 wikipedia: https://pt.wikipedia.org/wiki/Danças_Ocultas

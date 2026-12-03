@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 styles:
   - "[[rap]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/daara-j.avif
 image_source: https://www.deezer.com/artist/406086
 ---

@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[tabla]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/zakir-hussain.avif
 image_source: https://www.deezer.com/artist/1158
 links:

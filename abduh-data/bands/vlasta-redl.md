@@ -4,6 +4,9 @@ aliases:
   - Vlasta Redl
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/vlasta-redl.avif
 image_source: https://www.deezer.com/artist/751474
 links:

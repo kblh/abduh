@@ -6,6 +6,9 @@ countries:
   - "[[somalia]]"
 styles:
   - "[[rap]]"
+location:
+  - 4.75
+  - 45.73
 image: bands/k-naan.avif
 image_source: https://en.wikipedia.org/wiki/K%27naan
 links:

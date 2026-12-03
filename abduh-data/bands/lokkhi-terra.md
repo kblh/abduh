@@ -4,6 +4,9 @@ aliases:
   - Lokkhi Terra
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/lokkhi-terra.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lokkhi_Terra_at_SXSW_London,_6_June_2025_03.jpg
 links:

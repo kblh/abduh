@@ -7,6 +7,9 @@ countries:
 members:
   - Patsy Seddon
   - Mary Macmaster
+location:
+  - 53.88
+  - -2.66
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Sileas

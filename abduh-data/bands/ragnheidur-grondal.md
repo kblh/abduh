@@ -4,6 +4,9 @@ aliases:
   - Ragnheidur Grondal
 countries:
   - "[[island]]"
+location:
+  - 65.07
+  - -18.76
 image: bands/ragnheidur-grondal.avif
 image_source: https://en.wikipedia.org/wiki/Ragnhei%C3%B0ur_Gr%C3%B6ndal
 links:

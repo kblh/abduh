@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[mento]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/the-jolly-boys.avif
 image_source: https://en.wikipedia.org/wiki/The_Jolly_Boys
 links:

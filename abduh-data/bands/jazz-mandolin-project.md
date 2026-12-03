@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 members:
   - Jamie Masefield
+location:
+  - 39.5
+  - -99.06
 image: bands/jazz-mandolin-project.avif
 image_source: https://www.deezer.com/artist/226479
 links:

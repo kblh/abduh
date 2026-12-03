@@ -7,6 +7,9 @@ countries:
 instruments:
   - "[[guitar]]"
   - "[[kamele-ngoni]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[griot]]"
 ---

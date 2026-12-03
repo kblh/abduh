@@ -4,6 +4,9 @@ aliases:
   - Eugene Mona
 countries:
   - "[[martinique-france]]"
+location:
+  - 14.65
+  - -61
 image: bands/eugene-mona.avif
 image_source: https://www.deezer.com/artist/56684
 links:

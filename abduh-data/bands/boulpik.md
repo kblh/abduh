@@ -4,6 +4,9 @@ aliases:
   - Boulpik
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/boulpik.avif
 image_source: https://www.deezer.com/artist/5619583
 ---

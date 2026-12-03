@@ -4,6 +4,9 @@ aliases:
   - Besh o droM
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 wikipedia: https://en.wikipedia.org/wiki/Besh_o_droM
 ---
 

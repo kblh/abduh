@@ -4,6 +4,9 @@ aliases:
   - Orquestra Arab De Barcelona
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/orquestra-arab-de-barcelona.avif
 image_source: https://www.deezer.com/artist/496386
 ---

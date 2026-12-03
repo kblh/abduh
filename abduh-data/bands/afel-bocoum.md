@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[niafunke]]"
 image: bands/afel-bocoum.avif

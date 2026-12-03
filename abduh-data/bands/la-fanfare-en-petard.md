@@ -4,6 +4,9 @@ aliases:
   - La Fanfare En Petard
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/la-fanfare-en-petard.avif
 image_source: https://www.deezer.com/artist/320535
 links:

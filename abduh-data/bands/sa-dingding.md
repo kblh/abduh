@@ -4,6 +4,9 @@ aliases:
   - Sa Dingding
 countries:
   - "[[china]]"
+location:
+  - 36.61
+  - 103.87
 image: bands/sa-dingding.avif
 image_source: https://commons.wikimedia.org/wiki/File:Sa_Dingding.jpg
 links:

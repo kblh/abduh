@@ -4,6 +4,9 @@ aliases:
   - Hadouk Trio
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/hadouk-trio.avif
 image_source: https://www.deezer.com/artist/160674
 links:

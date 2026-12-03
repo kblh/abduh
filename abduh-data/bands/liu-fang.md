@@ -4,6 +4,9 @@ aliases:
   - Liu Fang
 countries:
   - "[[china]]"
+location:
+  - 36.61
+  - 103.87
 image: bands/liu-fang.avif
 image_source: https://commons.wikimedia.org/wiki/File:Liu_Fang.jpg
 wikipedia: https://en.wikipedia.org/wiki/Liu_Fang

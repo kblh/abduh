@@ -4,6 +4,9 @@ aliases:
   - Lleuwen Steffan
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/lleuwen-steffan.avif
 image_source: https://www.deezer.com/search/lleuwen-steffan
 links:

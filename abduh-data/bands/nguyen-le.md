@@ -4,6 +4,9 @@ aliases:
   - Nguyen Le
 countries:
   - "[[vietnam]]"
+location:
+  - 16.66
+  - 106.29
 image: bands/nguyen-le.avif
 image_source: https://commons.wikimedia.org/wiki/File:Traumzeit_2013_Nguy%C3%AAn_L%C3%AA_03.jpg
 wikipedia: https://en.wikipedia.org/wiki/Nguy%C3%AAn_L%C3%AA

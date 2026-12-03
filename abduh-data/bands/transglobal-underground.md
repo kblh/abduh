@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[czech]]"
   - "[[united-kingdom]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/transglobal-underground.avif
 image_source: https://www.deezer.com/artist/1216
 wikipedia: https://en.wikipedia.org/wiki/Transglobal_Underground

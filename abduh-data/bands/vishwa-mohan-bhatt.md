@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/vishwa-mohan-bhatt.avif
 image_source: https://www.deezer.com/artist/100439
 links:

@@ -8,4 +8,7 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - -25.56
+  - 134.38
 ---

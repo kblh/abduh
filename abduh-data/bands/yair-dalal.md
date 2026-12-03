@@ -8,6 +8,9 @@ countries:
 instruments:
   - "[[violin]]"
   - "[[oud]]"
+location:
+  - 31.48
+  - 35
 image: bands/yair-dalal.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yair_Dalal.JPG
 links:

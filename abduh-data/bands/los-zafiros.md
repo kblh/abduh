@@ -4,6 +4,9 @@ aliases:
   - Los Zafiros
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/los-zafiros.avif
 image_source: https://www.deezer.com/artist/96916
 links:

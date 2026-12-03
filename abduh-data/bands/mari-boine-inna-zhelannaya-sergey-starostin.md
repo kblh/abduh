@@ -4,6 +4,9 @@ aliases:
   - Mari Boine, Inna Zhelannaya, Sergey Starostin
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/mari-boine-inna-zhelannaya-sergey-starostin.avif
 image_source: https://www.deezer.com/artist/7070
 ---

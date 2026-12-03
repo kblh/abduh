@@ -8,6 +8,9 @@ members:
   - Batch Gueye
   - Tom Challenger
   - Kaw Secka
+location:
+  - 14.35
+  - -14.51
 links:
   - type: bandcamp
     url: https://fofoulah.bandcamp.com

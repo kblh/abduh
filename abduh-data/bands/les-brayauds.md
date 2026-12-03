@@ -4,6 +4,9 @@ aliases:
   - Les Brayauds
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/les-brayauds.avif
 image_source: https://www.deezer.com/artist/4336022
 ---

@@ -4,6 +4,9 @@ aliases:
   - Hossam Ramzy
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 wikipedia: https://en.wikipedia.org/wiki/Hossam_Ramzy
 ---
 

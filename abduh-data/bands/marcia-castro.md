@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/marcia-castro.avif
 image_source: https://pt.wikipedia.org/wiki/Márcia_Castro
 links:

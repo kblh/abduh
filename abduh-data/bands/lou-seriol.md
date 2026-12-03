@@ -4,6 +4,9 @@ aliases:
   - Lou Seriol
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lou-seriol.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lou_Seriol_2019_Occitan.jpg
 links:

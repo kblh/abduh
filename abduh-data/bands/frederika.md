@@ -4,6 +4,9 @@ aliases:
   - FREDERIKA*
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/frederika.avif
 image_source: https://frederika.bandcamp.com
 links:

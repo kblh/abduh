@@ -8,6 +8,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/amon-tobin.avif
 image_source: https://www.discogs.com/artist/322-Amon-Tobin
 links:

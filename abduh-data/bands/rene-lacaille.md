@@ -6,6 +6,9 @@ countries:
   - "[[reunion-france]]"
 instruments:
   - "[[accordion]]"
+location:
+  - -21.1
+  - 55.5
 image: bands/rene-lacaille.avif
 image_source: https://en.wikipedia.org/wiki/Ren%C3%A9_Lacaille
 links:

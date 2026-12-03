@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[cajun]]"
   - "[[zydeco]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/buckwheat-zydeco.avif
 image_source: https://en.wikipedia.org/wiki/Buckwheat_Zydeco
 links:

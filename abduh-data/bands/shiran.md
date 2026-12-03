@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[yemen]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[woman]]"
 ---

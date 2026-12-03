@@ -4,6 +4,9 @@ aliases:
   - Syriana
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/syriana.avif
 image_source: https://www.deezer.com/artist/1232908
 ---

@@ -4,6 +4,9 @@ aliases:
   - Sally Nyolo
 countries:
   - "[[cameroon]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/sally-nyolo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Sally_Nyolo_à_Douala.jpg
 links:

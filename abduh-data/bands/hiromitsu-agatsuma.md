@@ -4,6 +4,9 @@ aliases:
   - Hiromitsu Agatsuma
 countries:
   - "[[japan]]"
+location:
+  - 36.02
+  - 136.88
 image: bands/hiromitsu-agatsuma.avif
 image_source: https://www.deezer.com/artist/244218
 links:

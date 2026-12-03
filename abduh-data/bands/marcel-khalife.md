@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/marcel-khalife.avif
 image_source: https://en.wikipedia.org/wiki/Marcel_Khalife
 links:

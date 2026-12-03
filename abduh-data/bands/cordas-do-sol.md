@@ -4,6 +4,9 @@ aliases:
   - Cordas Do Sol
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/cordas-do-sol.avif
 image_source: https://www.deezer.com/artist/56262
 ---

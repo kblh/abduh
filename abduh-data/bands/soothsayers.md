@@ -4,6 +4,9 @@ aliases:
   - Soothsayers
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/soothsayers.avif
 image_source: https://www.deezer.com/artist/411784
 ---

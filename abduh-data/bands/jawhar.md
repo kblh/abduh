@@ -6,6 +6,9 @@ countries:
   - "[[tunisia]]"
 styles:
   - "[[jazz]]"
+location:
+  - 34.17
+  - 9.53
 image: bands/jawhar.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jawhar_-_Transmusicales_2019-03.jpg
 links:

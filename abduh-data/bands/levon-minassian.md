@@ -4,6 +4,9 @@ aliases:
   - Levon Minassian
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 image: bands/levon-minassian.avif
 image_source: https://www.deezer.com/artist/4345052
 links:

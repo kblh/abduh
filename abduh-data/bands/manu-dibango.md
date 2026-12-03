@@ -6,6 +6,9 @@ countries:
   - "[[cameroon]]"
 instruments:
   - "[[sax]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/manu-dibango.avif
 image_source: https://en.wikipedia.org/wiki/Manu_Dibango
 links:

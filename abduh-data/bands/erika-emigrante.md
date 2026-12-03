@@ -4,6 +4,9 @@ aliases:
   - Erika & Emigrante
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/erika-emigrante.avif
 image_source: https://www.deezer.com/artist/194595
 ---

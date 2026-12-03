@@ -4,6 +4,9 @@ aliases:
   - Christian Zehnder
 countries:
   - "[[switzerland]]"
+location:
+  - 46.79
+  - 8.12
 image: bands/christian-zehnder.avif
 image_source: https://www.deezer.com/artist/305668
 ---

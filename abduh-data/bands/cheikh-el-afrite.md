@@ -6,6 +6,9 @@ countries:
   - "[[tunisia]]"
 instruments:
   - "[[oud]]"
+location:
+  - 34.17
+  - 9.53
 image: bands/cheikh-el-afrite.avif
 image_source: https://www.deezer.com/artist/4493922
 ---

@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/grant-green.avif
 image_source: https://open.spotify.com/artist/6dAtGAnHCQ1ujMUZ9Ep82k
 links:

@@ -4,6 +4,9 @@ aliases:
   - La Troba Kung-Fu
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/la-troba-kung-fu.avif
 image_source: https://es.wikipedia.org/wiki/La_Troba_Kung-F%C3%BA
 links:

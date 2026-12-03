@@ -4,6 +4,9 @@ aliases:
   - Ricardo Lemvo & Makina Loca
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/ricardo-lemvo-makina-loca.avif
 image_source: https://en.wikipedia.org/wiki/Ricardo_Lemvo
 links:

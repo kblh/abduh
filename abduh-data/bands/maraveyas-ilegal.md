@@ -4,6 +4,9 @@ aliases:
   - Maraveyas Ilegal
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/maraveyas-ilegal.avif
 image_source: https://www.deezer.com/artist/295238
 ---

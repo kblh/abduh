@@ -4,6 +4,9 @@ aliases:
   - Faytinga
 countries:
   - "[[eritrea]]"
+location:
+  - 15.43
+  - 38.68
 image: bands/faytinga.avif
 image_source: https://www.deezer.com/artist/55879
 ---

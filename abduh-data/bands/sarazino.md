@@ -4,6 +4,9 @@ aliases:
   - Sarazino
 countries:
   - "[[ecuador]]"
+location:
+  - -1.45
+  - -78.38
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Sarazino

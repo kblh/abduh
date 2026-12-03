@@ -4,6 +4,9 @@ aliases:
   - Dead Can Dance
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/dead-can-dance.avif
 image_source: https://www.deezer.com/search/dead-can-dance
 links:

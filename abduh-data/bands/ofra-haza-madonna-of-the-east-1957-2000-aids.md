@@ -4,6 +4,9 @@ aliases:
   - Ofra Haza (Madonna of the East) 1957-2000 AIDS
 countries:
   - "[[israel]]"
+location:
+  - 31.48
+  - 35
 image: bands/ofra-haza-madonna-of-the-east-1957-2000-aids.avif
 image_source: https://www.deezer.com/artist/64132
 links:

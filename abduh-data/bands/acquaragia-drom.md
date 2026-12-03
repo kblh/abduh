@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[pizzica]]"
   - "[[gipsy]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/acquaragia-drom.avif
 image_source: https://www.deezer.com/artist/246144
 ---

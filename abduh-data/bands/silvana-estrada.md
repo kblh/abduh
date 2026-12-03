@@ -6,6 +6,9 @@ countries:
   - "[[mexico]]"
 instruments:
   - "[[cuatro]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/silvana-estrada.avif
 image_source: https://www.deezer.com/artist/13389621
 links:

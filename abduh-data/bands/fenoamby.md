@@ -4,6 +4,9 @@ aliases:
   - Fenoamby
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 links:
   - type: website
     url: http://www.fenoamby.com/

@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[experimental]]"
   - "[[electronic]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/pluhm.avif
 image_source: https://pluhmdrone.bandcamp.com
 links:

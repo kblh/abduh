@@ -4,6 +4,9 @@ aliases:
   - McCoy Mrubata & Greg Hadjiyorki Georgiades
 countries:
   - "[[south-africa]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/mccoy-mrubata-greg-hadjiyorki-georgiades.avif
 image_source: https://www.deezer.com/artist/155711
 ---

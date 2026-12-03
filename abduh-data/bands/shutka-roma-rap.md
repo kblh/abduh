@@ -4,6 +4,9 @@ aliases:
   - Shutka Roma Rap
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 website: https://www.womex.com/virtual/okopi_slave/shutka_roma_rap
 ---
 

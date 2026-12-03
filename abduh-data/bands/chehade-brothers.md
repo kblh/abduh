@@ -4,6 +4,9 @@ aliases:
   - Chehade Brothers
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 image: bands/chehade-brothers.avif
 image_source: https://www.deezer.com/artist/1909051
 links:

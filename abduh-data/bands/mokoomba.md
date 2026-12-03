@@ -4,6 +4,9 @@ aliases:
   - Mokoomba
 countries:
   - "[[zimbabwe]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/mokoomba.avif
 image_source: https://en.wikipedia.org/wiki/Mokoomba
 links:

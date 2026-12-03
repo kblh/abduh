@@ -6,6 +6,9 @@ countries:
   - "[[trinidad-and-tobago]]"
 members:
   - Drew Gonsalves
+location:
+  - 10.5
+  - -61.3
 image: bands/kobo-town.avif
 image_source: https://commons.wikimedia.org/wiki/File:02-08f_Kobo_Town_by_James_Doyle_6788_(55565382034).jpg
 links:

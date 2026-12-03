@@ -6,6 +6,9 @@ countries:
   - "[[belgium]]"
 styles:
   - "[[brass]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/la-fanfare-du-belgistan.avif
 image_source: https://belgistan.bandcamp.com
 links:

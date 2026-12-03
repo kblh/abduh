@@ -4,6 +4,9 @@ aliases:
   - Sonya Varoujian
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 image: bands/sonya-varoujian.avif
 image_source: https://www.deezer.com/artist/1068657
 ---

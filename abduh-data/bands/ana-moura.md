@@ -4,6 +4,9 @@ aliases:
   - Ana Moura
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/ana-moura.avif
 image_source: https://www.deezer.com/artist/314634
 ---

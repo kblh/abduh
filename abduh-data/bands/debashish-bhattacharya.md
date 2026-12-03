@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/debashish-bhattacharya.avif
 image_source: https://www.deezer.com/artist/356997
 links:

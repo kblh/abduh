@@ -4,6 +4,9 @@ aliases:
   - Soul Brothers
 countries:
   - "[[south-africa]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/soul-brothers.avif
 image_source: https://www.deezer.com/artist/12148
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[algeria]]"
 styles:
   - "[[rai]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/sofiane-saidi.avif
 image_source: https://fr.wikipedia.org/wiki/Sofiane_Saidi
 links:

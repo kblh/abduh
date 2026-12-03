@@ -4,6 +4,9 @@ aliases:
   - Kady Diarra
 countries:
   - "[[burkina-faso]]"
+location:
+  - 12.31
+  - -1.78
 links:
   - type: wikipedia
     url: https://fr.wikipedia.org/wiki/Kady_Diarra

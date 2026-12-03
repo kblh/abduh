@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 links:
   - type: bandcamp
     url: https://enzofavata.bandcamp.com

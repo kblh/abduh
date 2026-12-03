@@ -4,6 +4,9 @@ aliases:
   - Baaba Maal
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/baaba-maal.avif
 image_source: https://commons.wikimedia.org/wiki/File:Baaba_Maal_2011.jpg
 links:

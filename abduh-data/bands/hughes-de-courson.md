@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[egypt]]"
   - "[[france]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/hughes-de-courson.avif
 image_source: https://www.deezer.com/artist/83805
 links:

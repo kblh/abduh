@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[rap]]"
+location:
+  - 31.48
+  - 35
 image: bands/tomer-yosef.avif
 image_source: https://en.wikipedia.org/wiki/Tomer_Yosef
 links:

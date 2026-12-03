@@ -4,6 +4,9 @@ aliases:
   - Cholo Valderrama
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/cholo-valderrama.avif
 image_source: https://www.deezer.com/artist/1263464
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mohamed Abdelwahab
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/mohamed-abdelwahab.avif
 image_source: https://en.wikipedia.org/wiki/Mohammed_Abdel_Wahab
 links:

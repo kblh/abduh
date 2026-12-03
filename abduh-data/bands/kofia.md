@@ -4,6 +4,9 @@ aliases:
   - Kofia
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 image: bands/kofia.avif
 image_source: https://www.deezer.com/artist/14796855
 links:

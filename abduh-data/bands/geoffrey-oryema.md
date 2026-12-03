@@ -4,6 +4,9 @@ aliases:
   - Geoffrey Oryema
 countries:
   - "[[uganda]]"
+location:
+  - 1.3
+  - 32.36
 image: bands/geoffrey-oryema.avif
 image_source: https://www.deezer.com/artist/6181
 links:

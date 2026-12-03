@@ -4,6 +4,9 @@ aliases:
   - Javier Paxarino & Glen Velez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://es.wikipedia.org/wiki/Javier_Paxari%C3%B1o

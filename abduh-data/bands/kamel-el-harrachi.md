@@ -6,6 +6,9 @@ countries:
   - "[[algeria]]"
 styles:
   - "[[chaabi]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/kamel-el-harrachi.avif
 image_source: https://www.deezer.com/artist/279414
 links:

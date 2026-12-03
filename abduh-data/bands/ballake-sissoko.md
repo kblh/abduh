@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 instruments:
   - "[[kora]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/ballake-sissoko.avif
 image_source: https://www.deezer.com/artist/152610
 ---

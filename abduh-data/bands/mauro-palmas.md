@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/mauro-palmas.avif
 image_source: https://www.folkclub.it/en/concerti/27/mauro-palmas-alessandro-foresti-marco-argiolas/
 links:

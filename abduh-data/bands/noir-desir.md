@@ -4,6 +4,9 @@ aliases:
   - Noir Desir
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/noir-desir.avif
 image_source: https://www.deezer.com/artist/656
 wikipedia: https://en.wikipedia.org/wiki/Noir_Désir

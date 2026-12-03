@@ -4,6 +4,9 @@ aliases:
   - Balkanika
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Balkanika

@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/eugenio-bennato.avif
 image_source: https://en.wikipedia.org/wiki/Eugenio_Bennato
 links:

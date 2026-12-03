@@ -4,6 +4,9 @@ aliases:
   - Niamh Parsons
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/niamh-parsons.avif
 image_source: https://en.wikipedia.org/wiki/Niamh_Parsons
 links:

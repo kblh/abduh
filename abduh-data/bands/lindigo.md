@@ -6,6 +6,9 @@ countries:
   - "[[reunion-france]]"
 styles:
   - "[[maloya]]"
+location:
+  - -21.1
+  - 55.5
 image: bands/lindigo.avif
 image_source: https://fr.wikipedia.org/wiki/Lindigo
 links:

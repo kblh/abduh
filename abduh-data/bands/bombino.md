@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 styles:
   - "[[tuareg]]"
+location:
+  - 17.35
+  - 9.32
 image: bands/bombino.avif
 image_source: https://rachot.cz/en/bombino-2/
 links:

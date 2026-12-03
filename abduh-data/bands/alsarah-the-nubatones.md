@@ -4,6 +4,9 @@ aliases:
   - Alsarah & The Nubatones
 countries:
   - "[[sudan]]"
+location:
+  - 15.99
+  - 29.86
 image: bands/alsarah-the-nubatones.avif
 image_source: https://www.deezer.com/artist/5515507
 links:

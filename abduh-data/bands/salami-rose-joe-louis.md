@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 image: bands/salami-rose-joe-louis.avif

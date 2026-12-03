@@ -4,6 +4,9 @@ aliases:
   - Kayaan
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 links:
   - type: other
     url: https://www.sonicbids.com/band/kayaan/

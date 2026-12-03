@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/jair-oliveira.avif
 image_source: https://en.wikipedia.org/wiki/Jair_Oliveira
 links:

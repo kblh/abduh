@@ -4,6 +4,9 @@ aliases:
   - Osibisa
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/osibisa.avif
 image_source: https://www.deezer.com/search/osibisa
 links:

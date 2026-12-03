@@ -4,6 +4,9 @@ aliases:
   - Ska Cubano
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/ska-cubano.avif
 image_source: https://commons.wikimedia.org/wiki/File:SkaCubano.jpg
 links:

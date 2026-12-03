@@ -4,6 +4,9 @@ aliases:
   - Khun Narin
 countries:
   - "[[thailand]]"
+location:
+  - 15.02
+  - 101.01
 image: bands/khun-narin.avif
 image_source: https://www.deezer.com/artist/6001084
 links:

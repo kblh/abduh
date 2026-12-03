@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/ibrahim-maalouf.avif
 image_source: https://en.wikipedia.org/wiki/Ibrahim_Maalouf
 links:

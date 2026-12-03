@@ -4,6 +4,9 @@ aliases:
   - Cuca Roseta
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/cuca-roseta.avif
 image_source: https://www.deezer.com/artist/1204719
 links:

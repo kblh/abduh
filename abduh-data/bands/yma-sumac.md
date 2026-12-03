@@ -4,6 +4,9 @@ aliases:
   - Yma Sumac
 countries:
   - "[[peru]]"
+location:
+  - -9.19
+  - -74.39
 image: bands/yma-sumac.avif
 image_source: https://commons.wikimedia.org/wiki/File:Yma_Sumac_in_Italy.jpg
 links:

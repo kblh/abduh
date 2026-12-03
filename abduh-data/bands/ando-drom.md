@@ -4,6 +4,9 @@ aliases:
   - Ando Drom
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Ando_Drom

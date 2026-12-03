@@ -4,6 +4,9 @@ aliases:
   - Paolo Fresu
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/paolo-fresu.avif
 image_source: https://www.deezer.com/artist/76404
 links:

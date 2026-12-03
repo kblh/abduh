@@ -4,6 +4,9 @@ aliases:
   - Warsaw Village Band
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/warsaw-village-band.avif
 image_source: https://en.wikipedia.org/wiki/Warsaw_Village_Band
 links:

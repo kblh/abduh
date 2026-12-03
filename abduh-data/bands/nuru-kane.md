@@ -4,6 +4,9 @@ aliases:
   - Nuru Kane
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/nuru-kane.avif
 image_source: https://www.deezer.com/search/nuru-kane
 links:

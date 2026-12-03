@@ -4,6 +4,9 @@ aliases:
   - Mukta
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 links:
   - type: bandcamp
     url: https://mukta.bandcamp.com

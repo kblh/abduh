@@ -6,6 +6,9 @@ countries:
   - "[[ethiopia]]"
 instruments:
   - "[[keyboard]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/hailu-mergia.avif
 image_source: https://en.wikipedia.org/wiki/Hailu_Mergia
 links:

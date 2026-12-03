@@ -4,6 +4,9 @@ aliases:
   - Andy Palacio & The Garifuna Collective
 countries:
   - "[[belize]]"
+location:
+  - 17.2
+  - -88.7
 image: bands/andy-palacio-the-garifuna-collective.avif
 image_source: https://www.deezer.com/artist/2361701
 links:

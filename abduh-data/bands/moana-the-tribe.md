@@ -4,6 +4,9 @@ aliases:
   - Moana & The Tribe
 countries:
   - "[[new-zealand]]"
+location:
+  - -43.99
+  - 170.51
 image: bands/moana-the-tribe.avif
 image_source: https://commons.wikimedia.org/wiki/File:Moana_Maniapoto_on_The_Cafe.jpg
 wikipedia: https://en.wikipedia.org/wiki/Moana_and_the_Tribe

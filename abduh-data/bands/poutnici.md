@@ -4,6 +4,9 @@ aliases:
   - Poutnici
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/poutnici.avif
 image_source: https://commons.wikimedia.org/wiki/File:Poutníci.jpg
 links:

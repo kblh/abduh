@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[blues]]"
   - "[[inuit]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/tanya-tagaq.avif
 image_source: https://en.wikipedia.org/wiki/Tanya_Tagaq
 links:

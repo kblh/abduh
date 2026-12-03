@@ -4,6 +4,9 @@ aliases:
   - Malkit Singh
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 wikipedia: https://en.wikipedia.org/wiki/Malkit_Singh
 ---
 

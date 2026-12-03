@@ -4,6 +4,9 @@ aliases:
   - Systema Solar
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/systema-solar.avif
 image_source: https://www.deezer.com/artist/472354
 links:

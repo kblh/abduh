@@ -4,6 +4,9 @@ aliases:
   - Ricardo Ribeiro
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/ricardo-ribeiro.avif
 image_source: https://www.deezer.com/artist/379334
 ---

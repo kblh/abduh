@@ -4,6 +4,9 @@ aliases:
   - Abed Azrie
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/abed-azrie.avif
 image_source: https://commons.wikimedia.org/wiki/File:Abed-Azrie-1.jpg
 links:

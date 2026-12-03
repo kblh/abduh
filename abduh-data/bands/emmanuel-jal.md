@@ -6,6 +6,9 @@ countries:
   - "[[sudan]]"
 styles:
   - "[[rap]]"
+location:
+  - 15.99
+  - 29.86
 image: bands/emmanuel-jal.avif
 image_source: https://www.deezer.com/artist/8207
 links:

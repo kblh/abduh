@@ -4,6 +4,9 @@ aliases:
   - SnaarmaarWaar
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/snaarmaarwaar.avif
 image_source: https://www.deezer.com/artist/8797512
 ---

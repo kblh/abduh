@@ -4,6 +4,9 @@ aliases:
   - Fanga & Maalem Abdallah Guinea
 countries:
   - "[[morocco]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/fanga-maalem-abdallah-guinea.avif
 image_source: https://www.deezer.com/artist/4042757
 ---

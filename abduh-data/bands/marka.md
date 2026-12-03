@@ -4,6 +4,9 @@ aliases:
   - Marka
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/marka.avif
 image_source: https://commons.wikimedia.org/wiki/File:Marka_d%C3%A9cembre_2013.jpg
 ---

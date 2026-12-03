@@ -4,6 +4,9 @@ aliases:
   - Dyaoule Pemba
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/dyaoule-pemba.avif
 image_source: https://www.deezer.com/artist/69357
 ---

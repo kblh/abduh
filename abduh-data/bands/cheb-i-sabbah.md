@@ -4,6 +4,9 @@ aliases:
   - Cheb I Sabbah
 countries:
   - "[[algeria]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/cheb-i-sabbah.avif
 image_source: https://www.deezer.com/artist/259541
 wikipedia: https://en.wikipedia.org/wiki/Cheb_i_Sabbah

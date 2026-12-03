@@ -4,6 +4,9 @@ aliases:
   - Miriam Makeba
 countries:
   - "[[south-africa]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/miriam-makeba.avif
 image_source: https://www.deezer.com/artist/8514
 links:

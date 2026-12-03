@@ -4,6 +4,9 @@ aliases:
   - Balogh Kalman & The Gipsy Cimbalom Band
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/balogh-kalman-the-gipsy-cimbalom-band.avif
 image_source: https://www.deezer.com/search/balogh-kalman-the-gipsy-cimbalom-band
 links:

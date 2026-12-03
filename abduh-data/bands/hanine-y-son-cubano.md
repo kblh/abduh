@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Hanine_Y_Son_Cubano

@@ -4,6 +4,9 @@ aliases:
   - Fermin Muguruza
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/fermin-muguruza.avif
 image_source: https://en.wikipedia.org/wiki/Fermin_Muguruza
 links:

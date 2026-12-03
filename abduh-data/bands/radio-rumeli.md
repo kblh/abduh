@@ -4,6 +4,9 @@ aliases:
   - Radio Rumeli
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 links:
   - type: other
     url: https://goout.net/en/radio-rumeli/pzkxt/

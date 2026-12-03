@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/barney-kessel.avif
 image_source: https://open.spotify.com/artist/6pVkGhtBvjj1P52yn0tNLG
 links:

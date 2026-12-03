@@ -4,6 +4,9 @@ aliases:
   - Tamara Suffren
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/tamara-suffren.avif
 image_source: https://www.deezer.com/artist/4989948
 ---

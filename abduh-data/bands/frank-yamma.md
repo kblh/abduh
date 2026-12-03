@@ -4,6 +4,9 @@ aliases:
   - Frank Yamma
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/frank-yamma.avif
 image_source: https://commons.wikimedia.org/wiki/File:Frank_Yamma.jpg
 links:

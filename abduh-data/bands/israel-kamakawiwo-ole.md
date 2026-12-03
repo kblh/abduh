@@ -4,6 +4,9 @@ aliases:
   - Israel Kamakawiwo'ole
 countries:
   - "[[hawaii]]"
+location:
+  - 20.8
+  - -156.5
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Israel_Kamakawiwo%CA%BBole

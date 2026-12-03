@@ -7,6 +7,9 @@ countries:
   - "[[kurdistan]]"
 instruments:
   - "[[kamancheh]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/kayhan-kalhor.avif
 image_source: https://www.deezer.com/artist/81074
 ---

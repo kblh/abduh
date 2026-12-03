@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/loraine-james.avif
 image_source: https://lorainejames.bandcamp.com
 links:

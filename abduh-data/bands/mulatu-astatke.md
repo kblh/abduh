@@ -9,6 +9,9 @@ styles:
 instruments:
   - "[[piano]]"
   - "[[vibraphone]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/mulatu-astatke.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mulatu_Astatke_Cosmopolite_2017_(221840).jpg
 links:

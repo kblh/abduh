@@ -9,6 +9,9 @@ styles:
   - "[[experimental]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/gijs-levelt.avif
 image_source: https://open.spotify.com/artist/5nLTrxd6gjY7MIfIoT9gM0
 links:

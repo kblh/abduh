@@ -4,6 +4,9 @@ aliases:
   - Fatoumata Diawara
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/fatoumata-diawara.avif
 image_source: https://www.deezer.com/artist/390174
 links:

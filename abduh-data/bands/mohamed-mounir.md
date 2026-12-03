@@ -4,6 +4,9 @@ aliases:
   - Mohamed Mounir
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/mohamed-mounir.avif
 image_source: https://www.deezer.com/artist/15788
 links:

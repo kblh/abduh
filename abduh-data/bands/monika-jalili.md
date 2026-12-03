@@ -4,6 +4,9 @@ aliases:
   - Monika Jalili
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/monika-jalili.avif
 image_source: https://www.deezer.com/artist/1117422
 ---

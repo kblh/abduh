@@ -6,6 +6,9 @@ countries:
   - "[[niger]]"
 styles:
   - "[[tuareg]]"
+location:
+  - 17.35
+  - 9.32
 links:
   - type: bandcamp
     url: https://ezza.bandcamp.com

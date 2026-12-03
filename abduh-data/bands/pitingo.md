@@ -4,6 +4,9 @@ aliases:
   - Pitingo
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/pitingo.avif
 image_source: https://www.deezer.com/artist/74338
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[bulgaria]]"
 styles:
   - "[[gipsy]]"
+location:
+  - 42.75
+  - 25.2
 links:
   - type: other
     url: https://worldmusiccentral.org/artist-profiles-jony-iliev/

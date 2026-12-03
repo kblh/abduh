@@ -4,6 +4,9 @@ aliases:
   - Goat
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/goat.avif
 image_source: https://commons.wikimedia.org/wiki/File:GOAT_band_picture.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Tonton David
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/tonton-david.avif
 image_source: https://en.wikipedia.org/wiki/Tonton_David
 links:

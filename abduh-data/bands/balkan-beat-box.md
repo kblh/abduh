@@ -4,6 +4,9 @@ aliases:
   - Balkan Beat Box
 countries:
   - "[[israel]]"
+location:
+  - 31.48
+  - 35
 image: bands/balkan-beat-box.avif
 image_source: https://www.deezer.com/artist/12837
 links:

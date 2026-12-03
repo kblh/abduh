@@ -4,6 +4,9 @@ aliases:
   - Genevieve Laloy
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/genevieve-laloy.avif
 image_source: https://www.deezer.com/artist/146852
 links:

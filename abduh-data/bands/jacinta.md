@@ -4,6 +4,9 @@ aliases:
   - Jacinta
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/jacinta.avif
 image_source: https://www.deezer.com/artist/93654
 ---

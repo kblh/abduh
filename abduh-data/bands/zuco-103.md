@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/zuco-103.avif
 image_source: https://commons.wikimedia.org/wiki/File:Zuco_103_20070712_New_Morning_07.jpg
 links:

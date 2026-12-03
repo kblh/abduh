@@ -4,6 +4,9 @@ aliases:
   - Jonas Knutsson & Horn Please
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 links:
   - type: wikipedia
     url: https://sv.wikipedia.org/wiki/Jonas_Knutsson

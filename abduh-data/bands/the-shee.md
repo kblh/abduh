@@ -4,6 +4,9 @@ aliases:
   - The Shee
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/the-shee.avif
 image_source: https://www.deezer.com/artist/561493
 ---

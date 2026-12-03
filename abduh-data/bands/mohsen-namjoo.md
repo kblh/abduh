@@ -4,6 +4,9 @@ aliases:
   - Mohsen Namjoo
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/mohsen-namjoo.avif
 image_source: https://www.deezer.com/artist/297448
 links:

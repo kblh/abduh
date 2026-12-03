@@ -4,6 +4,9 @@ aliases:
   - Velandia y la Tigra
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/velandia-y-la-tigra.avif
 image_source: https://www.deezer.com/artist/9946126
 ---

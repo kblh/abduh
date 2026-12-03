@@ -4,6 +4,9 @@ aliases:
   - Ondrej Smeykal
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 wikipedia: https://cs.wikipedia.org/wiki/Ond%C5%99ej_Smeykal
 ---
 

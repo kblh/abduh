@@ -4,6 +4,9 @@ aliases:
   - Baklava
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/baklava.avif
 image_source: https://www.deezer.com/artist/1565528
 links:

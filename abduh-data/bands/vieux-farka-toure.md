@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/vieux-farka-toure.avif
 image_source: https://commons.wikimedia.org/wiki/File:Vieux_Farka_Tour%C3%A9_-_2023_(53478750938).jpg
 links:

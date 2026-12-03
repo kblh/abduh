@@ -4,6 +4,9 @@ aliases:
   - The Cracow Klezmer Band
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/The_Cracow_Klezmer_Band

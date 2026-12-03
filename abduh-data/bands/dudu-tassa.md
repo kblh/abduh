@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[iraq]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[politic]]"
 links:

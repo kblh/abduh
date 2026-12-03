@@ -8,6 +8,9 @@ members:
   - "[[rasha]]"
   - "[[uxia]]"
   - "[[maria-salgado]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Ux%C3%ADa

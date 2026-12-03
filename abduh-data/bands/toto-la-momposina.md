@@ -4,6 +4,9 @@ aliases:
   - Toto la Momposina
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Tot%C3%B3_la_Momposina

@@ -4,6 +4,9 @@ aliases:
   - Anthony Joseph & The Spasm Band
 countries:
   - "[[trinidad-and-tobago]]"
+location:
+  - 10.5
+  - -61.3
 image: bands/anthony-joseph-the-spasm-band.avif
 image_source: https://www.deezer.com/artist/162695
 links:

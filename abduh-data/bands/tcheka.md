@@ -4,6 +4,9 @@ aliases:
   - Tcheka
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/tcheka.avif
 image_source: https://en.wikipedia.org/wiki/Tcheka
 links:

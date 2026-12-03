@@ -4,6 +4,9 @@ aliases:
   - Jupiter & Okwess International
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/jupiter-okwess-international.avif
 image_source: https://en.wikipedia.org/wiki/Jupiter_Bokondji
 links:

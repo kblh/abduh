@@ -4,6 +4,9 @@ aliases:
   - Quadro Nuevo
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/quadro-nuevo.avif
 image_source: https://www.deezer.com/artist/134666
 links:

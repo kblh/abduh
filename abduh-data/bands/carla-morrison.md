@@ -4,6 +4,9 @@ aliases:
   - Carla Morrison
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/carla-morrison.avif
 image_source: https://commons.wikimedia.org/wiki/File:PressPhoto1.jpg
 links:

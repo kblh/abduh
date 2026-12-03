@@ -4,6 +4,9 @@ aliases:
   - Cechomor
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/cechomor.avif
 image_source: https://www.deezer.com/artist/10629
 links:

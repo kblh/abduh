@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[united-kingdom]]"
   - "[[ireland]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/capercaillie.avif
 image_source: https://www.deezer.com/artist/12647
 links:

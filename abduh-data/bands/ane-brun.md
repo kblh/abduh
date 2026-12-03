@@ -4,6 +4,9 @@ aliases:
   - Ane Brun
 countries:
   - "[[norway]]"
+location:
+  - 64.54
+  - 14.24
 image: bands/ane-brun.avif
 image_source: https://www.deezer.com/artist/9691
 links:

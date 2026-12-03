@@ -4,6 +4,9 @@ aliases:
   - Marco Calliari
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/marco-calliari.avif
 image_source: https://en.wikipedia.org/wiki/Marco_Calliari
 links:

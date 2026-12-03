@@ -4,6 +4,9 @@ aliases:
   - Los Babara
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 links:
   - type: other
     url: https://www.womex.com/virtual/los_babara/los_babara_2

@@ -6,6 +6,9 @@ countries:
   - "[[south-africa]]"
 styles:
   - "[[xhosa]]"
+location:
+  - -28.96
+  - 25.12
 tags:
   - "[[woman]]"
 image: bands/simphiwe-dana.avif

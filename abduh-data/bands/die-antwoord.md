@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[rave]]"
   - "[[rap]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/die-antwoord.avif
 image_source: https://www.deezer.com/artist/493435
 links:

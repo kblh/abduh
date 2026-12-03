@@ -4,6 +4,9 @@ aliases:
   - Express Brass Band
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/express-brass-band.avif
 image_source: https://www.deezer.com/artist/1065331
 links:

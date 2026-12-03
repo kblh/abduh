@@ -4,6 +4,9 @@ aliases:
   - Kroke
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/kroke.avif
 image_source: https://en.wikipedia.org/wiki/Kroke
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/ceu.avif
 image_source: https://commons.wikimedia.org/wiki/File:2023-06-24_Baile_Reggae_da_Céu_no_Festival_Sensacional,_26_(Céu).jpg
 links:

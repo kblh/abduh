@@ -4,6 +4,9 @@ aliases:
   - Amsterdam Klezmer Band
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/amsterdam-klezmer-band.avif
 image_source: https://commons.wikimedia.org/wiki/File:Amsterdam_Klezmer_Band_au_Domaine_d'O_(Montpellier)_6591.jpg
 wikipedia: https://en.wikipedia.org/wiki/Amsterdam_Klezmer_Band

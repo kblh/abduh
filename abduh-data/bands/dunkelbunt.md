@@ -4,6 +4,9 @@ aliases:
   - Dunkelbunt
 countries:
   - "[[austria]]"
+location:
+  - 47.61
+  - 14.08
 image: bands/dunkelbunt.avif
 image_source: https://www.deezer.com/artist/262029
 ---

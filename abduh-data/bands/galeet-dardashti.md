@@ -4,6 +4,9 @@ aliases:
   - Galeet Dardashti
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 links:
   - type: website
     url: https://www.galeetdardashti.com

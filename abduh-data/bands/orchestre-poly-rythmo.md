@@ -4,6 +4,9 @@ aliases:
   - Orchestre Poly-Rythmo
 countries:
   - "[[benin]]"
+location:
+  - 9.65
+  - 2.34
 image: bands/orchestre-poly-rythmo.avif
 image_source: https://www.deezer.com/artist/505026
 links:

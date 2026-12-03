@@ -4,6 +4,9 @@ aliases:
   - Nathalie Natiembe
 countries:
   - "[[reunion-france]]"
+location:
+  - -21.1
+  - 55.5
 image: bands/nathalie-natiembe.avif
 image_source: https://www.deezer.com/artist/70951
 ---

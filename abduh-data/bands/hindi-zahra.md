@@ -4,6 +4,9 @@ aliases:
   - Hindi Zahra
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/hindi-zahra.avif
 image_source: https://www.deezer.com/artist/298133
 links:

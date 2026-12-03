@@ -4,6 +4,9 @@ aliases:
   - Petrona Martinez
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/petrona-martinez.avif
 image_source: https://www.deezer.com/artist/805917
 links:

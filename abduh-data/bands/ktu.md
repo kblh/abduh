@@ -9,6 +9,9 @@ members:
   - Pat Mastelotto
   - "[[kimmo-pohjonen]]"
   - Samuli Kosminen
+location:
+  - 64.5
+  - 26.21
 image: bands/ktu.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tampere_Jazz_Happening_2005_-_KTU_2.jpg
 links:

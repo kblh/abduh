@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afro-rock]]"
+location:
+  - 9.55
+  - 8
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/The_Funkees

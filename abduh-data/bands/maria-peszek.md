@@ -4,6 +4,9 @@ aliases:
   - Maria Peszek
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 image: bands/maria-peszek.avif
 image_source: https://www.deezer.com/artist/127673
 links:

@@ -4,6 +4,9 @@ aliases:
   - Aline De Lima
 countries:
   - "[[brasil]]"
+location:
+  - -10.81
+  - -53.05
 tags:
   - "[[woman]]"
 image: bands/aline-de-lima.avif

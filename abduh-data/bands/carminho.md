@@ -4,6 +4,9 @@ aliases:
   - Carminho
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/carminho.avif
 image_source: https://www.deezer.com/artist/638273
 links:

@@ -4,6 +4,9 @@ aliases:
   - Altan Urag
 countries:
   - "[[mongolia]]"
+location:
+  - 46.82
+  - 102.95
 image: bands/altan-urag.avif
 image_source: https://www.deezer.com/artist/282923
 links:

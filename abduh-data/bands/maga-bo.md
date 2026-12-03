@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[electronic]]"
+location:
+  - -10.81
+  - -53.05
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Maga_Bo

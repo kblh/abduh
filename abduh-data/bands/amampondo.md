@@ -6,6 +6,9 @@ countries:
   - "[[south-africa]]"
 instruments:
   - "[[perc]]"
+location:
+  - -28.96
+  - 25.12
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Amampondo

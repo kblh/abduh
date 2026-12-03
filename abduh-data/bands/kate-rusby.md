@@ -4,6 +4,9 @@ aliases:
   - Kate Rusby
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/kate-rusby.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kate_Rusby_-_Cambridge_Folk_Festival_50th_Anniversary_(14828569321)_(cropped).jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Los De Abajo
 countries:
   - "[[mexico]]"
+location:
+  - 23.94
+  - -102.58
 image: bands/los-de-abajo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Los_De_Abajo_Sziget_Festival_2010.jpg
 links:

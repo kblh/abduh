@@ -4,6 +4,9 @@ aliases:
   - Te Vaka
 countries:
   - "[[new-zealand]]"
+location:
+  - -43.99
+  - 170.51
 image: bands/te-vaka.avif
 image_source: https://commons.wikimedia.org/wiki/File:TeVaka@Brotfabrik_08.jpg
 wikipedia: https://en.wikipedia.org/wiki/Te_Vaka

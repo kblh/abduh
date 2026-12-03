@@ -6,6 +6,9 @@ countries:
   - "[[algeria]]"
 styles:
   - "[[rai]]"
+location:
+  - 28.19
+  - 2.6
 image: bands/rachid-taha.avif
 image_source: https://en.wikipedia.org/wiki/Rachid_Taha
 links:

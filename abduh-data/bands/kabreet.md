@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[duo]]"
   - "[[electronic]]"
+location:
+  - 15.91
+  - 47.54
 tags:
   - "[[berlin]]"
 ---

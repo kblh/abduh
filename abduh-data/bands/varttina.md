@@ -4,6 +4,9 @@ aliases:
   - Varttina
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/varttina.avif
 image_source: https://commons.wikimedia.org/wiki/File:Värttinä_1.jpg
 links:

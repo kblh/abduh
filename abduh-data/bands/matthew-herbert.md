@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[jazz]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/matthew-herbert.avif
 image_source: https://matthewherbert.bandcamp.com
 links:

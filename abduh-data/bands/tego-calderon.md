@@ -4,6 +4,9 @@ aliases:
   - Tego Calderon
 countries:
   - "[[puerto-rico]]"
+location:
+  - 18.2
+  - -66.5
 image: bands/tego-calderon.avif
 image_source: https://en.wikipedia.org/wiki/Tego_Calder%C3%B3n
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[reunion-france]]"
 styles:
   - "[[maloya]]"
+location:
+  - -21.1
+  - 55.5
 image: bands/tiloun.avif
 image_source: https://www.deezer.com/artist/4410227
 links:

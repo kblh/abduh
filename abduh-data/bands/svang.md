@@ -6,6 +6,9 @@ countries:
   - "[[finland]]"
 instruments:
   - "[[harmonica]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/svang.avif
 image_source: https://commons.wikimedia.org/wiki/File:Sväng_Unterfahrt_2012-01-20-001.jpg
 links:

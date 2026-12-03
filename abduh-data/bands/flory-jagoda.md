@@ -4,6 +4,9 @@ aliases:
   - Flory Jagoda
 countries:
   - "[[bosnia]]"
+location:
+  - 44.18
+  - 17.82
 image: bands/flory-jagoda.avif
 image_source: https://en.wikipedia.org/wiki/Flory_Jagoda
 links:

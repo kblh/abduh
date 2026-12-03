@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 instruments:
   - "[[guitar]]"
+location:
+  - -10.81
+  - -53.05
 tags:
   - "[[woman]]"
 image: bands/badi-assad.avif

@@ -4,6 +4,9 @@ aliases:
   - Sto zvirat
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/sto-zvirat.avif
 image_source: https://www.deezer.com/artist/1544195
 ---

@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 39.5
+  - -99.06
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Yale_Strom

@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[rock]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/robert-fripp.avif
 image_source: https://www.gramodesky.cz/storage/images/artist-robert-fripp.jpg.webp
 links:

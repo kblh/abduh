@@ -4,6 +4,9 @@ aliases:
   - Yungchen Lhamo
 countries:
   - "[[tibet]]"
+location:
+  - 31.5
+  - 88
 image: bands/yungchen-lhamo.avif
 image_source: https://www.deezer.com/artist/211328
 links:

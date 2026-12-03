@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/juana-molina.avif
 image_source: https://www.ica.art/media/12340.jpeg
 links:

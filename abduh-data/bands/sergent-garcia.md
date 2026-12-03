@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[spain]]"
   - "[[france]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/sergent-garcia.avif
 image_source: https://commons.wikimedia.org/wiki/File:MX_TV_SARGENTO_GARCÍA_(32774596047).jpg
 wikipedia: https://en.wikipedia.org/wiki/Sergent_Garcia

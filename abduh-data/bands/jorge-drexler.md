@@ -4,6 +4,9 @@ aliases:
   - Jorge Drexler
 countries:
   - "[[uruguay]]"
+location:
+  - -32.78
+  - -56
 image: bands/jorge-drexler.avif
 image_source: https://www.deezer.com/artist/4347
 links:

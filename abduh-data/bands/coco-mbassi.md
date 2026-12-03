@@ -4,6 +4,9 @@ aliases:
   - Coco Mbassi
 countries:
   - "[[cameroon]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/coco-mbassi.avif
 image_source: https://www.deezer.com/artist/12573
 ---

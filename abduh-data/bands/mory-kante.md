@@ -4,6 +4,9 @@ aliases:
   - Mory Kante
 countries:
   - "[[guinea]]"
+location:
+  - 10.45
+  - -11.06
 image: bands/mory-kante.avif
 image_source: https://en.wikipedia.org/wiki/Mory_Kanté
 links:

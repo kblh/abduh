@@ -4,6 +4,9 @@ aliases:
   - St. Petersburg Ska Jazz Review
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/st-petersburg-ska-jazz-review.avif
 image_source: https://www.deezer.com/artist/310800
 ---

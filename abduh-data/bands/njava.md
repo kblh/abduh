@@ -4,6 +4,9 @@ aliases:
   - Njava
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 image: bands/njava.avif
 image_source: https://www.deezer.com/search/njava
 ---

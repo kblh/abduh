@@ -10,6 +10,9 @@ styles:
   - "[[fusion]]"
 instruments:
   - "[[flute]]"
+location:
+  - 46.61
+  - 2.34
 tags:
   - "[[woman]]"
   - "[[diaspora]]"

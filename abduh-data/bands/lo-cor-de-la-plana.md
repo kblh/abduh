@@ -4,6 +4,9 @@ aliases:
   - Lo cor de la Plana
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lo-cor-de-la-plana.avif
 image_source: https://www.deezer.com/artist/57971
 links:

@@ -4,6 +4,9 @@ aliases:
   - Chico Trujillo
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/chico-trujillo.avif
 image_source: https://en.wikipedia.org/wiki/Chico_Trujillo
 links:

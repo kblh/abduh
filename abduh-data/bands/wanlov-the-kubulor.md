@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 styles:
   - "[[rap]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/wanlov-the-kubulor.avif
 image_source: https://commons.wikimedia.org/wiki/File:Wanlov_(Fokn_Bois)-1.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mario Lucio
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/mario-lucio.avif
 image_source: https://en.wikipedia.org/wiki/M%C3%A1rio_L%C3%BAcio
 links:

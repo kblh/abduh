@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/george-benson.avif
 image_source: https://open.spotify.com/artist/4N8BwYTEC6XqykGvXXlmfv
 links:

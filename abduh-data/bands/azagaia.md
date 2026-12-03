@@ -4,6 +4,9 @@ aliases:
   - Azagaia
 countries:
   - "[[mozambique]]"
+location:
+  - -17.23
+  - 35.47
 image: bands/azagaia.avif
 image_source: https://www.deezer.com/artist/5779043
 ---

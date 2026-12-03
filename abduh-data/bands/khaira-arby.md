@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[songhai]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[woman]]"
 image: bands/khaira-arby.avif

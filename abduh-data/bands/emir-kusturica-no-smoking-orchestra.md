@@ -9,6 +9,9 @@ members:
   - Dejan Sparavalo
   - Stribor Kusturica
   - Zoran Milošević
+location:
+  - 44.23
+  - 20.82
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/No_Smoking_Orchestra

@@ -4,6 +4,9 @@ aliases:
   - Sandhya Sanjana
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/sandhya-sanjana.avif
 image_source: https://www.deezer.com/search/sandhya-sanjana
 links:

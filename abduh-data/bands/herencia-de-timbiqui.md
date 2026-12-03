@@ -4,6 +4,9 @@ aliases:
   - Herencia de Timbiqui
 countries:
   - "[[colombia]]"
+location:
+  - 3.93
+  - -73.08
 image: bands/herencia-de-timbiqui.avif
 image_source: https://www.deezer.com/artist/4382747
 links:

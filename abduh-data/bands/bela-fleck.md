@@ -8,6 +8,9 @@ styles:
   - "[[country]]"
   - "[[bluegrass]]"
   - "[[appalachian]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/bela-fleck.avif
 image_source: https://commons.wikimedia.org/wiki/File:Belafleck.jpg
 links:

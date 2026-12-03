@@ -4,6 +4,9 @@ aliases:
   - Daphne
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 links:
   - type: wikipedia
     url: https://fr.wikipedia.org/wiki/Daphn%C3%A9_(chanteuse)

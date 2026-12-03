@@ -4,6 +4,9 @@ aliases:
   - Malawi Mouse Boys
 countries:
   - "[[malawi]]"
+location:
+  - -13.17
+  - 34.19
 image: bands/malawi-mouse-boys.avif
 image_source: https://commons.wikimedia.org/wiki/File:Malawi_Mouse_Boys_(16871069772).jpg
 links:

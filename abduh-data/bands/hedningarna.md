@@ -4,6 +4,9 @@ aliases:
   - Hedningarna
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 wikipedia: https://en.wikipedia.org/wiki/Hedningarna
 ---
 

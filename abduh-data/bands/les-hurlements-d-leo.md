@@ -4,6 +4,9 @@ aliases:
   - Les Hurlements D'Leo
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/les-hurlements-d-leo.avif
 image_source: https://en.wikipedia.org/wiki/Les_Hurlements_d%27L%C3%A9o
 links:

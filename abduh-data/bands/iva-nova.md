@@ -4,6 +4,9 @@ aliases:
   - Iva Nova
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/iva-nova.avif
 image_source: https://www.deezer.com/artist/524353
 ---

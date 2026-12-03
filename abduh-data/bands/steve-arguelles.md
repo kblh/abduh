@@ -6,6 +6,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[jazz]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: spotify
     url: https://open.spotify.com/album/51Awoa5hLVsQuzWhx8ORSl

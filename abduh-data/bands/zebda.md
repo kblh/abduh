@@ -4,6 +4,9 @@ aliases:
   - Zebda
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/zebda.avif
 image_source: https://www.deezer.com/artist/5685
 links:

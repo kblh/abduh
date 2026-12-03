@@ -4,6 +4,9 @@ aliases:
   - New York Gypsy All Stars
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/new-york-gypsy-all-stars.avif
 image_source: https://www.deezer.com/artist/1589121
 ---

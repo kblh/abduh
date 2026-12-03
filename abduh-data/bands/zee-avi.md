@@ -4,6 +4,9 @@ aliases:
   - Zee Avi
 countries:
   - "[[malaysia]]"
+location:
+  - 3.55
+  - 114.68
 image: bands/zee-avi.avif
 image_source: https://www.deezer.com/artist/193557
 links:

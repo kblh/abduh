@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[quebec]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/mauvais-sort.avif
 image_source: https://artsmidwest.org/get-support/world-fest/artists/mauvais-sort/
 ---

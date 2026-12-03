@@ -4,6 +4,9 @@ aliases:
   - Barbara Furtuna
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/barbara-furtuna.avif
 image_source: https://www.deezer.com/artist/57070
 wikipedia: https://fr.wikipedia.org/wiki/Barbara_Furtuna

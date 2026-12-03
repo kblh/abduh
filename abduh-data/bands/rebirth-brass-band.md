@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[brass]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/rebirth-brass-band.avif
 image_source: https://en.wikipedia.org/wiki/Rebirth_Brass_Band
 links:

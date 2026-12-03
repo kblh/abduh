@@ -4,6 +4,9 @@ aliases:
   - Mabulu
 countries:
   - "[[mozambique]]"
+location:
+  - -17.23
+  - 35.47
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Mabulu

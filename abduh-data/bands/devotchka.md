@@ -4,6 +4,9 @@ aliases:
   - Devotchka
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/devotchka.avif
 image_source: https://commons.wikimedia.org/wiki/File:DeVotchKa2025.jpg
 links:

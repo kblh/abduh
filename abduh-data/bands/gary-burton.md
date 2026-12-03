@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[vibraphone]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/gary-burton.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gary_Burton.jpg
 links:

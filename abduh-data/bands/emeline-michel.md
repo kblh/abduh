@@ -4,6 +4,9 @@ aliases:
   - Emeline Michel
 countries:
   - "[[haiti]]"
+location:
+  - 18.9
+  - -72.66
 image: bands/emeline-michel.avif
 image_source: https://www.deezer.com/artist/emeline-michel
 links:

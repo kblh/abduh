@@ -4,6 +4,9 @@ aliases:
   - Talitha MacKenzie
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 wikipedia: https://en.wikipedia.org/wiki/Talitha_MacKenzie
 ---
 

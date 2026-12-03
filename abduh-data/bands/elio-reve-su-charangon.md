@@ -4,6 +4,9 @@ aliases:
   - Elio Reve & Su Charangon
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/elio-reve-su-charangon.avif
 image_source: https://www.deezer.com/artist/83157
 ---

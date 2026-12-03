@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[songhai]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/songhoy-blues.avif
 image_source: https://en.wikipedia.org/wiki/Songhoy_Blues
 links:

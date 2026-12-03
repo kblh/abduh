@@ -4,6 +4,9 @@ aliases:
   - Longital
 countries:
   - "[[slovakia]]"
+location:
+  - 48.73
+  - 19.51
 image: bands/longital.avif
 image_source: https://www.deezer.com/artist/1125881
 links:

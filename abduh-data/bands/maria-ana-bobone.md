@@ -4,6 +4,9 @@ aliases:
   - Maria Ana Bobone
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/maria-ana-bobone.avif
 image_source: https://www.deezer.com/artist/85892
 links:

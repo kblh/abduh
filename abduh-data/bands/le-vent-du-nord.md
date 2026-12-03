@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[quebec]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/le-vent-du-nord.avif
 image_source: https://en.wikipedia.org/wiki/Le_Vent_du_Nord
 links:

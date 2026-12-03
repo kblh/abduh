@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/socalled.avif
 image_source: https://en.wikipedia.org/wiki/Socalled
 links:

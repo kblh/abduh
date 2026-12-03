@@ -6,6 +6,9 @@ countries:
   - "[[zimbabwe]]"
 instruments:
   - "[[mbira]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/stella-rambisai-chiweshe.avif
 image_source: https://www.deezer.com/artist/170073
 ---

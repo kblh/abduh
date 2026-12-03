@@ -4,6 +4,9 @@ aliases:
   - Sachiko Kanenobu
 countries:
   - "[[japan]]"
+location:
+  - 36.02
+  - 136.88
 image: bands/sachiko-kanenobu.avif
 image_source: https://www.deezer.com/artist/5153115
 ---

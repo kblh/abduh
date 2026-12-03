@@ -4,6 +4,9 @@ aliases:
   - Samba Mapangala & Virunga
 countries:
   - "[[kenya]]"
+location:
+  - 0.6
+  - 37.79
 image: bands/samba-mapangala-virunga.avif
 image_source: https://www.deezer.com/artist/1122205
 links:

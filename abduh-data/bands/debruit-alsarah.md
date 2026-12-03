@@ -4,6 +4,9 @@ aliases:
   - Debruit & Alsarah
 countries:
   - "[[sudan]]"
+location:
+  - 15.99
+  - 29.86
 image: bands/debruit-alsarah.avif
 image_source: https://commons.wikimedia.org/wiki/File:Alsarah_06332.JPG
 links:

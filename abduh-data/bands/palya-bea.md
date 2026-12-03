@@ -4,6 +4,9 @@ aliases:
   - Palya Bea
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/palya-bea.avif
 image_source: https://commons.wikimedia.org/wiki/File:Palya_Bea-060825-01.jpg
 links:

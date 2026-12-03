@@ -4,6 +4,9 @@ aliases:
   - Rasha
 countries:
   - "[[sudan]]"
+location:
+  - 15.99
+  - 29.86
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Rasha_(singer)

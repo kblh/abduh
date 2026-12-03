@@ -4,6 +4,9 @@ aliases:
   - Carlos Nunez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/carlos-nunez.avif
 image_source: https://www.deezer.com/artist/7489
 links:

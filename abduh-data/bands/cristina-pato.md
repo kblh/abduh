@@ -4,6 +4,9 @@ aliases:
   - Cristina Pato
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Cristina_Pato

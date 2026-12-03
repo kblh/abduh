@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[bass]]"
+location:
+  - 31.48
+  - 35
 image: bands/avishai-cohen.avif
 image_source: https://commons.wikimedia.org/wiki/File:Avishai_Cohen_(ph._Andreas_Terlaak).jpg
 links:

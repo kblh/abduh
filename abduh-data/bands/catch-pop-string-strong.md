@@ -9,6 +9,9 @@ styles:
 instruments:
   - "[[cello]]"
   - "[[violin]]"
+location:
+  - 47.61
+  - 14.08
 image: bands/catch-pop-string-strong.avif
 image_source: https://www.musicexport.at/catch-pop-string-strong/
 links:

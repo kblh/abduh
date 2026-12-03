@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[wassalou]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/oumou-sangare.avif
 image_source: https://en.wikipedia.org/wiki/Oumou_Sangar%C3%A9
 ---

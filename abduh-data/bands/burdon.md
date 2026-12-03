@@ -4,6 +4,9 @@ aliases:
   - Burdon
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/burdon.avif
 image_source: https://www.deezer.com/artist/195950347
 links:

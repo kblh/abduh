@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/yinon-muallem.avif
 image_source: https://yinonmuallem.bandcamp.com/
 ---

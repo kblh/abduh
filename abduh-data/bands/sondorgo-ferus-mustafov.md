@@ -4,6 +4,9 @@ aliases:
   - Sondorgo & Ferus Mustafov
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/sondorgo-ferus-mustafov.avif
 image_source: https://www.deezer.com/artist/1387720
 ---

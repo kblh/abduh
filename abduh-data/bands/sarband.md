@@ -4,6 +4,9 @@ aliases:
   - Sarband
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Sarband

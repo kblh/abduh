@@ -4,6 +4,9 @@ aliases:
   - Orchestra Baobab
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/orchestra-baobab.avif
 image_source: https://www.deezer.com/artist/9143
 links:

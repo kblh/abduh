@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[tropicalismo]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/carmen-miranda.avif
 image_source: https://commons.wikimedia.org/wiki/File:Carmen_Miranda_in_That_Night_in_Rio_(1941).jpg
 links:

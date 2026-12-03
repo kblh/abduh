@@ -6,6 +6,9 @@ countries:
   - "[[morocco]]"
 styles:
   - "[[nayda]]"
+location:
+  - 29.89
+  - -8.42
 image: bands/ahmed-soultan.avif
 image_source: https://www.deezer.com/artist/884190
 links:

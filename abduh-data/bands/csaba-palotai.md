@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/csaba-palotai.avif
 image_source: https://open.spotify.com/artist/5yygTGc9GsAcdKeiap00sB
 links:

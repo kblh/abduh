@@ -4,6 +4,9 @@ aliases:
   - Gevorg Dabagian
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 image: bands/gevorg-dabagian.avif
 image_source: https://www.deezer.com/search/gevorg-dabagian
 links:

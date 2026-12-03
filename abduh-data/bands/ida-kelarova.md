@@ -4,6 +4,9 @@ aliases:
   - Ida Kelarova
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ida-kelarova.avif
 image_source: https://www.deezer.com/artist/362720
 links:

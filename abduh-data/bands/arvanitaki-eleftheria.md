@@ -4,6 +4,9 @@ aliases:
   - Arvanitaki Eleftheria
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/arvanitaki-eleftheria.avif
 image_source: https://commons.wikimedia.org/wiki/File:Arvanitaki02.jpg
 links:

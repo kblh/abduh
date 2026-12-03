@@ -7,4 +7,7 @@ countries:
 styles:
   - "[[mariachi]]"
   - "[[brass]]"
+location:
+  - 23.94
+  - -102.58
 ---

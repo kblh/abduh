@@ -4,6 +4,9 @@ aliases:
   - Edyta Geppart & Kroke
 countries:
   - "[[poland]]"
+location:
+  - 52.15
+  - 19.31
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Kroke

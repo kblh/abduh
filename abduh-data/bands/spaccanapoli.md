@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Spaccanapoli_(band)

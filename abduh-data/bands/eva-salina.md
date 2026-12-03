@@ -8,6 +8,9 @@ styles:
   - "[[balkan]]"
 instruments:
   - "[[accordion]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 ---

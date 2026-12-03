@@ -4,6 +4,9 @@ aliases:
   - Synthesis
 countries:
   - "[[macedonia]]"
+location:
+  - 41.61
+  - 21.7
 image: bands/synthesis.avif
 image_source: https://www.deezer.com/artist/179140
 ---

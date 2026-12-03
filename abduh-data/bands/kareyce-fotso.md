@@ -4,6 +4,9 @@ aliases:
   - Kareyce Fotso
 countries:
   - "[[cameroon]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/kareyce-fotso.avif
 image_source: https://commons.wikimedia.org/wiki/File:Kareyce_Fotso_(cropped).jpg
 wikipedia: https://en.wikipedia.org/wiki/Kareyce_Fotso

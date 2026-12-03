@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 9.55
+  - 8
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Lijadu_Sisters

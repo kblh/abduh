@@ -12,6 +12,9 @@ members:
   - Rick Spataro
   - Felix Walworth
   - Jonnie Baker
+location:
+  - 39.5
+  - -99.06
 image: bands/florist.avif
 image_source: https://florist.bandcamp.com
 links:

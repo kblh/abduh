@@ -4,6 +4,9 @@ aliases:
   - Sissokho Yakhouba
 countries:
   - "[[gambia]]"
+location:
+  - 13.48
+  - -15.43
 image: bands/sissokho-yakhouba.avif
 image_source: https://www.deezer.com/artist/58672
 ---

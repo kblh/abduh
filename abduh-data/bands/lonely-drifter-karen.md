@@ -4,6 +4,9 @@ aliases:
   - Lonely Drifter Karen
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/lonely-drifter-karen.avif
 image_source: https://www.deezer.com/artist/258248
 ---

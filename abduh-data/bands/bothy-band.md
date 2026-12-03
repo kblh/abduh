@@ -4,6 +4,9 @@ aliases:
   - Bothy Band
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/bothy-band.avif
 image_source: https://www.deezer.com/search/bothy-band
 ---

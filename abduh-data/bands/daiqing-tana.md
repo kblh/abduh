@@ -4,6 +4,9 @@ aliases:
   - Daiqing Tana
 countries:
   - "[[china]]"
+location:
+  - 36.61
+  - 103.87
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Daichin_Tana

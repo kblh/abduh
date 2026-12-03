@@ -4,6 +4,9 @@ aliases:
   - George Brooks
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/george-brooks.avif
 image_source: https://www.deezer.com/artist/485633
 ---

@@ -6,4 +6,7 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 ---

@@ -4,6 +4,9 @@ aliases:
   - Mariana Sadovska
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/mariana-sadovska.avif
 image_source: https://www.deezer.com/artist/441309
 links:

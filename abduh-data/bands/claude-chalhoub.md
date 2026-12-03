@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/claude-chalhoub.avif
 image_source: https://www.deezer.com/artist/200461
 ---

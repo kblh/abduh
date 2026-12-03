@@ -4,6 +4,9 @@ aliases:
   - Faela
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/faela.avif
 image_source: https://www.deezer.com/artist/1167083
 ---

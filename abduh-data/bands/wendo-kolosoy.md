@@ -4,6 +4,9 @@ aliases:
   - Wendo Kolosoy
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/wendo-kolosoy.avif
 image_source: https://www.deezer.com/artist/90973
 wikipedia: https://en.wikipedia.org/wiki/Wendo_Kolosoy

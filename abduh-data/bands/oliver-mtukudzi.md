@@ -4,6 +4,9 @@ aliases:
   - Oliver Mtukudzi
 countries:
   - "[[zimbabwe]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/oliver-mtukudzi.avif
 image_source: https://en.wikipedia.org/wiki/Oliver_Mtukudzi
 links:

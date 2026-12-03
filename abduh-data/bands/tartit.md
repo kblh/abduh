@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[tuareg]]"
+location:
+  - 17.27
+  - -3.54
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Tartit

@@ -4,6 +4,9 @@ aliases:
   - Transsylvanians
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/transsylvanians.avif
 image_source: https://www.deezer.com/artist/153172
 links:

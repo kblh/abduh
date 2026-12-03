@@ -4,6 +4,9 @@ aliases:
   - Vocal Sampling
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/vocal-sampling.avif
 image_source: https://www.deezer.com/search/vocal-sampling
 links:

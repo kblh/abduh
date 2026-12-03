@@ -6,6 +6,9 @@ countries:
   - "[[burkina-faso]]"
 instruments:
   - "[[balafon]]"
+location:
+  - 12.31
+  - -1.78
 image: bands/kanazoe-orkestra.avif
 image_source: https://www.deezer.com/artist/11370784
 links:

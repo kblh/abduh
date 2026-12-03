@@ -6,6 +6,9 @@ countries:
   - "[[india]]"
 instruments:
   - "[[sitar]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/ravi-shankar.avif
 image_source: https://www.deezer.com/artist/2033
 ---

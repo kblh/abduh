@@ -4,6 +4,9 @@ aliases:
   - Rocketjuice & the Moon
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/rocketjuice-the-moon.avif
 image_source: https://www.deezer.com/artist/1635717
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 image: bands/gianmaria-testa.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gianmaria_Testa-63.jpg
 links:

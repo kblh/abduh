@@ -6,6 +6,9 @@ countries:
   - "[[senegal]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/malick-pathe-sow.avif
 image_source: https://www.deezer.com/artist/171623
 ---

@@ -4,6 +4,9 @@ aliases:
   - Andy Irvine & Paul Brady
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/andy-irvine-paul-brady.avif
 image_source: https://www.deezer.com/search/andy-irvine-paul-brady
 ---

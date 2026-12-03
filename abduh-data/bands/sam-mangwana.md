@@ -4,6 +4,9 @@ aliases:
   - Sam Mangwana
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/sam-mangwana.avif
 image_source: https://www.deezer.com/search/sam-mangwana
 links:

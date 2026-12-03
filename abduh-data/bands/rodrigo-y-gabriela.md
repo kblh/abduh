@@ -9,6 +9,9 @@ instruments:
 members:
   - Rodrigo Sánchez
   - Gabriela Quintero
+location:
+  - 23.94
+  - -102.58
 image: bands/rodrigo-y-gabriela.avif
 image_source: https://www.deezer.com/artist/15794
 links:

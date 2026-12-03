@@ -4,6 +4,9 @@ aliases:
   - Mohamed Abozekry & Heejaz Extended
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/mohamed-abozekry-heejaz-extended.avif
 image_source: https://en.wikipedia.org/wiki/Mohamed_Abozekry
 links:

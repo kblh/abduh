@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 38.99
+  - 35.39
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Grup_Yorum

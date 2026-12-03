@@ -4,6 +4,9 @@ aliases:
   - Dva
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/dva.avif
 image_source: https://www.deezer.com/artist/156560
 links:

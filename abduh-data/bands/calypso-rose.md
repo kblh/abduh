@@ -6,6 +6,9 @@ countries:
   - "[[trinidad-and-tobago]]"
 styles:
   - "[[calypso]]"
+location:
+  - 10.5
+  - -61.3
 image: bands/calypso-rose.avif
 image_source: https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2016_-_Calypso_Rose_-_006.jpg
 links:

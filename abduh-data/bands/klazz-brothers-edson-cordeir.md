@@ -4,6 +4,9 @@ aliases:
   - Klazz Brothers & Edson Cordeir
 countries:
   - "[[germany]]"
+location:
+  - 51.13
+  - 10.29
 links:
   - type: wikipedia
     url: https://de.wikipedia.org/wiki/Klazz_Brothers

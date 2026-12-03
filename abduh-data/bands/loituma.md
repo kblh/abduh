@@ -9,6 +9,9 @@ members:
   - Hanni-Mari Autere
   - Sari Kauranen
   - Timo Väänänen
+location:
+  - 64.5
+  - 26.21
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Loituma

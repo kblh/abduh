@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[klezmer]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/giora-feidman.avif
 image_source: https://commons.wikimedia.org/wiki/File:Giora_Feidman.jpg
 links:

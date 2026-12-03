@@ -8,6 +8,9 @@ styles:
   - "[[rap]]"
 members:
   - Residente
+location:
+  - 18.2
+  - -66.5
 image: bands/calle-13.avif
 image_source: https://commons.wikimedia.org/wiki/File:Calle_13_en_Venezuela.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Tam Echo Tam
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/tam-echo-tam.avif
 image_source: https://www.deezer.com/artist/157609
 links:

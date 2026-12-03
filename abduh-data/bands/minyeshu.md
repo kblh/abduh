@@ -4,6 +4,9 @@ aliases:
   - Minyeshu
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/minyeshu.avif
 image_source: https://www.deezer.com/artist/4353647
 links:

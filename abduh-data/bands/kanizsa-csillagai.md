@@ -4,6 +4,9 @@ aliases:
   - Kanizsa Csillagai
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/kanizsa-csillagai.avif
 image_source: https://www.deezer.com/artist/3342571
 ---

@@ -4,6 +4,9 @@ aliases:
   - William Vivanco
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/william-vivanco.avif
 image_source: https://www.deezer.com/search/william-vivanco
 ---

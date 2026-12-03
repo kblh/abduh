@@ -4,6 +4,9 @@ aliases:
   - Johnny Kowalski and the Sexy Weirdos
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/johnny-kowalski-and-the-sexy-weirdos.avif
 image_source: https://www.deezer.com/artist/5382853
 ---

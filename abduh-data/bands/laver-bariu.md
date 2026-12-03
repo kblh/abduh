@@ -4,6 +4,9 @@ aliases:
   - Laver Bariu
 countries:
   - "[[albania]]"
+location:
+  - 41.14
+  - 20.03
 image: bands/laver-bariu.avif
 image_source: https://www.deezer.com/search/laver-bariu
 links:

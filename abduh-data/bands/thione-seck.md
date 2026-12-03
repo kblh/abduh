@@ -4,6 +4,9 @@ aliases:
   - Thione Seck
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/thione-seck.avif
 image_source: https://www.deezer.com/search/thione-seck
 links:

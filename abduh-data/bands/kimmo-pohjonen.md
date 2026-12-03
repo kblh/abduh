@@ -4,6 +4,9 @@ aliases:
   - Kimmo Pohjonen
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Kimmo_Pohjonen

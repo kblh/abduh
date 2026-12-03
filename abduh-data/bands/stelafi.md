@@ -4,6 +4,9 @@ aliases:
   - Stelafi
 countries:
   - "[[cyprus]]"
+location:
+  - 34.91
+  - 33.04
 image: bands/stelafi.avif
 image_source: https://www.womex.com/virtual/iema_iamic_minstrel/stelafi
 ---

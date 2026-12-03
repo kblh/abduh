@@ -4,6 +4,9 @@ aliases:
   - Yothu Yindi
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/yothu-yindi.avif
 image_source: https://commons.wikimedia.org/wiki/File:201000_-_Opening_Ceremony_Yothu_Yindi_perform_3_-_3b_-_2000_Sydney_opening_ceremony_photo.jpg
 links:

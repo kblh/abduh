@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 styles:
   - "[[jazz]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/julia-boutros.avif
 image_source: https://en.wikipedia.org/wiki/Julia_Boutros
 links:

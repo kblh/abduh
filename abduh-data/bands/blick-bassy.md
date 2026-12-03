@@ -6,6 +6,9 @@ countries:
   - "[[cameroon]]"
 instruments:
   - "[[banjo]]"
+location:
+  - 5.66
+  - 12.61
 image: bands/blick-bassy.avif
 image_source: https://www.deezer.com/artist/259211
 links:

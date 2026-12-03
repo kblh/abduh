@@ -6,6 +6,9 @@ countries:
   - "[[belgium]]"
 styles:
   - "[[brass]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/va-fan-fahre.avif
 image_source: https://www.deezer.com/artist/1014163
 ---

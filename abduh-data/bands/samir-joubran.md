@@ -4,6 +4,9 @@ aliases:
   - Samir Joubran
 countries:
   - "[[palestine]]"
+location:
+  - 31.9
+  - 35.2
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Le_Trio_Joubran

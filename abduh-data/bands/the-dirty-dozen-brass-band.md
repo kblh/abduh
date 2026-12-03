@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[brass]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/the-dirty-dozen-brass-band.avif
 image_source: https://en.wikipedia.org/wiki/Dirty_Dozen_Brass_Band
 links:

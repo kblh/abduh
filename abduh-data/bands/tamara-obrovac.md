@@ -4,6 +4,9 @@ aliases:
   - Tamara Obrovac
 countries:
   - "[[croatia]]"
+location:
+  - 45.02
+  - 16.57
 image: bands/tamara-obrovac.avif
 image_source: https://www.deezer.com/artist/1349809
 links:

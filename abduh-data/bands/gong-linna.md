@@ -4,6 +4,9 @@ aliases:
   - Gong Linna
 countries:
   - "[[china]]"
+location:
+  - 36.61
+  - 103.87
 image: bands/gong-linna.avif
 image_source: https://www.deezer.com/artist/544452
 links:

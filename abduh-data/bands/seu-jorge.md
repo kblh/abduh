@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/seu-jorge.avif
 image_source: https://commons.wikimedia.org/wiki/File:Seu_Jorge.jpg
 links:

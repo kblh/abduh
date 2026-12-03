@@ -4,6 +4,9 @@ aliases:
   - Violons Barbares
 countries:
   - "[[mongolia]]"
+location:
+  - 46.82
+  - 102.95
 image: bands/violons-barbares.avif
 image_source: https://www.deezer.com/artist/2075591
 links:

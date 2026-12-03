@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[creole]]"
   - "[[trio]]"
+location:
+  - 14.65
+  - -61
 image: bands/dowdelin.avif
 image_source: https://www.deezer.com/artist/49531522
 ---

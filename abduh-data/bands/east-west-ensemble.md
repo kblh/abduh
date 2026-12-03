@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/east-west-ensemble.avif
 image_source: https://www.deezer.com/artist/113045
 ---

@@ -4,6 +4,9 @@ aliases:
   - Serge Teyssot-Gay & Khaled Aljaramani
 countries:
   - "[[syria]]"
+location:
+  - 35.01
+  - 38.54
 image: bands/serge-teyssot-gay-khaled-aljaramani.avif
 image_source: https://www.deezer.com/artist/80717
 ---

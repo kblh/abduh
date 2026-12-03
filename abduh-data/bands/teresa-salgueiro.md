@@ -4,6 +4,9 @@ aliases:
   - Teresa Salgueiro
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/teresa-salgueiro.avif
 image_source: https://www.deezer.com/artist/234433
 links:

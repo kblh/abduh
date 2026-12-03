@@ -4,6 +4,9 @@ aliases:
   - Gabriela Anders
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/gabriela-anders.avif
 image_source: https://www.deezer.com/artist/243852
 links:

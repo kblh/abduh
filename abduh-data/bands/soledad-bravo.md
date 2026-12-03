@@ -4,6 +4,9 @@ aliases:
   - Soledad Bravo
 countries:
   - "[[venezuela]]"
+location:
+  - 7.16
+  - -66.16
 image: bands/soledad-bravo.avif
 image_source: https://commons.wikimedia.org/wiki/File:Soledad_bravo.jpg
 links:

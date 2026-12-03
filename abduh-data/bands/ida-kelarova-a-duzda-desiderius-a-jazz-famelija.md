@@ -4,6 +4,9 @@ aliases:
   - Ida Kelarova a Duzda Desiderius a Jazz Famelija
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ida-kelarova-a-duzda-desiderius-a-jazz-famelija.avif
 image_source: https://www.deezer.com/artist/362720
 ---

@@ -4,6 +4,9 @@ aliases:
   - Loreena McKennitt
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/loreena-mckennitt.avif
 image_source: https://www.deezer.com/artist/2760
 links:

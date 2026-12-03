@@ -4,6 +4,9 @@ aliases:
   - Chano Dominguez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/chano-dominguez.avif
 image_source: https://commons.wikimedia.org/wiki/File:Chano_Dom%C3%ADnguez.jpg
 links:

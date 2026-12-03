@@ -4,6 +4,9 @@ aliases:
   - Gipsy Kings
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/gipsy-kings.avif
 image_source: https://en.wikipedia.org/wiki/Gipsy_Kings
 links:

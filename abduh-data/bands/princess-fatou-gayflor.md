@@ -4,6 +4,9 @@ aliases:
   - Princess Fatou Gayflor
 countries:
   - "[[liberia]]"
+location:
+  - 6.43
+  - -9.41
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Fatu_Gayflor

@@ -4,6 +4,9 @@ aliases:
   - Nina Pastori
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/nina-pastori.avif
 image_source: https://en.wikipedia.org/wiki/Ni%C3%B1a_Pastori
 links:

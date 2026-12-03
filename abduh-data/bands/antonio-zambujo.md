@@ -4,6 +4,9 @@ aliases:
   - Antonio Zambujo
 countries:
   - "[[portugal]]"
+location:
+  - 39.63
+  - -8.06
 image: bands/antonio-zambujo.avif
 image_source: https://www.deezer.com/artist/56103
 ---

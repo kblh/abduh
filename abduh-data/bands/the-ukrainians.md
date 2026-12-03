@@ -4,6 +4,9 @@ aliases:
   - The Ukrainians
 countries:
   - "[[ukraine]]"
+location:
+  - 49.15
+  - 31.23
 image: bands/the-ukrainians.avif
 image_source: https://www.deezer.com/artist/15752
 links:

@@ -8,6 +8,9 @@ styles:
   - "[[rock]]"
   - "[[blues]]"
   - "[[folk]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/robert-plant.avif
 image_source: https://open.spotify.com/artist/1OwarW4LEHnoep20ixRA0y
 links:

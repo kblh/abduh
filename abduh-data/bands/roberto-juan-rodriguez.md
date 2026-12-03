@@ -6,6 +6,9 @@ countries:
   - "[[cuba]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 21.63
+  - -78.96
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Roberto_Juan_Rodriguez

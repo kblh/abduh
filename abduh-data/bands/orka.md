@@ -4,6 +4,9 @@ aliases:
   - Orka
 countries:
   - "[[faroe-islands]]"
+location:
+  - 62
+  - -6.9
 website: https://orka.bandcamp.com
 ---
 

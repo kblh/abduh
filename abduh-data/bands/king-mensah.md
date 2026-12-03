@@ -4,6 +4,9 @@ aliases:
   - King Mensah
 countries:
   - "[[togo]]"
+location:
+  - 8.44
+  - 1
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/King_Mensah

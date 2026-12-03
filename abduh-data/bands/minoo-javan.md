@@ -4,6 +4,9 @@ aliases:
   - Minoo Javan
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 image: bands/minoo-javan.avif
 image_source: https://www.deezer.com/artist/1118719
 ---

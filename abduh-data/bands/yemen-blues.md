@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[yemen]]"
+location:
+  - 31.48
+  - 35
 image: bands/yemen-blues.avif
 image_source: https://www.deezer.com/artist/1023467
 links:

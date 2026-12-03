@@ -4,6 +4,9 @@ aliases:
   - Rona Hartner & DJ Click
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/rona-hartner-dj-click.avif
 image_source: https://www.deezer.com/artist/127516
 links:

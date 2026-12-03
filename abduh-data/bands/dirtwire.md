@@ -4,6 +4,9 @@ aliases:
   - Dirtwire
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/dirtwire.avif
 image_source: https://www.deezer.com/artist/5170949
 links:

@@ -4,6 +4,9 @@ aliases:
   - Listolet
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/listolet.avif
 image_source: https://www.deezer.com/search/listolet
 ---

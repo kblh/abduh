@@ -4,6 +4,9 @@ aliases:
   - Jaojoby
 countries:
   - "[[madagascar]]"
+location:
+  - -19.36
+  - 46.69
 image: bands/jaojoby.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jaojoby_salegy_musician_from_Madagascar_at_Le_Bus_1999.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Peter Lipa
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/peter-lipa.avif
 image_source: https://www.deezer.com/artist/118193
 links:

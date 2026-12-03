@@ -4,6 +4,9 @@ aliases:
   - Asha Bhosle
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/asha-bhosle.avif
 image_source: https://en.wikipedia.org/wiki/Asha_Bhosle
 links:

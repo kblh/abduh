@@ -6,6 +6,9 @@ countries:
   - "[[jamaica]]"
 styles:
   - "[[raggae]]"
+location:
+  - 18.14
+  - -77.32
 image: bands/jimmy-cliff.avif
 image_source: https://en.wikipedia.org/wiki/Jimmy_Cliff
 links:

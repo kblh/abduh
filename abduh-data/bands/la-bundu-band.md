@@ -4,6 +4,9 @@ aliases:
   - La Bundu Band
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/la-bundu-band.avif
 image_source: https://www.deezer.com/artist/1643352
 ---

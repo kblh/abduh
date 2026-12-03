@@ -4,6 +4,9 @@ aliases:
   - Ar Braz Dan
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/ar-braz-dan.avif
 image_source: https://commons.wikimedia.org/wiki/File:Photo_-_Festival_de_Cornouaille_2013_-_Dan_Ar_Braz_C%C3%A9l%C3%A9brations_le_27_juillet_-_029.jpg
 links:

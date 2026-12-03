@@ -4,6 +4,9 @@ aliases:
   - The Shin
 countries:
   - "[[georgia]]"
+location:
+  - 42.16
+  - 43.48
 image: bands/the-shin.avif
 image_source: https://www.deezer.com/artist/132605
 links:

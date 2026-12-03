@@ -4,6 +4,9 @@ aliases:
   - Aziza Brahim
 countries:
   - "[[western-sahara]]"
+location:
+  - 24.29
+  - -12.14
 image: bands/aziza-brahim.avif
 image_source: https://www.deezer.com/artist/158865
 links:

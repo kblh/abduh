@@ -4,6 +4,9 @@ aliases:
   - Ash Grunwald
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/ash-grunwald.avif
 image_source: https://en.wikipedia.org/wiki/Ash_Grunwald
 links:

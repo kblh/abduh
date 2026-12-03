@@ -4,6 +4,9 @@ aliases:
   - Salif Keita
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 tags:
   - "[[albino]]"
 image: bands/salif-keita.avif

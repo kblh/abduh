@@ -4,6 +4,9 @@ aliases:
   - Think Of One
 countries:
   - "[[belgium]]"
+location:
+  - 50.65
+  - 4.58
 image: bands/think-of-one.avif
 image_source: https://www.deezer.com/artist/14544
 links:

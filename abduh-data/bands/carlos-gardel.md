@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[tango]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/carlos-gardel.avif
 image_source: https://commons.wikimedia.org/wiki/File:Carlos_gardel_en_su_casa_1933.jpg
 links:

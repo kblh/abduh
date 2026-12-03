@@ -4,6 +4,9 @@ aliases:
   - Afenginn
 countries:
   - "[[denmark]]"
+location:
+  - 56.22
+  - 9.31
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Afenginn

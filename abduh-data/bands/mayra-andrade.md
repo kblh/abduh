@@ -4,6 +4,9 @@ aliases:
   - Mayra Andrade
 countries:
   - "[[cape-verde]]"
+location:
+  - 15.1
+  - -23.6
 image: bands/mayra-andrade.avif
 image_source: https://www.deezer.com/artist/15736
 links:

@@ -11,6 +11,9 @@ styles:
 members:
   - Heinali
   - Andriana-Yaroslava Saienko
+location:
+  - 49.15
+  - 31.23
 image: bands/heinali-andriana-yaroslava-saienko.avif
 image_source: https://heinali-yasia.bandcamp.com
 links:

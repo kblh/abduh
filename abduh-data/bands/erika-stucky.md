@@ -4,6 +4,9 @@ aliases:
   - Erika Stucky
 countries:
   - "[[switzerland]]"
+location:
+  - 46.79
+  - 8.12
 image: bands/erika-stucky.avif
 image_source: https://commons.wikimedia.org/wiki/File:Erika_Stucky_02_(fcm).jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Armenian Navy Band
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 wikipedia: https://en.wikipedia.org/wiki/Armenian_Navy_Band
 ---
 

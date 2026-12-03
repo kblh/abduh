@@ -4,6 +4,9 @@ aliases:
   - Terrafolk
 countries:
   - "[[slovenia]]"
+location:
+  - 46.13
+  - 14.94
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Terrafolk

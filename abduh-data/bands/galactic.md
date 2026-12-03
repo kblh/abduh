@@ -4,6 +4,9 @@ aliases:
   - Galactic
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/galactic.avif
 image_source: https://www.deezer.com/artist/64199
 links:

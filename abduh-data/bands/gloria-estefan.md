@@ -4,6 +4,9 @@ aliases:
   - Gloria Estefan
 countries:
   - "[[cuba]]"
+location:
+  - 21.63
+  - -78.96
 image: bands/gloria-estefan.avif
 image_source: https://www.deezer.com/search/gloria-estefan
 links:

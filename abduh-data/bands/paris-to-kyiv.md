@@ -4,6 +4,9 @@ aliases:
   - Paris To Kyiv
 countries:
   - "[[canada]]"
+location:
+  - 57.75
+  - -101.57
 image: bands/paris-to-kyiv.avif
 image_source: https://www.deezer.com/artist/5638954
 ---

@@ -4,6 +4,9 @@ aliases:
   - True Live
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/true-live.avif
 image_source: https://www.deezer.com/artist/1005382
 links:

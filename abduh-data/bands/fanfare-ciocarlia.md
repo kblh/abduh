@@ -4,6 +4,9 @@ aliases:
   - Fanfare Ciocarlia
 countries:
   - "[[romania]]"
+location:
+  - 45.86
+  - 24.94
 image: bands/fanfare-ciocarlia.avif
 image_source: https://en.wikipedia.org/wiki/Fanfare_Ciocărlia
 links:

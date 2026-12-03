@@ -7,4 +7,7 @@ countries:
   - "[[turkey]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 ---

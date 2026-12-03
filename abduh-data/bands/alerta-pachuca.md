@@ -4,6 +4,9 @@ aliases:
   - Alerta Pachuca
 countries:
   - "[[argentina]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/alerta-pachuca.avif
 image_source: https://www.deezer.com/artist/8638310
 ---

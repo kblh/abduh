@@ -4,6 +4,9 @@ aliases:
   - Dorantes
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/dorantes.avif
 image_source: https://en.wikipedia.org/wiki/David_Peña_Dorantes
 links:

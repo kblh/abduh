@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/irving-fields-trio.avif
 image_source: https://en.wikipedia.org/wiki/Irving_Fields
 links:

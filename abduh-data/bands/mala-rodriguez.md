@@ -4,6 +4,9 @@ aliases:
   - Mala Rodriguez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/mala-rodriguez.avif
 image_source: https://en.wikipedia.org/wiki/Mala_Rodríguez
 links:

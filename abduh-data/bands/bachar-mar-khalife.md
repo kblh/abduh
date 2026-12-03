@@ -6,6 +6,9 @@ countries:
   - "[[lebanon]]"
 instruments:
   - "[[piano]]"
+location:
+  - 33.91
+  - 35.87
 image: bands/bachar-mar-khalife.avif
 image_source: https://www.deezer.com/artist/660739
 ---

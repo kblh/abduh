@@ -4,6 +4,9 @@ aliases:
   - Dobet Gnahore
 countries:
   - "[[ivory-coast-cote-d-ivoire]]"
+location:
+  - 7.55
+  - -5.61
 image: bands/dobet-gnahore.avif
 image_source: https://www.deezer.com/artist/12742
 links:

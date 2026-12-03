@@ -4,6 +4,9 @@ aliases:
   - Beats Antique
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/beats-antique.avif
 image_source: https://www.deezer.com/artist/397893
 links:

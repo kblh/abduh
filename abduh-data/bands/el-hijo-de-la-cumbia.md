@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[cumbia]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/el-hijo-de-la-cumbia.avif
 image_source: https://www.deezer.com/artist/421690
 ---

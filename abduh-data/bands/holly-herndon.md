@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+location:
+  - 51.13
+  - 10.29
 image: bands/holly-herndon.avif
 image_source: https://hollyherndon.bandcamp.com
 links:

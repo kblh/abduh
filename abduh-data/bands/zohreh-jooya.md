@@ -4,6 +4,9 @@ aliases:
   - Zohreh Jooya
 countries:
   - "[[iran]]"
+location:
+  - 32.52
+  - 54.29
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Zohreh_Jooya

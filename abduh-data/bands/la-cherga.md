@@ -4,6 +4,9 @@ aliases:
   - La Cherga
 countries:
   - "[[austria]]"
+location:
+  - 47.61
+  - 14.08
 bandcamp: https://la-cherga.bandcamp.com
 ---
 

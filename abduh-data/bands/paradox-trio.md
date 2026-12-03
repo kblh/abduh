@@ -4,6 +4,9 @@ aliases:
   - Paradox Trio
 countries:
   - "[[usa]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/paradox-trio.avif
 image_source: https://www.deezer.com/artist/2859351
 ---

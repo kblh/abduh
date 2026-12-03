@@ -4,6 +4,9 @@ aliases:
   - Sandy Lopicic Orkestar
 countries:
   - "[[bosnia]]"
+location:
+  - 44.18
+  - 17.82
 image: bands/sandy-lopicic-orkestar.avif
 image_source: https://www.deezer.com/artist/584262
 ---

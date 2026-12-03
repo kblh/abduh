@@ -4,6 +4,9 @@ aliases:
   - Guto Pires
 countries:
   - "[[guinea-bissau]]"
+location:
+  - 12.02
+  - -15.11
 image: bands/guto-pires.avif
 image_source: https://www.deezer.com/artist/56110
 ---

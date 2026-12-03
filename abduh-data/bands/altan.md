@@ -4,6 +4,9 @@ aliases:
   - Altan
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/altan.avif
 image_source: https://www.deezer.com/artist/7505
 links:

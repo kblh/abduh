@@ -4,6 +4,9 @@ aliases:
   - Amariszi
 countries:
   - "[[netherlands]]"
+location:
+  - 52.3
+  - 5.51
 image: bands/amariszi.avif
 image_source: https://www.deezer.com/artist/1644815
 ---

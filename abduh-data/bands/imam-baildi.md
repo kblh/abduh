@@ -4,6 +4,9 @@ aliases:
   - Imam Baildi
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/imam-baildi.avif
 image_source: https://commons.wikimedia.org/wiki/File:Rio_Loco_2015_Mercredi_-_Europe-9136.jpg
 links:

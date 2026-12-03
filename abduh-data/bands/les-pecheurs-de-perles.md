@@ -4,6 +4,9 @@ aliases:
   - Les Pecheurs de Perles
 countries:
   - "[[iraq]]"
+location:
+  - 33.04
+  - 43.76
 image: bands/les-pecheurs-de-perles.avif
 image_source: https://www.deezer.com/artist/96574232
 ---

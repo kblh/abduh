@@ -4,6 +4,9 @@ aliases:
   - Valravn
 countries:
   - "[[denmark]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/valravn.avif
 image_source: https://www.deezer.com/artist/98611
 ---

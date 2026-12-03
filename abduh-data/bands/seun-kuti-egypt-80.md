@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 9.55
+  - 8
 image: bands/seun-kuti-egypt-80.avif
 image_source: https://en.wikipedia.org/wiki/Seun_Kuti
 links:

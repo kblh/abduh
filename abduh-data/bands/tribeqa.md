@@ -4,6 +4,9 @@ aliases:
   - Tribeqa
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/tribeqa.avif
 image_source: https://www.deezer.com/artist/68632
 links:

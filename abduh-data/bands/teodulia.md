@@ -4,6 +4,9 @@ aliases:
   - Teodulia
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 image: bands/teodulia.avif
 image_source: https://www.deezer.com/artist/3822691
 ---

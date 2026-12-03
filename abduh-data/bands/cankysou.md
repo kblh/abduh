@@ -4,6 +4,9 @@ aliases:
   - Cankysou
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/cankysou.avif
 image_source: https://www.deezer.com/artist/93625
 ---

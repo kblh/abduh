@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[israel]]"
   - "[[france]]"
+location:
+  - 31.48
+  - 35
 tags:
   - "[[diaspora]]"
 image: bands/riff-cohen.avif

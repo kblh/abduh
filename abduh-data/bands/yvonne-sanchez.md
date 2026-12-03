@@ -4,6 +4,9 @@ aliases:
   - Yvonne Sanchez
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 links:
   - type: wikipedia
     url: https://cs.wikipedia.org/wiki/Yvonne_Sanchez

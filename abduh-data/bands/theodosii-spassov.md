@@ -6,6 +6,9 @@ countries:
   - "[[bulgaria]]"
 instruments:
   - "[[kaval]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/theodosii-spassov.avif
 image_source: https://commons.wikimedia.org/wiki/File:Theodosii_Spassov_in_NYC.jpg
 links:

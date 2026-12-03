@@ -11,6 +11,9 @@ members:
   - Andrew Sudhibhasilp
   - Paul Salvagnac
   - Nicolas Grupp
+location:
+  - 17.27
+  - -3.54
 links:
   - type: wikipedia
     url: https://fr.wikipedia.org/wiki/Ibrahim_Djo

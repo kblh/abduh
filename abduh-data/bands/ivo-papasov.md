@@ -9,6 +9,9 @@ styles:
   - "[[gipsy]]"
 instruments:
   - "[[clarinet]]"
+location:
+  - 42.75
+  - 25.2
 image: bands/ivo-papasov.avif
 image_source: https://en.wikipedia.org/wiki/Ivo_Papazov
 links:

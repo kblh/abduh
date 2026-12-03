@@ -8,6 +8,9 @@ countries:
 styles:
   - "[[psychedelic]]"
   - "[[rock]]"
+location:
+  - 40.22
+  - 45
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/Arto_Tunçboyacıyan

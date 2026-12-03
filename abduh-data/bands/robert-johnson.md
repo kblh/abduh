@@ -8,6 +8,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/robert-johnson.avif
 image_source: https://open.spotify.com/artist/0f8MDDzIc6M4uH1xH0o0gy
 links:

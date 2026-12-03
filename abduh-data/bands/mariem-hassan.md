@@ -4,6 +4,9 @@ aliases:
   - Mariem Hassan
 countries:
   - "[[western-sahara]]"
+location:
+  - 24.29
+  - -12.14
 image: bands/mariem-hassan.avif
 image_source: https://en.wikipedia.org/wiki/Mariem_Hassan
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[guinea]]"
 instruments:
   - "[[kora]]"
+location:
+  - 10.45
+  - -11.06
 tags:
   - "[[griot]]"
 links:

@@ -4,6 +4,9 @@ aliases:
   - Johanna Juhola
 countries:
   - "[[finland]]"
+location:
+  - 64.5
+  - 26.21
 image: bands/johanna-juhola.avif
 image_source: https://www.deezer.com/artist/1589096
 ---

@@ -4,6 +4,9 @@ aliases:
   - Analogik
 countries:
   - "[[denmark]]"
+location:
+  - 56.22
+  - 9.31
 image: bands/analogik.avif
 image_source: https://www.deezer.com/artist/198747
 ---

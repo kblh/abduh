@@ -4,6 +4,9 @@ aliases:
   - Vujicsics
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 links:
   - type: wikipedia
     url: https://hu.wikipedia.org/wiki/Vujicsics_együttes

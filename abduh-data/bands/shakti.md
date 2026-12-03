@@ -4,6 +4,9 @@ aliases:
   - Shakti
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/shakti.avif
 image_source: https://www.deezer.com/artist/77999
 links:

@@ -4,6 +4,9 @@ aliases:
   - Fatma Zidan
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/fatma-zidan.avif
 image_source: https://www.deezer.com/artist/1200199
 ---

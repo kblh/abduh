@@ -4,6 +4,9 @@ aliases:
   - Mohamed Mouner
 countries:
   - "[[egypt]]"
+location:
+  - 26.51
+  - 29.84
 image: bands/mohamed-mouner.avif
 image_source: https://commons.wikimedia.org/wiki/File:Mounirim.jpg
 wikipedia: https://en.wikipedia.org/wiki/Mohamed_Mounir

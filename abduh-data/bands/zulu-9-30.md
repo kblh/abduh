@@ -4,6 +4,9 @@ aliases:
   - Zulu 9.30
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/zulu-9-30.avif
 image_source: https://www.deezer.com/artist/147428
 ---

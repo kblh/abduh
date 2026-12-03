@@ -4,6 +4,9 @@ aliases:
   - Gyedu-Blay Ambolley
 countries:
   - "[[ghana]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/gyedu-blay-ambolley.avif
 image_source: https://commons.wikimedia.org/wiki/File:Gyedu-Blay_Ambolley_on_sax.jpg
 links:

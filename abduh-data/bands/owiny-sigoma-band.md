@@ -4,6 +4,9 @@ aliases:
   - Owiny Sigoma Band
 countries:
   - "[[kenya]]"
+location:
+  - 0.6
+  - 37.79
 image: bands/owiny-sigoma-band.avif
 image_source: https://www.deezer.com/artist/666191
 ---

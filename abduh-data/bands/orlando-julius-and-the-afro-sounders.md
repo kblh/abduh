@@ -6,6 +6,9 @@ countries:
   - "[[nigeria]]"
 instruments:
   - "[[sax]]"
+location:
+  - 9.55
+  - 8
 image: bands/orlando-julius-and-the-afro-sounders.avif
 image_source: https://en.wikipedia.org/wiki/Orlando_Julius
 links:

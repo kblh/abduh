@@ -6,6 +6,9 @@ countries:
   - "[[pakistan]]"
 styles:
   - "[[qawali]]"
+location:
+  - 29.97
+  - 69.41
 image: bands/nusrat-fateh-ali-khan.avif
 image_source: https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan
 links:

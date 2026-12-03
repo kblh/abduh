@@ -9,6 +9,9 @@ styles:
   - "[[rock]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 53.88
+  - -2.66
 links:
   - type: spotify
     url: https://open.spotify.com/artist/6PAt558ZEZl0DmdXlnjMgD

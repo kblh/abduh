@@ -4,6 +4,9 @@ aliases:
   - Aman Aman
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 ---
 
 Aman Aman je španělská skupina sefardské hudby, aktivní zhruba v letech 2003–2007, vzniklá jako vedlejší projekt Mary Arandy a Efréna Lópeze z kapely L'Ham de Foc. Zpracovává sefardské písně z Turecka, Řecka, Bulharska a Maroka. Vydala album Música i cants sefardis d'orient i occident (2006).

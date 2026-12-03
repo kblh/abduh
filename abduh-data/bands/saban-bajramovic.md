@@ -4,6 +4,9 @@ aliases:
   - Saban Bajramovic
 countries:
   - "[[serbia]]"
+location:
+  - 44.23
+  - 20.82
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/%C5%A0aban_Bajramovi%C4%87

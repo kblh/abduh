@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[folk]]"
   - "[[experimental]]"
+location:
+  - 51.13
+  - 10.29
 tags:
   - "[[woman]]"
 image: bands/nico.avif

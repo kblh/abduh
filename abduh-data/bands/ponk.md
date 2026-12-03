@@ -8,6 +8,9 @@ members:
   - Eduard Tomaštík
   - Jakub Nožička
   - Michal Krystýnek
+location:
+  - 49.78
+  - 15.33
 links:
   - type: bandcamp
     url: https://ponktrio.bandcamp.com

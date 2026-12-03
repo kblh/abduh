@@ -4,6 +4,9 @@ aliases:
   - India Martinez
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/India_Mart%C3%ADnez

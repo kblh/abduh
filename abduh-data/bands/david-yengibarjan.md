@@ -4,6 +4,9 @@ aliases:
   - David Yengibarjan
 countries:
   - "[[armenia]]"
+location:
+  - 40.22
+  - 45
 links:
   - type: website
     url: https://info.bmc.hu/en/musicians/1007-yengibarjan-david

@@ -4,6 +4,9 @@ aliases:
   - Bongo Botrako
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/bongo-botrako.avif
 image_source: https://en.wikipedia.org/wiki/Bongo_Botrako
 links:

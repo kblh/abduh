@@ -4,6 +4,9 @@ aliases:
   - Solas
 countries:
   - "[[ireland]]"
+location:
+  - 53.18
+  - -8.01
 image: bands/solas.avif
 image_source: https://www.deezer.com/artist/4127
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[united-kingdom]]"
 styles:
   - "[[folk]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/anna-b-savage.avif
 image_source: https://annabsavage.bandcamp.com
 links:

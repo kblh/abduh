@@ -4,6 +4,9 @@ aliases:
   - Selvaganesh
 countries:
   - "[[india]]"
+location:
+  - 22.93
+  - 79.59
 links:
   - type: wikipedia
     url: https://en.wikipedia.org/wiki/V._Selvaganesh

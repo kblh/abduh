@@ -4,6 +4,9 @@ aliases:
   - Ray Lema
 countries:
   - "[[congo-democratic-republic-of-the-congo-zaire]]"
+location:
+  - -2.85
+  - 23.58
 image: bands/ray-lema.avif
 image_source: https://en.wikipedia.org/wiki/Ray_Lema
 links:

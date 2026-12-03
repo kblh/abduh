@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[vibraphone]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/lionel-hampton.avif
 image_source: https://commons.wikimedia.org/wiki/File:Lionel_Hampton_1948.jpg
 links:

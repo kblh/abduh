@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[czech]]"
   - "[[slovakia]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ghymes.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ghymes_Pilisszentiván_2016.jpg
 wikipedia: https://en.wikipedia.org/wiki/Ghymes

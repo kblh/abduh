@@ -4,6 +4,9 @@ aliases:
   - Marta Sebestyen
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/marta-sebestyen.avif
 image_source: https://www.deezer.com/artist/4089
 links:

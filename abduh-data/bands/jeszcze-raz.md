@@ -6,6 +6,9 @@ countries:
   - "[[canada]]"
 styles:
   - "[[klezmer]]"
+location:
+  - 57.75
+  - -101.57
 links:
   - type: other
     url: https://insideworldmusic.com/library/weekly/aa060203a.htm

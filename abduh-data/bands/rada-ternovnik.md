@@ -4,6 +4,9 @@ aliases:
   - Rada & Ternovnik
 countries:
   - "[[russia]]"
+location:
+  - 61.69
+  - 99.22
 image: bands/rada-ternovnik.avif
 image_source: https://commons.wikimedia.org/wiki/File:Rada_i_Ternovnik_(2018-10-07)_in_Alibi_10.jpg
 links:

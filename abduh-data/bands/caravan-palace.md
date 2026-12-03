@@ -4,6 +4,9 @@ aliases:
   - Caravan Palace
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/caravan-palace.avif
 image_source: https://www.deezer.com/search/caravan-palace
 links:

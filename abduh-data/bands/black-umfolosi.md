@@ -6,6 +6,9 @@ countries:
   - "[[zimbabwe]]"
 styles:
   - "[[a-capella]]"
+location:
+  - -18.91
+  - 29.79
 image: bands/black-umfolosi.avif
 image_source: https://www.deezer.com/artist/1178912
 ---

@@ -4,6 +4,9 @@ aliases:
   - Zulya
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 image: bands/zulya.avif
 image_source: https://commons.wikimedia.org/wiki/File:Zulya_Kamalova_May_99_-1.jpg
 wikipedia: https://en.wikipedia.org/wiki/Zulya_Kamalova

@@ -4,6 +4,9 @@ aliases:
   - Eleftheria Arvanitaki
 countries:
   - "[[greece]]"
+location:
+  - 39.34
+  - 22.56
 image: bands/eleftheria-arvanitaki.avif
 image_source: https://www.deezer.com/search/eleftheria-arvanitaki
 links:

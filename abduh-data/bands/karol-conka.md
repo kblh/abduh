@@ -6,6 +6,9 @@ countries:
   - "[[brasil]]"
 styles:
   - "[[mpb]]"
+location:
+  - -10.81
+  - -53.05
 image: bands/karol-conka.avif
 image_source: https://www.deezer.com/artist/4649515
 links:

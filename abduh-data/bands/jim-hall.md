@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/jim-hall.avif
 image_source: https://open.spotify.com/artist/5pMmqpG3HsoJ6EDDoXGXEr
 links:

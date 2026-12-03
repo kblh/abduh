@@ -4,6 +4,9 @@ aliases:
   - Gadjenko
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/gadjenko.avif
 image_source: https://www.deezer.com/artist/9009274
 ---

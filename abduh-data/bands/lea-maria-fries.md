@@ -6,6 +6,9 @@ countries:
   - "[[switzerland]]"
 styles:
   - "[[jazz]]"
+location:
+  - 46.79
+  - 8.12
 image: bands/lea-maria-fries.avif
 image_source: https://leamariafries.bandcamp.com
 links:

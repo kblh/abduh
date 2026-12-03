@@ -4,6 +4,9 @@ aliases:
   - Malouma
 countries:
   - "[[mauritania]]"
+location:
+  - 20.21
+  - -10.33
 tags:
   - "[[woman]]"
 image: bands/malouma.avif

@@ -7,6 +7,9 @@ countries:
   - "[[mexico]]"
 styles:
   - "[[latin]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/poncho-sanchez.avif
 image_source: https://en.wikipedia.org/wiki/Poncho_Sanchez
 ---

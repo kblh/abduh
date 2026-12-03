@@ -4,6 +4,9 @@ aliases:
   - Tam Tam Orchestra
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/tam-tam-orchestra.avif
 image_source: https://www.deezer.com/artist/14911511
 ---

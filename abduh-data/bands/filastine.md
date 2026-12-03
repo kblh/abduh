@@ -4,6 +4,9 @@ aliases:
   - Filastine
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/filastine.avif
 image_source: https://www.deezer.com/artist/195784
 ---

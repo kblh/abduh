@@ -4,6 +4,9 @@ aliases:
   - Kimbra
 countries:
   - "[[new-zealand]]"
+location:
+  - -43.99
+  - 170.51
 image: bands/kimbra.avif
 image_source: https://www.deezer.com/artist/392150
 links:

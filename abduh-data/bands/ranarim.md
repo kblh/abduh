@@ -4,6 +4,9 @@ aliases:
   - Ranarim
 countries:
   - "[[sweden]]"
+location:
+  - 62.81
+  - 16.6
 image: bands/ranarim.avif
 image_source: https://www.deezer.com/artist/2188571
 links:

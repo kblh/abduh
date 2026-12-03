@@ -5,6 +5,9 @@ aliases:
 countries:
   - "[[india]]"
   - "[[united-kingdom]]"
+location:
+  - 22.93
+  - 79.59
 image: bands/kiran-ahluwalia.avif
 image_source: https://www.deezer.com/artist/259045
 links:

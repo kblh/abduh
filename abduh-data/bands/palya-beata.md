@@ -4,6 +4,9 @@ aliases:
   - Palya Beata
 countries:
   - "[[hungary]]"
+location:
+  - 47.2
+  - 19.36
 image: bands/palya-beata.avif
 image_source: https://commons.wikimedia.org/wiki/File:Bea_Palya_Millenáris_Fogadóban.jpg
 wikipedia: https://en.wikipedia.org/wiki/Beata_Palya

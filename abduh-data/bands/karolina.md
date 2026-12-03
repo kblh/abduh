@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 styles:
   - "[[sephardic]]"
+location:
+  - 31.48
+  - 35
 image: bands/karolina.avif
 image_source: https://commons.wikimedia.org/wiki/File:Karolina_percussion.jpg
 links:

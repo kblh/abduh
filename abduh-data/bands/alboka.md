@@ -4,6 +4,9 @@ aliases:
   - Alboka
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/alboka.avif
 image_source: https://www.deezer.com/artist/97437
 ---

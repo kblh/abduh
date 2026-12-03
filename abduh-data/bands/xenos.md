@@ -4,6 +4,9 @@ aliases:
   - Xenos
 countries:
   - "[[australia]]"
+location:
+  - -25.56
+  - 134.38
 wikipedia: https://en.wikipedia.org/wiki/Xenos_(band)
 ---
 

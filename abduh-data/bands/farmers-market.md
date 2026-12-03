@@ -10,6 +10,9 @@ members:
   - Nils-Olav Johansen
   - Jarle Vespestad
   - Finn Guttormsen
+location:
+  - 64.54
+  - 14.24
 image: bands/farmers-market.avif
 image_source: https://en.wikipedia.org/wiki/Farmers_Market_(band)
 links:

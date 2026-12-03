@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 styles:
   - "[[afrobeat]]"
+location:
+  - 7.93
+  - -1.24
 links:
   - type: other
     url: https://www.musicinafrica.net/directory/yaaba-funk

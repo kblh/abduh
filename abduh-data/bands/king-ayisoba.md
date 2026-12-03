@@ -6,6 +6,9 @@ countries:
   - "[[ghana]]"
 instruments:
   - "[[kologo]]"
+location:
+  - 7.93
+  - -1.24
 image: bands/king-ayisoba.avif
 image_source: https://commons.wikimedia.org/wiki/File:2015-07-03_19-24-30_eurocks.jpg
 wikipedia: https://en.wikipedia.org/wiki/King_Ayisoba

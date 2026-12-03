@@ -4,6 +4,9 @@ aliases:
   - Brigitte Fontaine
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/brigitte-fontaine.avif
 image_source: https://commons.wikimedia.org/wiki/File:Brigitte_Fontaine_20100330_Salon_du_livre_de_Paris_5.jpg
 links:

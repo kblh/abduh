@@ -8,6 +8,9 @@ styles:
   - "[[jazz]]"
 instruments:
   - "[[oud]]"
+location:
+  - 31.48
+  - 35
 image: bands/amos-hoffman.avif
 image_source: https://www.deezer.com/artist/112127
 ---

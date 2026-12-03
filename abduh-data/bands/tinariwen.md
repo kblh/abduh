@@ -6,6 +6,9 @@ countries:
   - "[[mali]]"
 styles:
   - "[[tuareg]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/tinariwen.avif
 image_source: https://commons.wikimedia.org/wiki/File:Tinariwen-Bardentreffen_2010.jpg
 links:

@@ -6,6 +6,9 @@ countries:
   - "[[south-africa]]"
 instruments:
   - "[[trumpet]]"
+location:
+  - -28.96
+  - 25.12
 image: bands/hugh-masekela.avif
 image_source: https://www.deezer.com/artist/6796
 links:

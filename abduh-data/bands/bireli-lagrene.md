@@ -4,6 +4,9 @@ aliases:
   - Bireli Lagrene
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/bireli-lagrene.avif
 image_source: https://commons.wikimedia.org/wiki/File:Bireli_aux_Granges_le_26.08.06.jpg
 wikipedia: https://en.wikipedia.org/wiki/Bir%C3%A9li_Lagr%C3%A8ne

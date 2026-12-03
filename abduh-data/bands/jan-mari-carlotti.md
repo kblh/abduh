@@ -4,6 +4,9 @@ aliases:
   - Jan-Mari Carlotti
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/jan-mari-carlotti.avif
 image_source: https://commons.wikimedia.org/wiki/File:Jean-Marie_Carlotti.jpg
 links:

@@ -4,6 +4,9 @@ aliases:
   - Mounira Mitchala
 countries:
   - "[[chad]]"
+location:
+  - 15.33
+  - 18.58
 tags:
   - "[[woman]]"
 links:

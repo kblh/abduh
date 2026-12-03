@@ -4,6 +4,9 @@ aliases:
   - Senor Coconut
 countries:
   - "[[chile]]"
+location:
+  - -37.34
+  - -71.67
 image: bands/senor-coconut.avif
 image_source: https://en.wikipedia.org/wiki/Señor_Coconut
 links:

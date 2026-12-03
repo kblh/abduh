@@ -6,6 +6,9 @@ countries:
   - "[[argentina]]"
 styles:
   - "[[cumbia]]"
+location:
+  - -35.22
+  - -65.15
 image: bands/axel-krygier.avif
 image_source: https://www.womex.com/virtual/soyouz_folklore_1/axel_krygier
 links:

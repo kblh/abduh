@@ -4,6 +4,9 @@ aliases:
   - Waaberi
 countries:
   - "[[somalia]]"
+location:
+  - 4.75
+  - 45.73
 wikipedia: https://en.wikipedia.org/wiki/Waaberi
 ---
 

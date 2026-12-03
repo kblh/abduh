@@ -9,6 +9,9 @@ styles:
   - "[[blues]]"
 instruments:
   - "[[ardin]]"
+location:
+  - 20.21
+  - -10.33
 tags:
   - "[[woman]]"
   - "[[griot]]"

@@ -7,6 +7,9 @@ countries:
   - "[[usa]]"
 instruments:
   - "[[perc]]"
+location:
+  - 9.55
+  - 8
 image: bands/babatunde-olatunji.avif
 image_source: https://www.deezer.com/artist/1293080
 links:

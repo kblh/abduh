@@ -4,6 +4,9 @@ aliases:
   - Ida Kelarova a Jazz Famelija & Guests
 countries:
   - "[[czech]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ida-kelarova-a-jazz-famelija-guests.avif
 image_source: https://commons.wikimedia.org/wiki/File:Ida_Kelarova.jpg
 links:

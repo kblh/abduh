@@ -6,6 +6,9 @@ countries:
   - "[[france]]"
 styles:
   - "[[cumbia]]"
+location:
+  - 46.61
+  - 2.34
 tags:
   - "[[marseille]]"
 ---

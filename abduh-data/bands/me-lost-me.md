@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[folk]]"
   - "[[experimental]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/me-lost-me.avif
 image_source: https://melostme.bandcamp.com
 links:

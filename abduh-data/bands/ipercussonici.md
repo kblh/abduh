@@ -6,6 +6,9 @@ countries:
   - "[[italy]]"
 styles:
   - "[[pizzica]]"
+location:
+  - 43.47
+  - 12.22
 links:
   - type: other
     url: https://www.rockit.it/ipercussonici/biografia

@@ -6,6 +6,9 @@ countries:
   - "[[burkina-faso]]"
 styles:
   - "[[rap]]"
+location:
+  - 12.31
+  - -1.78
 image: bands/art-melody.avif
 image_source: https://www.google.com/search?q=Art+Melody
 ---

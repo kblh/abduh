@@ -4,6 +4,9 @@ aliases:
   - Aronas
 countries:
   - "[[new-zealand]]"
+location:
+  - -43.99
+  - 170.51
 image: bands/aronas.avif
 image_source: https://www.deezer.com/artist/64581
 links:

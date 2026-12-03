@@ -4,6 +4,9 @@ aliases:
   - Auli
 countries:
   - "[[latvia-lotyssko]]"
+location:
+  - 56.81
+  - 24.83
 image: bands/auli.avif
 image_source: https://www.deezer.com/search/auli
 links:

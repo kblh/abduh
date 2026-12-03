@@ -4,6 +4,9 @@ aliases:
   - Son de Seu
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/son-de-seu.avif
 image_source: https://en.wikipedia.org/wiki/SonDeSeu
 links:

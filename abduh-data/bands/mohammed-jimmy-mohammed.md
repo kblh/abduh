@@ -4,6 +4,9 @@ aliases:
   - Mohammed Jimmy Mohammed
 countries:
   - "[[ethiopia]]"
+location:
+  - 8.65
+  - 39.55
 image: bands/mohammed-jimmy-mohammed.avif
 image_source: https://www.deezer.com/artist/13415983
 ---

@@ -4,6 +4,9 @@ aliases:
   - Maddy Prior & Tim Hart
 countries:
   - "[[united-kingdom]]"
+location:
+  - 53.88
+  - -2.66
 image: bands/maddy-prior-tim-hart.avif
 image_source: https://www.deezer.com/artist/112177
 ---

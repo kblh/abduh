@@ -4,6 +4,9 @@ aliases:
   - Norig
 countries:
   - "[[france]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/norig.avif
 image_source: https://www.deezer.com/search/norig
 ---

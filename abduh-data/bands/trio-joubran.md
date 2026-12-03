@@ -6,6 +6,9 @@ countries:
   - "[[israel]]"
 instruments:
   - "[[oud]]"
+location:
+  - 31.48
+  - 35
 image: bands/trio-joubran.avif
 image_source: https://www.deezer.com/artist/56203
 links:

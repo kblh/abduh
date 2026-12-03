@@ -4,6 +4,9 @@ aliases:
   - Habib Koite
 countries:
   - "[[mali]]"
+location:
+  - 17.27
+  - -3.54
 image: bands/habib-koite.avif
 image_source: https://www.deezer.com/artist/68430
 links:

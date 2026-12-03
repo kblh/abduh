@@ -4,6 +4,9 @@ aliases:
   - Jarabe De Palo
 countries:
   - "[[spain]]"
+location:
+  - 40.35
+  - -3.62
 image: bands/jarabe-de-palo.avif
 image_source: https://www.deezer.com/artist/5678
 ---
