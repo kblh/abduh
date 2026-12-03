@@ -109,6 +109,10 @@ export function countryLinks(store, ids = []) {
   }));
 }
 
+export function mapLink(id) {
+  return h('a', { class: 'stamp-link map-link-btn', href: buildHash('map', { query: { band: id } }), 'aria-label': 'Poloha na mapě' }, 'MAPA');
+}
+
 export function graphLink(kind, id) {
   return h('a', { class: 'stamp-link graph-link', href: buildHash('graph', { kind, id }), 'aria-label': 'Graf souvislostí' }, 'GRAF');
 }

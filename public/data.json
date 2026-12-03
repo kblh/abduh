@@ -2201,8 +2201,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Ani DiFranco je americká písničkářka a kytaristka z Buffala ve státě New York. Hraje akustický folk s prvky rocku, funku a jazzu, známá je energickým kytarovým stylem a angažovanými texty. Od začátku 90. let vydává u vlastního labelu Righteous Babe Records a patří k ikonám nezávislé hudební scény.\n",
-      "rank": 7
+      "body": "Ani DiFranco je americká písničkářka a kytaristka z Buffala ve státě New York. Hraje akustický folk s prvky rocku, funku a jazzu, známá je energickým kytarovým stylem a angažovanými texty. Od začátku 90. let vydává u vlastního labelu Righteous Babe Records a patří k ikonám nezávislé hudební scény.\n"
     },
     {
       "id": "aniada-a-noar",
@@ -11796,8 +11795,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Floex, vlastním jménem Tomáš Dvořák, je pražský klarinetista, skladatel a producent, narozený 1978. Proslavil se hudbou k hrám studia Amanita Design, například Samorost 2 a Machinarium, a od roku 2013 vydává u labelu Denovali. Mezi jeho alba patří Zorya a A Portrait of John Doe.\n",
-      "rank": 8
+      "body": "Floex, vlastním jménem Tomáš Dvořák, je pražský klarinetista, skladatel a producent, narozený 1978. Proslavil se hudbou k hrám studia Amanita Design, například Samorost 2 a Machinarium, a od roku 2013 vydává u labelu Denovali. Mezi jeho alba patří Zorya a A Portrait of John Doe.\n"
     },
     {
       "id": "flook",
@@ -13832,6 +13830,10 @@
       "styles": [
         "electronic"
       ],
+      "location": [
+        51.13,
+        10.29
+      ],
       "tags": [
         "berlin"
       ],
@@ -13844,8 +13846,9 @@
         }
       ],
       "added": "2026-12-01",
+      "modified": "2026-12-03",
       "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n",
-      "rank": 1
+      "rank": 0
     },
     {
       "id": "hakan-vreskala",
@@ -13966,8 +13969,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Hannah Peel je britská skladatelka a hudebnice, která vyrostla v Severním Irsku. Pracuje se syntezátory, orchestrálními aranžemi a nezvyklými nástroji a propojuje elektroniku s klasickou a folkovou tradicí.\n",
-      "rank": 9
+      "body": "Hannah Peel je britská skladatelka a hudebnice, která vyrostla v Severním Irsku. Pracuje se syntezátory, orchestrálními aranžemi a nezvyklými nástroji a propojuje elektroniku s klasickou a folkovou tradicí.\n"
     },
     {
       "id": "hans-ludemann-trio-ivoire",
@@ -14101,8 +14103,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Hatis Noit je japonská vokalistka a skladatelka žijící v Londýně. Její hudba stojí na hlasu: v živém vystoupení ho vrství pomocí looperu, zpívá bez textů a čerpá z tradičního japonského zpěvu i z evropské sborové tradice. Vydává u labelu Erased Tapes.\n",
-      "rank": 10
+      "body": "Hatis Noit je japonská vokalistka a skladatelka žijící v Londýně. Její hudba stojí na hlasu: v živém vystoupení ho vrství pomocí looperu, zpívá bez textů a čerpá z tradičního japonského zpěvu i z evropské sborové tradice. Vydává u labelu Erased Tapes.\n"
     },
     {
       "id": "haydamaky",
@@ -16176,7 +16177,7 @@
       ],
       "modified": "2026-11-28",
       "body": "Americká písničkářka, harfenistka a herečka (nar. 1982). Po dvou svépomocně vydaných EP podepsala smlouvu s nezávislým labelem Drag City; debutové album The Milk-Eyed Mender vyšlo roku 2004. Širší pozornost získala albem Ys (2006) a pokračovala deskami Have One on Me (2010) a Divers (2015).\n",
-      "rank": 4
+      "rank": 10
     },
     {
       "id": "joanne-shenandoah",
@@ -18023,7 +18024,7 @@
       ],
       "added": "2026-11-27",
       "body": "King Crimson vznikli jako druhá sestava skupiny Giles, Giles & Fripp a bývají označováni za vůbec první progresivní rockovou kapelu, hlavně kvůli debutu z roku 1969. Kytarista [[robert-fripp|Robert Fripp]] ji více než padesát let neustále přestavoval: kapela obvykle vydala několik alb během krátké doby, rozpadla se a znovu se sestavila v jiné podobě. Rozsahem progresivních stylů, od jazzrocku přes industriální hudbu až po metal, překonává téměř každého.\n",
-      "rank": 5
+      "rank": 11
     },
     {
       "id": "king-mensah",
@@ -19162,6 +19163,10 @@
         "folk",
         "electronic"
       ],
+      "location": [
+        43.47,
+        12.22
+      ],
       "tags": [
         "woman"
       ],
@@ -19174,8 +19179,9 @@
         }
       ],
       "added": "2026-11-30",
+      "modified": "2026-12-03",
       "body": "Italská zpěvačka a autorka, která spojuje jihoitalskou lidovou tradici s elektronikou a latinskými vlivy. Album Furèsta vyšlo roku 2025.\n",
-      "rank": 3
+      "rank": 1
     },
     {
       "id": "la-olla-express",
@@ -24798,8 +24804,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Naïssam Jalal je francouzsko-syrská flétnistka, hráčka na nej, skladatelka a zpěvačka narozená v Paříži. Spojuje jazz s arabskou hudební tradicí a ve své tvorbě se věnuje i politickým a společenským tématům. Vede vlastní soubor Rhythms of Resistance.\n",
-      "rank": 11
+      "body": "Naïssam Jalal je francouzsko-syrská flétnistka, hráčka na nej, skladatelka a zpěvačka narozená v Paříži. Spojuje jazz s arabskou hudební tradicí a ve své tvorbě se věnuje i politickým a společenským tématům. Vede vlastní soubor Rhythms of Resistance.\n"
     },
     {
       "id": "najma",
@@ -28691,8 +28696,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Robert Fripp je anglický kytarista a skladatel, zakladatel a dlouholetý vůdce skupiny [[king-crimson|King Crimson]]. Mimo ni se věnuje sólové a experimentální tvorbě, například ambientním kytarovým smyčkám.\n",
-      "rank": 6
+      "body": "Robert Fripp je anglický kytarista a skladatel, zakladatel a dlouholetý vůdce skupiny [[king-crimson|King Crimson]]. Mimo ni se věnuje sólové a experimentální tvorbě, například ambientním kytarovým smyčkám.\n"
     },
     {
       "id": "robert-johnson",
@@ -30390,6 +30394,10 @@
       "styles": [
         "blues"
       ],
+      "location": [
+        39.5,
+        -99.06
+      ],
       "image": "img/bands/seth-lee-jones.avif",
       "image_source": "https://www.guitarworld.com/features/seth-lee-jones-tulsa-custom",
       "links": [
@@ -30399,8 +30407,9 @@
         }
       ],
       "added": "2026-12-02",
+      "modified": "2026-12-03",
       "body": "Kytarista, zpěvák a kytarový mistr z Tulsy v Oklahomě, který spojuje elektrické blues s rootsovými a countryovými vlivy. Vlastní kytary také staví a opravuje. Nahrává u labelu Horton Records, album Tulsa Custom natočil v triu s basou a bicími.\n",
-      "rank": 0
+      "rank": 2
     },
     {
       "id": "seu-jorge",
@@ -31077,6 +31086,10 @@
         "jazz",
         "folk"
       ],
+      "location": [
+        48.73,
+        19.51
+      ],
       "tags": [
         "woman"
       ],
@@ -31089,8 +31102,9 @@
         }
       ],
       "added": "2026-11-30",
+      "modified": "2026-12-03",
       "body": "Slovenská zpěvačka, písničkářka a multiinstrumentalistka. Její projekt Bardo (2018) stojí na slovenských textech a folkových vlivech, kapela Mammatus míchá alternativní jazz s příměsí psychedelie.\n",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "sissokho-yakhouba",
@@ -31484,6 +31498,10 @@
         "Rafiq Bhatia",
         "Ian Chang"
       ],
+      "location": [
+        39.5,
+        -99.06
+      ],
       "image": "img/bands/son-lux.avif",
       "image_source": "https://sonlux.bandcamp.com",
       "links": [
@@ -31497,7 +31515,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Son Lux vznikl kolem roku 2008 v New Yorku jako sólový projekt Ryana Lotta. Od roku 2015 je z něj trio s kytaristou Rafiqem Bhatiou a bubeníkem Ianem Changem. Skupina složila hudbu k filmu Všechno, všude, najednou, který získal nominaci na Oscara.\n"
+      "modified": "2026-12-03",
+      "body": "Son Lux vznikl kolem roku 2008 v New Yorku jako sólový projekt Ryana Lotta. Od roku 2015 je z něj trio s kytaristou Rafiqem Bhatiou a bubeníkem Ianem Changem. Skupina složila hudbu k filmu Všechno, všude, najednou, který získal nominaci na Oscara.\n",
+      "rank": 4
     },
     {
       "id": "sonantes",
@@ -32512,6 +32532,10 @@
       "styles": [
         "electronic"
       ],
+      "location": [
+        36.02,
+        136.88
+      ],
       "image": "img/bands/takeo-watanabe.avif",
       "image_source": "https://takeowatanabe.bandcamp.com",
       "links": [
@@ -32521,7 +32545,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "TAKEO WATANABE je japonský hudební projekt, který vychází z ambientních aktivit v přírodě. Převážně znovu zpracovává zvukové záznamy z venkovního prostředí a vydává nahrávky venkovních vystoupení. Cílem je hudba propojená s okolním prostředím.\n"
+      "modified": "2026-12-03",
+      "body": "TAKEO WATANABE je japonský hudební projekt, který vychází z ambientních aktivit v přírodě. Převážně znovu zpracovává zvukové záznamy z venkovního prostředí a vydává nahrávky venkovních vystoupení. Cílem je hudba propojená s okolním prostředím.\n",
+      "rank": 5
     },
     {
       "id": "taksim-trio",
@@ -34112,8 +34138,14 @@
         "Valentina Magaletti",
         "Tom Relleen"
       ],
+      "location": [
+        53.88,
+        -2.66
+      ],
       "added": "2026-11-27",
-      "body": "Tomaga bylo londýnské experimentální duo, které od roku 2013 tvořili bubenice Valentina Magaletti a multiinstrumentalista Tom Relleen. Vydali šest alb a sedmé, závěrečné Intimate Immensity (2021), dokončili těsně před Relleenovou smrtí v srpnu 2020.\n"
+      "modified": "2026-12-03",
+      "body": "Tomaga bylo londýnské experimentální duo, které od roku 2013 tvořili bubenice Valentina Magaletti a multiinstrumentalista Tom Relleen. Vydali šest alb a sedmé, závěrečné Intimate Immensity (2021), dokončili těsně před Relleenovou smrtí v srpnu 2020.\n",
+      "rank": 6
     },
     {
       "id": "tomas-gubitsch",
@@ -34155,6 +34187,10 @@
         "experimental",
         "folk"
       ],
+      "location": [
+        49.78,
+        15.33
+      ],
       "image": "img/bands/tomas-niesner.avif",
       "image_source": "https://tomniesner.bandcamp.com",
       "links": [
@@ -34164,7 +34200,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Tomáš Niesner je český kytarista a zvukový umělec pocházející z Přerova. Pohybuje se na pomezí akustické kytary hrané prstovou technikou, ambientní a experimentální hudby. K jeho deskám patří Aurora (2021) a Bečvou (2022), inspirovaná řekou u jeho rodiště.\n"
+      "modified": "2026-12-03",
+      "body": "Tomáš Niesner je český kytarista a zvukový umělec pocházející z Přerova. Pohybuje se na pomezí akustické kytary hrané prstovou technikou, ambientní a experimentální hudby. K jeho deskám patří Aurora (2021) a Bečvou (2022), inspirovaná řekou u jeho rodiště.\n",
+      "rank": 7
     },
     {
       "id": "tomas-san-miguel-txalaparta",
@@ -35297,6 +35335,10 @@
       "styles": [
         "electronic"
       ],
+      "location": [
+        49.78,
+        15.33
+      ],
       "image": "img/bands/ursula-sereghy.avif",
       "image_source": "https://ursulasereghy.bandcamp.com",
       "links": [
@@ -35306,7 +35348,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Ursula Sereghy je pražská elektronická producentka a instrumentalistka. Debutovala EP OK Box (2021) a následně vydala EP Cordial. V roce 2022 získala cenu Vinyl Award jako objev roku.\n"
+      "modified": "2026-12-03",
+      "body": "Ursula Sereghy je pražská elektronická producentka a instrumentalistka. Debutovala EP OK Box (2021) a následně vydala EP Cordial. V roce 2022 získala cenu Vinyl Award jako objev roku.\n",
+      "rank": 8
     },
     {
       "id": "uusikuu",
@@ -35474,6 +35518,10 @@
         "Valentina Magaletti",
         "Susumu Mukai"
       ],
+      "location": [
+        53.88,
+        -2.66
+      ],
       "image": "img/bands/vanishing-twin.avif",
       "image_source": "https://vanishingtwinmusic.bandcamp.com",
       "links": [
@@ -35487,7 +35535,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Vanishing Twin je londýnská experimentální kapela, kterou kolem roku 2015 založila zpěvačka a multiinstrumentalistka Cathy Lucas, dříve členka Fanfarlo. Hudba míchá psychedelii, jazz a retro-futuristický pop. Mezi alba patří Choose Your Own Adventure, The Age of Immunology, Ookii Gekkou a Afternoon X.\n"
+      "modified": "2026-12-03",
+      "body": "Vanishing Twin je londýnská experimentální kapela, kterou kolem roku 2015 založila zpěvačka a multiinstrumentalistka Cathy Lucas, dříve členka Fanfarlo. Hudba míchá psychedelii, jazz a retro-futuristický pop. Mezi alba patří Choose Your Own Adventure, The Age of Immunology, Ookii Gekkou a Afternoon X.\n",
+      "rank": 9
     },
     {
       "id": "varttina",

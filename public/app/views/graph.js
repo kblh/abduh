@@ -3,6 +3,7 @@ import { initials } from '../ui/components.js';
 import { buildGraph } from '../graph/graph.js';
 import { layoutRadial } from '../graph/layout.js';
 import { attachPanZoom } from '../graph/pan-zoom.js';
+import { setKMax, K_MAX } from '../graph/viewport.js';
 import { buildHash } from '../router.js';
 import { prettyStyle } from '../text.js';
 
@@ -34,6 +35,7 @@ function nodeEl(n, p, store, i) {
 }
 
 export function render({ store, params }) {
+  setKMax(K_MAX);
   const { kind, id } = params;
   const group = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' }[kind];
   const entity = store.byId[group].get(id);

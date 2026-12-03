@@ -1,7 +1,10 @@
 // Pure transform math. T = { x, y, k }: screen = world * k + (x, y).
 export const K_MIN = 0.25;
 export const K_MAX = 3;
-const clamp = (k) => Math.min(K_MAX, Math.max(K_MIN, k));
+let kMax = K_MAX;
+// the map view needs a deeper zoom than the graph
+export const setKMax = (k) => { kMax = k; };
+const clamp = (k) => Math.min(kMax, Math.max(K_MIN, k));
 
 export function zoomAt(t, factor, px, py) {
   const k = clamp(t.k * factor);

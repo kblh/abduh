@@ -1,5 +1,5 @@
 import { h } from '../ui/dom.js';
-import { articleRow, bandRow, cdCard, chip, graphLink, countryLinks, initials, linkButtons, placeholderCard, prose, sectionTitle } from '../ui/components.js';
+import { articleRow, bandRow, cdCard, chip, graphLink, mapLink, countryLinks, initials, linkButtons, placeholderCard, prose, sectionTitle } from '../ui/components.js';
 import { prettyStyle, stripWikilinks } from '../text.js';
 import { CONTINENTS } from '../labels.js';
 
@@ -56,7 +56,7 @@ export function render({ store, params, today }) {
         h('h1', { class: 'detail-title' }, band.name),
         countryLinks(store, band.countries ?? []),
         band.links?.length ? linkButtons(band.links) : null,
-        h('p', null, graphLink('band', band.id)))),
+        h('p', { class: 'stamp-links' }, graphLink('band', band.id), Array.isArray(band.location) ? mapLink(band.id) : null))),
     bio || members ? h('div', { class: 'two-col' }, bio ? h('div', null, sectionTitle('O kapele'), bio) : h('div'), members) : null,
     h('div', { class: sideBox ? 'two-col' : null },
       h('div', null, sectionTitle('Diskografie', `${cds.length} CD`, 'cds'),

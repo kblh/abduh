@@ -11,6 +11,9 @@ members:
   - Cathy Lucas
   - Valentina Magaletti
   - Susumu Mukai
+location:
+  - 53.88
+  - -2.66
 image: bands/vanishing-twin.avif
 image_source: https://vanishingtwinmusic.bandcamp.com
 links:

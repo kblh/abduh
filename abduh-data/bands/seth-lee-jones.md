@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[blues]]"
+location:
+  - 39.5
+  - -99.06
 image: bands/seth-lee-jones.avif
 image_source: https://www.guitarworld.com/features/seth-lee-jones-tulsa-custom
 links:

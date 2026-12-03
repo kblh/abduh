@@ -6,7 +6,7 @@ import { loadData, buildStore } from './store.js';
 import { buildIndex } from './search.js';
 
 // order matches the tiles on the home page; the logo leads home
-const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles']];
+const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles'], ['map', 'Mapa', '#/map']];
 const SECTION = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles', search: 'search' };
 const GRAPH_GROUP = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' };
 const DETAIL_GROUP = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles' };

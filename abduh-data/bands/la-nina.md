@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[folk]]"
   - "[[electronic]]"
+location:
+  - 43.47
+  - 12.22
 tags:
   - "[[woman]]"
 image: bands/la-nina.avif

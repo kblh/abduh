@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[jazz]]"
   - "[[folk]]"
+location:
+  - 48.73
+  - 19.51
 tags:
   - "[[woman]]"
 image: bands/sisa-feher.avif

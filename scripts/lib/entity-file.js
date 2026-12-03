@@ -4,7 +4,7 @@ import YAML from 'yaml';
 
 export const TYPES = ['band', 'cd', 'shelf', 'country', 'style', 'instrument', 'tag', 'article'];
 export const DIRS = { band: 'bands', cd: 'cds', shelf: 'shelves', country: 'countries', style: 'styles', instrument: 'instruments', tag: 'tags', article: 'articles' };
-export const KEY_ORDER = ['name', 'aliases', 'continent', 'flag', 'icon', 'bands', 'cds', 'countries', 'year', 'label', 'styles', 'instruments', 'members', 'tags', 'source', 'author', 'published', 'text', 'image', 'image_source', 'bandcamp_id', 'links', 'added', 'modified'];
+export const KEY_ORDER = ['name', 'aliases', 'continent', 'flag', 'icon', 'bands', 'cds', 'countries', 'year', 'label', 'styles', 'instruments', 'members', 'location', 'tags', 'source', 'author', 'published', 'text', 'image', 'image_source', 'bandcamp_id', 'links', 'added', 'modified'];
 
 // Fields that hold references to other entities. On disk they are Obsidian wikilinks
 // ("[[mali]]"); in memory (validate, build, add-entity) they are plain ids.

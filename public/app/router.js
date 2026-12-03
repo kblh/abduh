@@ -14,6 +14,7 @@ export function parseHash(hash) {
     const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
     if (seg.length === 0) return { route: 'home', id: null, query };
     if (seg[0] === 'search' && seg.length === 1) return { route: 'search', id: null, query };
+    if (seg[0] === 'map' && seg.length === 1) return { route: 'map', id: null, query };
     if (Object.hasOwn(LISTS, seg[0])) {
       if (seg.length === 1) return { route: seg[0], id: null, query };
       if (seg.length === 2) return { route: LISTS[seg[0]], id: seg[1], query };
@@ -30,7 +31,7 @@ export function buildHash(route, { id, kind, query = {} } = {}) {
     const list = Object.entries(GRAPHABLE).find(([, one]) => one === kind)?.[0];
     return `#/${list}/${encodeURIComponent(id)}/graph`;
   }
-  const seg = route === 'home' ? '' : route === 'search' ? 'search'
+  const seg = route === 'home' ? '' : route === 'search' ? 'search' : route === 'map' ? 'map'
     : Object.entries(LISTS).find(([, one]) => one === route)?.[0] ?? route;
   const q = Object.entries(query).filter(([, v]) => v !== '' && v != null)
     .map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`).join('&');

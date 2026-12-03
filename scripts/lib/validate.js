@@ -41,6 +41,10 @@ export function validate(entities, opts = {}) {
       }
     }
     if (e.type === 'band') {
+      const loc = e.fields.location;
+      if (loc !== undefined && !(Array.isArray(loc) && loc.length === 2 && loc.every(Number.isFinite) && Math.abs(loc[0]) <= 90 && Math.abs(loc[1]) <= 180)) {
+        errors.push(`${label}: location must be [lat, lng]`);
+      }
       for (const m of e.fields.members ?? []) {
         const t = typeof m === 'string' ? m.match(/^\[\[([^\]|#]+)\]\]$/)?.[1].trim() : null;
         if (t && !ids.band.has(t.split('/').pop())) errors.push(`${label}: members refers to unknown band "${t}"`);

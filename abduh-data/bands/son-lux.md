@@ -13,6 +13,9 @@ members:
   - Ryan Lott
   - Rafiq Bhatia
   - Ian Chang
+location:
+  - 39.5
+  - -99.06
 image: bands/son-lux.avif
 image_source: https://sonlux.bandcamp.com
 links:

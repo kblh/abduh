@@ -7,6 +7,9 @@ countries:
 styles:
   - "[[experimental]]"
   - "[[folk]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/tomas-niesner.avif
 image_source: https://tomniesner.bandcamp.com
 links:

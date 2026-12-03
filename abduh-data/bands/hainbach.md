@@ -6,6 +6,9 @@ countries:
   - "[[germany]]"
 styles:
   - "[[electronic]]"
+location:
+  - 51.13
+  - 10.29
 tags:
   - "[[berlin]]"
 image: bands/hainbach.avif

@@ -6,6 +6,9 @@ countries:
   - "[[japan]]"
 styles:
   - "[[electronic]]"
+location:
+  - 36.02
+  - 136.88
 image: bands/takeo-watanabe.avif
 image_source: https://takeowatanabe.bandcamp.com
 links:

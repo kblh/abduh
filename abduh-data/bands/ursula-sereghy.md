@@ -6,6 +6,9 @@ countries:
   - "[[czech]]"
 styles:
   - "[[electronic]]"
+location:
+  - 49.78
+  - 15.33
 image: bands/ursula-sereghy.avif
 image_source: https://ursulasereghy.bandcamp.com
 links:
