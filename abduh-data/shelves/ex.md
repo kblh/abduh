@@ -25,6 +25,7 @@ bands:
   - "[[arushi-jain]]"
   - "[[takeo-watanabe]]"
   - "[[hatis-noit]]"
+  - "[[katarina-gryvul]]"
 cds:
   - "[[dewey-martino-los-desamores-de-dewey-martino]]"
   - "[[goya-gumbani-bean-pie]]"

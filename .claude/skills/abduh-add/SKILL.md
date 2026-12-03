@@ -18,7 +18,7 @@ Vstupem je URL (Spotify, Bandcamp, web) nebo jméno.
    - **Existuje:** přečti soubor a doplň **vše, co chybí** přes `--merge` (odkazy, obrázek, bio, členové). `--merge` doplňuje jen prázdná pole, nic nepřepisuje, takže se na něj nemusíš ptát. Pak pokračuj bodem 6 a zeptej se na dosud nezařazená alba.
    - **Neexistuje:** založ nový záznam.
 3. **Odkazy:** najdi kapelu na Spotify i Bandcampu (a případně web, Wikipedie). Přidej jen ty, u kterých jsi si jistý, že jde o stejného umělce. Typy: spotify, bandcamp, apple-music, youtube, website, wikipedia, discogs, other (`node scripts/extract-links.js < text`).
-4. **Obrázek:** najdi kandidáty (Wikimedia Commons, tisková fotka na webu kapely, Bandcamp). **Předlož je uživateli (URL, zdroj, licence) a použij až po schválení.** Pak `node scripts/add-image.js band <id> <url|soubor> --source <stránka>` (AVIF 400×400). Když stažení selže, stáhni soubor `curl -sL -A "Mozilla/5.0"` a předej lokální cestu. Existující obrázek `add-image` nepřepíše (`--force` jen na výslovné přání).
+4. **Obrázek:** najdi kandidáty (Wikimedia Commons, tisková fotka na webu kapely, Bandcamp). **Vhodný obrázek (jasně ta správná kapela, slušné rozlišení) použij rovnou, bez potvrzení; uživatel ho může později vyměnit.** V shrnutí uveď URL, zdroj a licenci a nabídni výměnu. Nenajdeš-li vhodný, vynech ho. Použij `node scripts/add-image.js band <id> <url|soubor> --source <stránka>` (AVIF 400×400). Když stažení selže, stáhni soubor `curl -sL -A "Mozilla/5.0"` a předej lokální cestu. Existující obrázek `add-image` nepřepíše (`--force` jen na výslovné přání).
 5. **Bio:** najdi krátké bio (2–4 věty, Wikipedie, Bandcamp, Spotify „About"), **přelož ho do češtiny** a vlastními slovy shrň. Zapiš do pole `body` (viz příklad). Existující bio nepřepisuj.
 6. **Alba:** najdi alba (MusicBrainz release groups typu album, Bandcamp, Spotify), odeber ta, která už jsou v databázi (`ls abduh-data/cds | grep ^<id>-`), a **zeptej se, která chce uživatel zařadit** (viz „Interaktivní rozhodování"). Vybraná alba zařaď podle „Přidání alba".
 7. **Členové** (u kapely, ne u sólisty): vyhledej členy (Wikipedie, MusicBrainz) a dej je do `members` jako jména. Člen, který už je v databázi jako samostatná kapela/umělec (stejné jméno bez ohledu na velikost písmen a diakritiku), se **sám propojí** odkazem (`"[[id]]"`, na webu je to odkaz). Platí to i obráceně: když **založíš novou kapelu**, kterou jiná kapela uvádí jen jako textové jméno člena, `add-entity` ji tam nahradí odkazem a vypíše ID upravených kapel v poli `linked` (zmiň je v shrnutí). Při `--merge` se zpětně nelinkuje. Nic dalšího dělat nemusíš.
@@ -52,8 +52,8 @@ Vstupem je URL (Spotify, Bandcamp, web), nebo se tento postup volá z „Přidá
 
 ## Interaktivní rozhodování
 
-Výběr alb i schválení obrázku předlož přehledně. Vždy funguje tabulka v textu: **Název | Rok | Vydavatel | Obal (URL) | Už v databázi**.
-- Je-li dostupný nástroj `AskUserQuestion` (Claude Code, Claude Desktop), použij ho: pro alba `multiSelect` s položkami „Název (rok)", pro obrázky jednu volbu s kandidáty. Náhled (`preview`) je jen text, obrázky v něm nejsou.
+Výběr alb předlož přehledně. Vždy funguje tabulka v textu: **Název | Rok | Vydavatel | Obal (URL) | Už v databázi**.
+- Je-li dostupný nástroj `AskUserQuestion` (Claude Code, Claude Desktop), použij ho: pro alba `multiSelect` s položkami „Název (rok)". Náhled (`preview`) je jen text, obrázky v něm nejsou.
 - Chce-li uživatel vidět obaly a zaškrtávat je, můžeš ve Claude Desktop vytvořit stránku jako Artifact (tabulka s obaly z Cover Art Archive a zaškrtávátka). Výběr se ale musí vrátit zpět do konverzace; ověř, že to nástroj v dané verzi umí, jinak použij textovou tabulku.
 - Bez odpovědi nic nezařazuj.
 
@@ -78,7 +78,7 @@ Jedna poznámka může obsahovat více odkazů.
 - **Nikdy nepoužívej `--force`** (přepsal by existující entitu). Doplnění chybějících polí dělá `--merge`.
 - `--merge` doplňuje jen prázdná pole; u `links`, `members` a `tags` připojí nové položky, existující nechá; bio a ostatní vyplněná pole nepřepíše.
 - Výměna už existujícího obrázku (`add-image --force`) jen na výslovné přání uživatele.
-- Obrázek kapely se použije až po schválení; obal alba se použije rovnou. Obrázky nejsou povinné.
+- Obrázek kapely i obal alba se použijí rovnou, bez schvalování (uživatel je může později vyměnit; viz `--force`). Obrázky nejsou povinné.
 - Ve sbírce jsou ID unikátní napříč všemi typy (kapela a tag nemohou mít stejné ID).
 - Styl nebo nástroj, který neexistuje, jde založit přes `add-entity.js` (`{"type":"instrument","fields":{"name":"txalaparta"},"body":"popis česky"}`, u stylu `"type":"style"`). Zakládej je jen na žádost uživatele nebo když je nutně potřebuješ; u kapely jinak nevymýšlej styl.
 - Nástroje mají jen `name`, popis (`body`, česky, vlastními slovy) a volitelně obrázek: `node scripts/add-image.js instrument <id> <url|soubor> --source <stránka>`. Emoji se nepoužívají.

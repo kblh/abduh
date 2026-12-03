@@ -50670,7 +50670,7 @@
       "added": "2026-11-25",
       "modified": "2026-12-02",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "ex",
@@ -50697,7 +50697,8 @@
         "holly-herndon",
         "arushi-jain",
         "takeo-watanabe",
-        "hatis-noit"
+        "hatis-noit",
+        "katarina-gryvul"
       ],
       "cds": [
         "dewey-martino-los-desamores-de-dewey-martino",
@@ -50725,9 +50726,9 @@
         "salami-rose-joe-louis-zdenka-2080"
       ],
       "added": "2026-11-17",
-      "modified": "2026-11-27",
+      "modified": "2026-12-03",
       "body": "",
-      "rank": 2
+      "rank": 0
     },
     {
       "id": "gems",
@@ -50840,7 +50841,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-01",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "voices",
