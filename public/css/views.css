@@ -223,3 +223,6 @@ body[data-route="map"] .paper { padding: 0; }
 .map-state { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
 .map-country { font: 700 9px var(--font-body); letter-spacing: .08em; text-transform: uppercase; fill: var(--ink-soft); opacity: .8; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
 .map-dot.is-selected .map-circle, .map-dot.is-selected:hover .map-circle { stroke: var(--accent); stroke-width: 5; }
+.map-dot.is-dense .map-name { display: none; }
+.map-dot.is-dense:hover .map-name, .map-dot.is-dense.is-selected .map-name, .map-dot.is-dense:focus-visible .map-name { display: block; }
+.map-dot:hover, .map-dot:focus-visible { /* keep the hovered dot above its neighbours */ }

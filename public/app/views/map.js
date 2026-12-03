@@ -3,11 +3,11 @@ import { initials } from '../ui/components.js';
 import { attachPanZoom } from '../graph/pan-zoom.js';
 import { setKMax, K_MAX } from '../graph/viewport.js';
 import { project } from '../map/project.js';
-import { spread, fitZoom, labelShown, labelWidth } from '../map/spread.js';
+import { spread, fitZoom, groupPx, labelShown, labelWidth } from '../map/spread.js';
 import { cluster } from '../map/cluster.js';
 import { buildHash } from '../router.js';
 
-const MAP_K_MAX = 48;
+const MAP_K_MAX = 96;
 const FOCUS_ZOOM = 32;
 const DOT_R = 15, CLUSTER_MIN_DIST = 34, LABEL_ZOOM = 4;
 
@@ -50,7 +50,7 @@ export function render({ store, params }) {
       kids.push(s('image', { href: b.image, x: -DOT_R, y: -DOT_R, width: DOT_R * 2, height: DOT_R * 2, 'clip-path': `url(#${clipId})`, preserveAspectRatio: 'xMidYMid slice' }));
     } else kids.push(s('text', { class: 'map-initials', y: 5, 'text-anchor': 'middle' }, initials(b.name)));
     kids.push(s('text', { class: 'map-name', y: DOT_R + 14, 'text-anchor': 'middle' }, b.name));
-    return s('a', { class: b.id === focusId ? 'map-dot is-selected' : 'map-dot', href: buildHash('band', { id: b.id }), 'aria-label': b.name }, ...kids);
+    return s('a', { class: `map-dot${b.id === focusId ? ' is-selected' : ''}${p.dense ? ' is-dense' : ''}`, href: buildHash('band', { id: b.id }), 'aria-label': b.name }, ...kids);
   };
 
   const clusterEl = (c, size) => {
@@ -66,7 +66,7 @@ export function render({ store, params }) {
       // bands sharing one spot (same country) separate once the country is big enough to hold them
       const home = c.items[0].anchor;
       const sameSpot = w < 1 && hh < 1;
-      const k = Math.min(MAP_K_MAX, Math.max(T.k * 2, sameSpot ? fitZoom(c.items.length, home.r, home.labelW, MAP_K_MAX) * 1.05 : fit));
+      const k = Math.min(MAP_K_MAX, Math.max(T.k * 2, sameSpot ? fitZoom(c.items.length, home.r, home.labelW, MAP_K_MAX, groupPx(c.items.length, home.r, home.labelW, MAP_K_MAX)) * 1.05 : fit));
       const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
       pz.set({ x: r.width / 2 - cx * k, y: r.height / 2 - cy * k, k });
     };
@@ -83,7 +83,14 @@ export function render({ store, params }) {
     T = t;
     if (!items.length) return;
     const pos = spread(items, t.k, MAP_K_MAX);
-    const points = items.map((it) => ({ id: it.id, ...pos.get(it.id), band: it.band, anchor: it }));
+    const w = stage.clientWidth, hh = stage.clientHeight, m = 60;
+    // only what is on screen (plus a margin) is clustered and drawn
+    const points = [];
+    for (const it of items) {
+      const p = pos.get(it.id);
+      const sx = p.x * t.k + t.x, sy = p.y * t.k + t.y;
+      if (sx > -m && sx < w + m && sy > -m && sy < hh + m) points.push({ id: it.id, ...p, band: it.band, anchor: it });
+    }
     const groups = cluster(points, t.k, CLUSTER_MIN_DIST).map((c) => {
       const single = c.items.length === 1;
       const p = single ? c.items[0] : null;
@@ -96,7 +103,7 @@ export function render({ store, params }) {
       for (const g of groups) {
         const o = els.get(g.key) ?? {
           el: g.single ? dotEl(g.p) : clusterEl(g, DOT_R + Math.min(8, g.items.length)),
-          line: g.single && g.p.outside ? s('line', { class: 'map-link' }) : null,
+          line: g.single && g.p.outside && g.p.ringN <= 12 ? s('line', { class: 'map-link' }) : null,
         };
         keep.set(g.key, o);
       }

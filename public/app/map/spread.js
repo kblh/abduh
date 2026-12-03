@@ -5,8 +5,10 @@
 // The country name sits on the anchor: slots under (or too close to) it are skipped; bands that wait stay on the anchor
 // (a cluster never leaves its country, so it may cover the name).
 // Items: [{ id, x, y, r, labelW }] in map units (r = radius of the home country, labelW = width of its name in px).
-// Returns Map id -> { x, y, ax, ay, outside }.
+// Returns Map id -> { x, y, ax, ay, outside, dense, ringN } (ringN = how many bands of the group sit on the outer ring).
 export const DOT_PX = 84;
+// groups that would need more than half of maxK to fit at DOT_PX pack tighter (and show no names)
+export const DENSE_PX = 58;
 const SPIRAL = 0.62;
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 const LABEL_HALF_H = 7, DOT_HALF = 18, NAME_BELOW = 24;
@@ -36,7 +38,10 @@ export function fitZoom(n, r, w = 0, maxK = 48, dotPx = DOT_PX) {
   return maxK;
 }
 
-export function spread(items, k, maxK, dotPx = DOT_PX) {
+// spacing used for a group of n bands
+export const groupPx = (n, r, w, maxK) => (slotsAt(r, maxK / 2, w, maxK, DOT_PX).length >= n ? DOT_PX : DENSE_PX);
+
+export function spread(items, k, maxK) {
   const groups = new Map();
   for (const it of items) {
     const key = `${it.x.toFixed(1)}:${it.y.toFixed(1)}`;
@@ -50,7 +55,9 @@ export function spread(items, k, maxK, dotPx = DOT_PX) {
     const r = Math.max(...list.map((i) => i.r ?? 0));
     const w = Math.max(...list.map((i) => i.labelW ?? 0));
     const n = list.length;
-    const at = (it, x, y, outside) => out.set(it.id, { x, y, ax, ay, outside });
+    const dotPx = groupPx(n, r, w, maxK);
+    let ringN = 0;
+    const at = (it, x, y, outside) => out.set(it.id, { x, y, ax, ay, outside, dense: dotPx < DOT_PX, get ringN() { return ringN; } });
     const here = slotsAt(r, k, w, maxK, dotPx);
     const wait = () => list.forEach((it) => at(it, ax, ay, false));
     let inside = 0;
@@ -60,6 +67,7 @@ export function spread(items, k, maxK, dotPx = DOT_PX) {
     else { wait(); continue; }
     list.slice(0, inside).forEach((it, i) => at(it, ax + here[i].dx / k, ay + here[i].dy / k, false));
     const rest = list.slice(inside);
+    ringN = rest.length;
     if (rest.length) {
       const spacing = dotPx / k;
       const ring = Math.max(r + spacing, (rest.length * spacing) / (2 * Math.PI));

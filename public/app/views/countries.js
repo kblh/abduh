@@ -22,7 +22,7 @@ export function render({ store }) {
       h('h2', { class: 'section-title' }, h('span', null, CONTINENTS[k] ?? k), h('small', null, plural(items.length, 'země', 'země', 'zemí'))), grid);
   });
   return h('section', null,
-    h('h1', { class: 'page-title' }, icon('countries'), 'Země ', h('span', { class: 'count' }, fmt(store.byId.countries.size)), h('em', { class: 'hand-note' }, `${sections.length} kontinentů`)),
+    h('h1', { class: 'page-title' }, icon('countries'), 'Země ', h('span', { class: 'count' }, fmt(store.byId.countries.size)), h('em', { class: 'hand-note' }, `${sections.length} kontinentů`), h('a', { class: 'stamp-link map-link-btn', href: '#/map' }, 'MAPA')),
     h('div', { class: 'filters' }, CONTINENT_ORDER.filter((k) => by[k]?.length).map((k) => h('a', { class: 'filter-select', href: `#/countries`, onClick: (e) => { e.preventDefault(); document.getElementById(`c-${k}`)?.scrollIntoView({ behavior: 'smooth' }); } }, `${CONTINENTS[k]} ${by[k].length}`))),
     sections);
 }

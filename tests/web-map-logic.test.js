@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { project, unproject, WIDTH, HEIGHT } from '../public/app/map/project.js';
-import { spread, fitCount, fitZoom, DOT_PX } from '../public/app/map/spread.js';
+import { spread, fitCount, fitZoom, groupPx, DOT_PX, DENSE_PX } from '../public/app/map/spread.js';
 import { cluster } from '../public/app/map/cluster.js';
 
 test('project/unproject round-trip and map corners', () => {
@@ -53,6 +53,19 @@ test('bands never cover the country name: slots around it are skipped; waiting b
   assert.deepEqual([lone.x, lone.y, lone.outside], [500, 200, false]);
 });
 
+test('a country with hundreds of bands packs them tighter and keeps them all inside at max zoom (no ring, no lines)', () => {
+  const big = Array.from({ length: 321 }, (_, i) => ({ id: `f${i}`, x: 800, y: 150, r: 18, labelW: 50 }));
+  assert.equal(groupPx(321, 18, 50, 96), DENSE_PX);
+  assert.equal(groupPx(5, 18, 50, 96), DOT_PX);
+  assert.ok([...spread(big, 4, 96).values()].every((p) => p.x === 800 && !p.outside), 'one pile while zoomed out');
+  const deep = [...spread(big, 96, 96).values()];
+  assert.ok(deep.every((p) => !p.outside && p.dense));
+  const px = deep.map((p) => [(p.x - 800) * 96, (p.y - 150) * 96]);
+  let min = Infinity;
+  for (let i = 0; i < px.length; i++) for (let j = i + 1; j < px.length; j++) min = Math.min(min, Math.hypot(px[i][0] - px[j][0], px[i][1] - px[j][1]));
+  assert.ok(min > 20, `dots too close: ${min.toFixed(1)}px`);
+});
+
 test('a lone band stays on its anchor', () => {
   const pos = spread([{ id: 'a', x: 10, y: 10, r: 5 }, { id: 'b', x: 300, y: 90, r: 5 }], 3, MAXK);
   assert.deepEqual([pos.get('a').x, pos.get('a').y, pos.get('a').outside], [10, 10, false]);
@@ -62,6 +75,14 @@ test('a lone band stays on its anchor', () => {
 test('placement is deterministic regardless of input order', () => {
   const a = { id: 'a', x: 1, y: 1, r: 30 }, b = { id: 'b', x: 1, y: 1, r: 30 }, c = { id: 'c', x: 1, y: 1, r: 30 };
   assert.deepEqual([...spread([a, b, c], 6, MAXK)].sort((p, q) => (p[0] < q[0] ? -1 : 1)), [...spread([c, a, b], 6, MAXK)].sort((p, q) => (p[0] < q[0] ? -1 : 1)));
+});
+
+test('clustering thousands of points stays fast', () => {
+  const pts = Array.from({ length: 5000 }, (_, i) => ({ id: `p${i}`, x: (i * 37) % 1400, y: (i * 91) % 560 }));
+  const t0 = performance.now();
+  const c = cluster(pts, 1, 34);
+  assert.ok(performance.now() - t0 < 250);
+  assert.equal(c.reduce((n, g) => n + g.items.length, 0), 5000);
 });
 
 test('cluster merges close points when zoomed out and separates them when zoomed in', () => {

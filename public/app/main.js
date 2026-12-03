@@ -6,8 +6,8 @@ import { loadData, buildStore } from './store.js';
 import { buildIndex } from './search.js';
 
 // order matches the tiles on the home page; the logo leads home
-const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles'], ['map', 'Mapa', '#/map']];
-const SECTION = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles', search: 'search' };
+const NAV = [['bands', 'Kapely', '#/bands'], ['countries', 'Země', '#/countries'], ['styles', 'Styly', '#/styles'], ['instruments', 'Nástroje', '#/instruments'], ['cds', 'CD', '#/cds'], ['shelves', 'Poličky', '#/shelves'], ['tags', 'Tagy', '#/tags'], ['articles', 'Články', '#/articles']];
+const SECTION = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles', search: 'search', map: 'countries' };
 const GRAPH_GROUP = { band: 'bands', style: 'styles', instrument: 'instruments', tag: 'tags' };
 const DETAIL_GROUP = { band: 'bands', cd: 'cds', style: 'styles', instrument: 'instruments', country: 'countries', shelf: 'shelves', tag: 'tags', article: 'articles' };
 const SEARCH_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
