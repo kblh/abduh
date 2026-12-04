@@ -9,6 +9,9 @@ location:
   - 35.2
 image: bands/rim-banna.avif
 image_source: https://commons.wikimedia.org/wiki/File:Musikk_for_Gaza,_Oslo_3.9.2014_(cropped).jpg
+links:
+  - type: spotify
+    url: https://open.spotify.com/artist/3SODNDWMaRom0EVBbS1bqO
 wikipedia: https://en.wikipedia.org/wiki/Rim_Banna
 ---
 

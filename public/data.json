@@ -5744,7 +5744,7 @@
       ],
       "added": "2026-12-03",
       "body": "Kanadská zpěvačka žijící v Montrealu, původem z Francie. Má hluboký kontraaltový hlas a zpívá jazz, blues, tradicionály i elektroniku, anglicky i francouzsky. Proslavila se hlasem hrdinek animovaného filmu Iluzionista z Belleville, později vytvořila s Robertem Lepagem show SLĀV podle písní amerických otroků.\n",
-      "rank": 0
+      "rank": 4
     },
     {
       "id": "bevinda",
@@ -18069,7 +18069,7 @@
       "added": "2026-12-01",
       "modified": "2026-12-03",
       "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n",
-      "rank": 3
+      "rank": 7
     },
     {
       "id": "hakan-vreskala",
@@ -22815,7 +22815,7 @@
       ],
       "added": "2026-12-03",
       "body": "Ukrajinská skladatelka, houslistka a hudební producentka s klasickým vzděláním. Spojuje koncept holofonie s avantgardními technikami a vytváří osobité zvukové krajiny z nástrojů, hlasu, analogových syntezátorů a prostorového zvuku.\n",
-      "rank": 2
+      "rank": 6
     },
     {
       "id": "kate-rusby",
@@ -24135,7 +24135,7 @@
       ],
       "added": "2026-12-03",
       "body": "Nizozemská zpěvačka Sharon Kovacs s hlubokým, dramatickým hlasem a temnou, filmovou atmosférou písní. Debutovala albem Shades of Black (2015) a pokračovala deskami Child Of Sin (2023) a Static Tears (2026).\n",
-      "rank": 1
+      "rank": 5
     },
     {
       "id": "krar-collective",
@@ -25001,7 +25001,7 @@
       "added": "2026-11-30",
       "modified": "2026-12-03",
       "body": "Italská zpěvačka a autorka, která spojuje jihoitalskou lidovou tradici s elektronikou a latinskými vlivy. Album Furèsta vyšlo roku 2025.\n",
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "la-olla-express",
@@ -27052,6 +27052,35 @@
         }
       ],
       "body": "Kubánská vokální skupina, která působila od začátku 60. let do poloviny 70. let a vznikla v havanské čtvrti Cayo Hueso. Patřila k hnutí filín inspirovanému americkými doo-wopovými skupinami, například The Platters. Její zvuk spojoval kubánské bolero s doo-wopem, baladami, R&B, calypsem, bossa novou a raným rock and rollem. Skupina měla velký úspěch doma i na zahraničních turné.\n"
+    },
+    {
+      "id": "lou-reed",
+      "name": "Lou Reed",
+      "countries": [
+        "usa"
+      ],
+      "styles": [
+        "rock",
+        "experimental"
+      ],
+      "location": [
+        39.5,
+        -99.06
+      ],
+      "tags": [
+        "new-york"
+      ],
+      "image": "img/bands/lou-reed.avif",
+      "image_source": "https://open.spotify.com/artist/42TFhl7WlMRXiNqzSrnzPL",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/42TFhl7WlMRXiNqzSrnzPL"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "Americký zpěvák, kytarista a skladatel z New Yorku, zakládající člen [[the-velvet-underground|The Velvet Underground]]. Po odchodu z kapely vydával sólová alba od syrového rocku po experimentální hluk, s drsnými příběhy z městských periferií. K jeho známým deskám patří Transformer (1972) a Songs for Drella (1990), vzpomínka na Andyho Warhola, vytvořená s Johnem Calem.\n",
+      "rank": 0
     },
     {
       "id": "lou-seriol",
@@ -32772,7 +32801,9 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Nico (vlastním jménem Christa Päffgen, 1938–1988) byla německá zpěvačka, modelka a herečka. Proslavila se hostováním na albu *The Velvet Underground & Nico* (1967) a poté nahrála sólová alba s temným, minimalistickým zvukem, v němž dominuje její hluboký hlas a harmonium.\n"
+      "modified": "2026-12-04",
+      "body": "Nico (vlastním jménem Christa Päffgen, 1938–1988) byla německá zpěvačka, modelka a herečka. Proslavila se hostováním na albu *[[the-velvet-underground|The Velvet Underground]] & Nico* (1967) a poté nahrála sólová alba s temným, minimalistickým zvukem, v němž dominuje její hluboký hlas a harmonium.\n",
+      "rank": 2
     },
     {
       "id": "nicolas-krassik",
@@ -37335,8 +37366,16 @@
       ],
       "image": "img/bands/rim-banna.avif",
       "image_source": "https://commons.wikimedia.org/wiki/File:Musikk_for_Gaza,_Oslo_3.9.2014_(cropped).jpg",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/3SODNDWMaRom0EVBbS1bqO"
+        }
+      ],
       "wikipedia": "https://en.wikipedia.org/wiki/Rim_Banna",
-      "body": "Rim Banna (1966–2018) byla palestinská zpěvačka a skladatelka z Nazaretu, která hudbu studovala v Moskvě. Proslula moderními úpravami tradičních palestinských písní a básní, na počátku 90. let nahrávala ohrožené dětské písně. Mezi její alba patří The Mirrors of My Soul (2005) a Songs from a Stolen Spring (2014); zemřela na rakovinu prsu.\n"
+      "modified": "2026-12-04",
+      "body": "Rim Banna (1966–2018) byla palestinská zpěvačka a skladatelka z Nazaretu, která hudbu studovala v Moskvě. Proslula moderními úpravami tradičních palestinských písní a básní, na počátku 90. let nahrávala ohrožené dětské písně. Mezi její alba patří The Mirrors of My Soul (2005) a Songs from a Stolen Spring (2014); zemřela na rakovinu prsu.\n",
+      "rank": 3
     },
     {
       "id": "rima-khcheich",
@@ -39641,7 +39680,7 @@
       "added": "2026-12-02",
       "modified": "2026-12-03",
       "body": "Kytarista, zpěvák a kytarový mistr z Tulsy v Oklahomě, který spojuje elektrické blues s rootsovými a countryovými vlivy. Vlastní kytary také staví a opravuje. Nahrává u labelu Horton Records, album Tulsa Custom natočil v triu s basou a bicími.\n",
-      "rank": 5
+      "rank": 9
     },
     {
       "id": "seu-jorge",
@@ -40536,7 +40575,7 @@
       "added": "2026-11-30",
       "modified": "2026-12-03",
       "body": "Slovenská zpěvačka, písničkářka a multiinstrumentalistka. Její projekt Bardo (2018) stojí na slovenských textech a folkových vlivech, kapela Mammatus míchá alternativní jazz s příměsí psychedelie.\n",
-      "rank": 6
+      "rank": 10
     },
     {
       "id": "sissokho-yakhouba",
@@ -41069,7 +41108,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-03",
       "body": "Son Lux vznikl kolem roku 2008 v New Yorku jako sólový projekt Ryana Lotta. Od roku 2015 je z něj trio s kytaristou Rafiqem Bhatiou a bubeníkem Ianem Changem. Skupina složila hudbu k filmu Všechno, všude, najednou, který získal nominaci na Oscara.\n",
-      "rank": 7
+      "rank": 11
     },
     {
       "id": "sonantes",
@@ -42398,8 +42437,7 @@
       ],
       "added": "2026-11-27",
       "modified": "2026-12-03",
-      "body": "TAKEO WATANABE je japonský hudební projekt, který vychází z ambientních aktivit v přírodě. Převážně znovu zpracovává zvukové záznamy z venkovního prostředí a vydává nahrávky venkovních vystoupení. Cílem je hudba propojená s okolním prostředím.\n",
-      "rank": 8
+      "body": "TAKEO WATANABE je japonský hudební projekt, který vychází z ambientních aktivit v přírodě. Převážně znovu zpracovává zvukové záznamy z venkovního prostředí a vydává nahrávky venkovních vystoupení. Cílem je hudba propojená s okolním prostředím.\n"
     },
     {
       "id": "taksim-trio",
@@ -43916,6 +43954,44 @@
       "body": "The Unthanks jsou anglická folková skupina z oblasti Tyne and Wear, která spojuje tradiční severoanglický folk s dalšími žánry. Vznikla v roce 2004 pod názvem Rachel Unthank and the Winterset, dnešní jméno nese od roku 2009. Jádro tvoří sestry Rachel a Becky Unthankovy a Adrian McNally. Mezi alba patří Cruel Sister (2005), The Bairns (2007) a Last (2011).\n"
     },
     {
+      "id": "the-velvet-underground",
+      "name": "The Velvet Underground",
+      "countries": [
+        "usa"
+      ],
+      "styles": [
+        "rock",
+        "experimental"
+      ],
+      "members": [
+        {
+          "id": "lou-reed",
+          "name": "Lou Reed"
+        },
+        "John Cale",
+        "Sterling Morrison",
+        "Maureen Tucker"
+      ],
+      "location": [
+        39.5,
+        -99.06
+      ],
+      "tags": [
+        "new-york"
+      ],
+      "image": "img/bands/the-velvet-underground.avif",
+      "image_source": "https://www.americamagazine.org/",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/1nJvji2KIlWSseXRSlNYsC"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "Newyorská rocková kapela, kterou v roce 1964 založili [[lou-reed|Lou Reed]] a John Cale. Spojením jednoduchého rock'n'rollu s avantgardním hlukem a temnými texty o městském životě ovlivnila celé generace alternativní hudby. Debutové album s Nico a Andy Warhol jako producentem a autorem obalu vyšlo v roce 1967.\n",
+      "rank": 1
+    },
+    {
       "id": "theodosii-spassov",
       "name": "Theodosii Spassov",
       "countries": [
@@ -44472,8 +44548,7 @@
       ],
       "added": "2026-11-27",
       "modified": "2026-12-03",
-      "body": "Tomaga bylo londýnské experimentální duo, které od roku 2013 tvořili bubenice Valentina Magaletti a multiinstrumentalista Tom Relleen. Vydali šest alb a sedmé, závěrečné Intimate Immensity (2021), dokončili těsně před Relleenovou smrtí v srpnu 2020.\n",
-      "rank": 9
+      "body": "Tomaga bylo londýnské experimentální duo, které od roku 2013 tvořili bubenice Valentina Magaletti a multiinstrumentalista Tom Relleen. Vydali šest alb a sedmé, závěrečné Intimate Immensity (2021), dokončili těsně před Relleenovou smrtí v srpnu 2020.\n"
     },
     {
       "id": "tomas-gubitsch",
@@ -44537,8 +44612,7 @@
       ],
       "added": "2026-11-27",
       "modified": "2026-12-03",
-      "body": "Tomáš Niesner je český kytarista a zvukový umělec pocházející z Přerova. Pohybuje se na pomezí akustické kytary hrané prstovou technikou, ambientní a experimentální hudby. K jeho deskám patří Aurora (2021) a Bečvou (2022), inspirovaná řekou u jeho rodiště.\n",
-      "rank": 10
+      "body": "Tomáš Niesner je český kytarista a zvukový umělec pocházející z Přerova. Pohybuje se na pomezí akustické kytary hrané prstovou technikou, ambientní a experimentální hudby. K jeho deskám patří Aurora (2021) a Bečvou (2022), inspirovaná řekou u jeho rodiště.\n"
     },
     {
       "id": "tomas-san-miguel-txalaparta",
@@ -46045,8 +46119,7 @@
       ],
       "added": "2026-11-27",
       "modified": "2026-12-03",
-      "body": "Ursula Sereghy je pražská elektronická producentka a instrumentalistka. Debutovala EP OK Box (2021) a následně vydala EP Cordial. V roce 2022 získala cenu Vinyl Award jako objev roku.\n",
-      "rank": 11
+      "body": "Ursula Sereghy je pražská elektronická producentka a instrumentalistka. Debutovala EP OK Box (2021) a následně vydala EP Cordial. V roce 2022 získala cenu Vinyl Award jako objev roku.\n"
     },
     {
       "id": "uusikuu",
@@ -48798,7 +48871,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 0
+      "rank": 5
     },
     {
       "id": "bombino-nomad",
@@ -49250,7 +49323,7 @@
       ],
       "added": "2026-12-01",
       "body": "",
-      "rank": 6
+      "rank": 11
     },
     {
       "id": "hannah-peel-the-endless-dance",
@@ -49538,7 +49611,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 3
+      "rank": 8
     },
     {
       "id": "katarina-gryvul-tysha",
@@ -49559,7 +49632,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 4
+      "rank": 9
     },
     {
       "id": "king-crimson-in-the-court-of-the-crimson-king",
@@ -49577,8 +49650,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Debut, který bývá řazen mezi nejvlivnější alba všech žánrů. Nahradil bluesový základ evropskějším vyzněním a pomohl rozdělit psychedelii na progresivní rock. Vrcholem jsou těžký riff a saxofon ve skladbě 21st Century Schizoid Man a titulní skladba, považovaná za základní prog epos.\n",
-      "rank": 10
+      "body": "Debut, který bývá řazen mezi nejvlivnější alba všech žánrů. Nahradil bluesový základ evropskějším vyzněním a pomohl rozdělit psychedelii na progresivní rock. Vrcholem jsou těžký riff a saxofon ve skladbě 21st Century Schizoid Man a titulní skladba, považovaná za základní prog epos.\n"
     },
     {
       "id": "king-crimson-larks-tongues-in-aspic",
@@ -49596,8 +49668,7 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Páté studiové album a čtvrtá sestava (Fripp, Wetton, Cross, Muir, Bruford). Je to hlučný, matematický jazzrockový a progresivní rock; pětidílná titulní skladba album otevírá i zavírá a mezi ní jsou čtyři písně se zpěvem. Sestava stihla jen tuto desku a vyzdvihován je bubeník Bill Bruford.\n",
-      "rank": 11
+      "body": "Páté studiové album a čtvrtá sestava (Fripp, Wetton, Cross, Muir, Bruford). Je to hlučný, matematický jazzrockový a progresivní rock; pětidílná titulní skladba album otevírá i zavírá a mezi ní jsou čtyři písně se zpěvem. Sestava stihla jen tuto desku a vyzdvihován je bubeník Bill Bruford.\n"
     },
     {
       "id": "king-crimson-lizard",
@@ -49688,7 +49759,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 1
+      "rank": 6
     },
     {
       "id": "kovacs-shades-of-black",
@@ -49707,7 +49778,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 2
+      "rank": 7
     },
     {
       "id": "la-nina-furesta",
@@ -49725,8 +49796,7 @@
         }
       ],
       "added": "2026-11-30",
-      "body": "",
-      "rank": 9
+      "body": ""
     },
     {
       "id": "laurel-premo-golden-loam",
@@ -49788,6 +49858,25 @@
       ],
       "added": "2026-11-27",
       "body": ""
+    },
+    {
+      "id": "lou-reed-songs-for-drella",
+      "name": "Songs For Drella",
+      "bands": [
+        "lou-reed"
+      ],
+      "year": 1990,
+      "image": "img/cds/lou-reed-songs-for-drella.avif",
+      "image_source": "https://open.spotify.com/album/4Nyu5zVDr4XV6QOBCqdTrk",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4Nyu5zVDr4XV6QOBCqdTrk"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "",
+      "rank": 0
     },
     {
       "id": "lucrecia-dalt-a-danger-to-ourselves",
@@ -50144,6 +50233,63 @@
       "body": ""
     },
     {
+      "id": "rim-banna-revelation-of-ecstasy-and-rebellion",
+      "name": "Revelation of Ecstasy and Rebellion",
+      "bands": [
+        "rim-banna"
+      ],
+      "year": 2013,
+      "image": "img/cds/rim-banna-revelation-of-ecstasy-and-rebellion.avif",
+      "image_source": "https://open.spotify.com/album/6PmcwICwmNOcQ8o2ZM8qUr",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/6PmcwICwmNOcQ8o2ZM8qUr"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "",
+      "rank": 1
+    },
+    {
+      "id": "rim-banna-the-mirrors-of-my-soul",
+      "name": "The Mirrors of My Soul",
+      "bands": [
+        "rim-banna"
+      ],
+      "year": 2005,
+      "image": "img/cds/rim-banna-the-mirrors-of-my-soul.avif",
+      "image_source": "https://open.spotify.com/album/62EjI0CJJhsooZ1LXscToy",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/62EjI0CJJhsooZ1LXscToy"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "",
+      "rank": 2
+    },
+    {
+      "id": "rim-banna-voice-of-resistance",
+      "name": "Voice of Resistance",
+      "bands": [
+        "rim-banna"
+      ],
+      "year": 2018,
+      "image": "img/cds/rim-banna-voice-of-resistance.avif",
+      "image_source": "https://open.spotify.com/album/1O6FspVvSWCDnMGjIS19O8",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/1O6FspVvSWCDnMGjIS19O8"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "",
+      "rank": 3
+    },
+    {
       "id": "robert-fripp-evening-star",
       "name": "Evening Star",
       "bands": [
@@ -50481,7 +50627,7 @@
       ],
       "added": "2026-12-02",
       "body": "",
-      "rank": 5
+      "rank": 10
     },
     {
       "id": "sisa-feher-bardo",
@@ -50499,8 +50645,7 @@
         }
       ],
       "added": "2026-11-30",
-      "body": "",
-      "rank": 7
+      "body": ""
     },
     {
       "id": "sisa-feher-mammatus",
@@ -50518,8 +50663,7 @@
         }
       ],
       "added": "2026-11-30",
-      "body": "",
-      "rank": 8
+      "body": ""
     },
     {
       "id": "son-lux-tomorrows-i",
@@ -50660,6 +50804,25 @@
       "body": ""
     },
     {
+      "id": "the-velvet-underground-the-velvet-underground-nico-45th-anniversary",
+      "name": "The Velvet Underground & Nico 45th Anniversary",
+      "bands": [
+        "the-velvet-underground"
+      ],
+      "year": 1967,
+      "image": "img/cds/the-velvet-underground-the-velvet-underground-nico-45th-anniversary.avif",
+      "image_source": "https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV"
+        }
+      ],
+      "added": "2026-12-04",
+      "body": "",
+      "rank": 4
+    },
+    {
       "id": "thomas-naim-sounds-of-jimi",
       "name": "Sounds of Jimi",
       "bands": [
@@ -50772,24 +50935,10 @@
         "marisa-anderson",
         "seth-lee-jones"
       ],
-      "cds": [
-        "laurel-premo-golden-loam",
-        "csaba-palotai-the-deserter",
-        "steve-arguelles-antiquity",
-        "csaba-palotai-soulbread",
-        "eivind-aarset-dream-logic",
-        "thomas-naim-sounds-of-jimi",
-        "jakob-bro-returnings",
-        "jakob-bro-uma-elmo",
-        "marisa-anderson-still-here",
-        "marisa-anderson-mercury",
-        "marisa-anderson-into-the-light",
-        "seth-lee-jones-tulsa-custom"
-      ],
       "added": "2026-11-25",
-      "modified": "2026-12-02",
+      "modified": "2026-12-04",
       "body": "",
-      "rank": 2
+      "rank": 0
     },
     {
       "id": "ex",
@@ -50819,61 +50968,37 @@
         "hatis-noit",
         "katarina-gryvul"
       ],
-      "cds": [
-        "dewey-martino-los-desamores-de-dewey-martino",
-        "goya-gumbani-bean-pie",
-        "lea-maria-fries-cleo",
-        "ursula-sereghy-cordial",
-        "tomas-niesner-becvou",
-        "pluhm-sull-assenza",
-        "son-lux-tomorrows-i",
-        "son-lux-tomorrows-ii",
-        "son-lux-tomorrows-iii",
-        "leoni-leoni-leoni-leoni",
-        "evija-vebere-anomalija",
-        "nala-sinephro-space-1-8",
-        "vanishing-twin-the-age-of-immunology",
-        "vanishing-twin-ookii-gekkou",
-        "holly-herndon-proto",
-        "arushi-jain-under-the-lilac-sky",
-        "arushi-jain-delight",
-        "takeo-watanabe-piece-of-my-scape",
-        "takeo-watanabe-ambient-soundscape-in-my-life",
-        "hatis-noit-aura",
-        "salami-rose-joe-louis-akousmatikous",
-        "salami-rose-joe-louis-lorings",
-        "salami-rose-joe-louis-zdenka-2080"
-      ],
       "added": "2026-11-17",
-      "modified": "2026-12-03",
+      "modified": "2026-12-04",
       "body": "",
       "rank": 1
     },
     {
       "id": "gems",
       "name": "Gems",
-      "bands": [
-        "nico"
-      ],
       "cds": [
         "nico-desertshore"
       ],
       "added": "2026-11-27",
+      "modified": "2026-12-04",
       "body": "",
-      "rank": 4
+      "rank": 2
     },
     {
       "id": "indie-orient",
       "name": "Indie Orient",
       "bands": [
-        "sarab"
+        "sarab",
+        "rim-banna"
       ],
       "cds": [
-        "sarab-mit-warde"
+        "sarab-mit-warde",
+        "rim-banna-voice-of-resistance"
       ],
       "added": "2026-11-27",
+      "modified": "2026-12-04",
       "body": "",
-      "rank": 5
+      "rank": 3
     },
     {
       "id": "ita",
@@ -50960,7 +51085,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-01",
       "body": "",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "voices",
@@ -50981,7 +51106,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-04",
       "body": "",
-      "rank": 0
+      "rank": 4
     }
   ],
   "countries": [
