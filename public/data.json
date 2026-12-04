@@ -49250,7 +49250,7 @@
       ],
       "added": "2026-12-01",
       "body": "",
-      "rank": 7
+      "rank": 6
     },
     {
       "id": "hannah-peel-the-endless-dance",
@@ -49538,7 +49538,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "katarina-gryvul-tysha",
@@ -49559,7 +49559,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 5
+      "rank": 4
     },
     {
       "id": "king-crimson-in-the-court-of-the-crimson-king",
@@ -49578,7 +49578,7 @@
       ],
       "added": "2026-11-27",
       "body": "Debut, který bývá řazen mezi nejvlivnější alba všech žánrů. Nahradil bluesový základ evropskějším vyzněním a pomohl rozdělit psychedelii na progresivní rock. Vrcholem jsou těžký riff a saxofon ve skladbě 21st Century Schizoid Man a titulní skladba, považovaná za základní prog epos.\n",
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "king-crimson-larks-tongues-in-aspic",
@@ -49596,7 +49596,8 @@
         }
       ],
       "added": "2026-11-27",
-      "body": "Páté studiové album a čtvrtá sestava (Fripp, Wetton, Cross, Muir, Bruford). Je to hlučný, matematický jazzrockový a progresivní rock; pětidílná titulní skladba album otevírá i zavírá a mezi ní jsou čtyři písně se zpěvem. Sestava stihla jen tuto desku a vyzdvihován je bubeník Bill Bruford.\n"
+      "body": "Páté studiové album a čtvrtá sestava (Fripp, Wetton, Cross, Muir, Bruford). Je to hlučný, matematický jazzrockový a progresivní rock; pětidílná titulní skladba album otevírá i zavírá a mezi ní jsou čtyři písně se zpěvem. Sestava stihla jen tuto desku a vyzdvihován je bubeník Bill Bruford.\n",
+      "rank": 11
     },
     {
       "id": "king-crimson-lizard",
@@ -49709,25 +49710,6 @@
       "rank": 2
     },
     {
-      "id": "kovacs-static-tears",
-      "name": "Static Tears",
-      "bands": [
-        "kovacs"
-      ],
-      "year": 2026,
-      "image": "img/cds/kovacs-static-tears.avif",
-      "image_source": "https://open.spotify.com/album/7zuPwglNTJ2phFDxreEv88",
-      "links": [
-        {
-          "type": "spotify",
-          "url": "https://open.spotify.com/album/7zuPwglNTJ2phFDxreEv88"
-        }
-      ],
-      "added": "2026-12-03",
-      "body": "",
-      "rank": 3
-    },
-    {
       "id": "la-nina-furesta",
       "name": "FURÈSTA",
       "bands": [
@@ -49744,7 +49726,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 10
+      "rank": 9
     },
     {
       "id": "laurel-premo-golden-loam",
@@ -50499,7 +50481,7 @@
       ],
       "added": "2026-12-02",
       "body": "",
-      "rank": 6
+      "rank": 5
     },
     {
       "id": "sisa-feher-bardo",
@@ -50518,7 +50500,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": "sisa-feher-mammatus",
@@ -50537,7 +50519,7 @@
       ],
       "added": "2026-11-30",
       "body": "",
-      "rank": 9
+      "rank": 8
     },
     {
       "id": "son-lux-tomorrows-i",
@@ -50994,11 +50976,10 @@
         "ani-difranco-unprecedented-sh-t",
         "betty-bonifassi-betty-bonifassi",
         "kovacs-shades-of-black",
-        "kovacs-child-of-sin",
-        "kovacs-static-tears"
+        "kovacs-child-of-sin"
       ],
       "added": "2026-11-27",
-      "modified": "2026-12-03",
+      "modified": "2026-12-04",
       "body": "",
       "rank": 0
     }

@@ -13,5 +13,4 @@ cds:
   - "[[betty-bonifassi-betty-bonifassi]]"
   - "[[kovacs-shades-of-black]]"
   - "[[kovacs-child-of-sin]]"
-  - "[[kovacs-static-tears]]"
 ---
