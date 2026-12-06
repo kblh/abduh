@@ -5744,7 +5744,7 @@
       ],
       "added": "2026-12-03",
       "body": "Kanadská zpěvačka žijící v Montrealu, původem z Francie. Má hluboký kontraaltový hlas a zpívá jazz, blues, tradicionály i elektroniku, anglicky i francouzsky. Proslavila se hlasem hrdinek animovaného filmu Iluzionista z Belleville, později vytvořila s Robertem Lepagem show SLĀV podle písní amerických otroků.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "bevinda",
@@ -17778,6 +17778,36 @@
       "body": "Devítičlenná romská kapela z Brna, kterou vede basista Vladimír Dirda. Hraje funk a jazz silně ovlivněný romskými melodiemi a harmoniemi; její jméno znamená romsky „sladká tráva“. Album Baro drom získalo v roce 2003 cenu Anděl v kategorii world music a třetí album Gipsy Goes To Hollywood (2006) produkoval Doug Wimbish.\n"
     },
     {
+      "id": "gurls",
+      "name": "GURLS",
+      "countries": [
+        "norway"
+      ],
+      "styles": [
+        "jazz",
+        "trio"
+      ],
+      "location": [
+        64.54,
+        14.24
+      ],
+      "image": "img/bands/gurls.avif",
+      "image_source": "https://www.dailyscandinavian.com/",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/1iXOVJmuFDuWFHcBih2ruj"
+        },
+        {
+          "type": "bandcamp",
+          "url": "https://gurls.bandcamp.com"
+        }
+      ],
+      "added": "2026-12-06",
+      "body": "Norské jazzové trio, které debutovalo na festivalu MaiJazz ve Stavangeru v roce 2017. V roce 2018 vydalo debutové album Run Boy, Run.\n",
+      "rank": 0
+    },
+    {
       "id": "guru-martins",
       "name": "Guru Martins",
       "countries": [
@@ -18069,7 +18099,7 @@
       "added": "2026-12-01",
       "modified": "2026-12-03",
       "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "hakan-vreskala",
@@ -22815,7 +22845,7 @@
       ],
       "added": "2026-12-03",
       "body": "Ukrajinská skladatelka, houslistka a hudební producentka s klasickým vzděláním. Spojuje koncept holofonie s avantgardními technikami a vytváří osobité zvukové krajiny z nástrojů, hlasu, analogových syntezátorů a prostorového zvuku.\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "kate-rusby",
@@ -24135,7 +24165,7 @@
       ],
       "added": "2026-12-03",
       "body": "Nizozemská zpěvačka Sharon Kovacs s hlubokým, dramatickým hlasem a temnou, filmovou atmosférou písní. Debutovala albem Shades of Black (2015) a pokračovala deskami Child Of Sin (2023) a Static Tears (2026).\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "krar-collective",
@@ -25001,7 +25031,7 @@
       "added": "2026-11-30",
       "modified": "2026-12-03",
       "body": "Italská zpěvačka a autorka, která spojuje jihoitalskou lidovou tradici s elektronikou a latinskými vlivy. Album Furèsta vyšlo roku 2025.\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "la-olla-express",
@@ -27080,7 +27110,7 @@
       ],
       "added": "2026-12-04",
       "body": "Americký zpěvák, kytarista a skladatel z New Yorku, zakládající člen [[the-velvet-underground|The Velvet Underground]]. Po odchodu z kapely vydával sólová alba od syrového rocku po experimentální hluk, s drsnými příběhy z městských periferií. K jeho známým deskám patří Transformer (1972) a Songs for Drella (1990), vzpomínka na Andyho Warhola, vytvořená s Johnem Calem.\n",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "lou-seriol",
@@ -39680,7 +39710,7 @@
       "added": "2026-12-02",
       "modified": "2026-12-03",
       "body": "Kytarista, zpěvák a kytarový mistr z Tulsy v Oklahomě, který spojuje elektrické blues s rootsovými a countryovými vlivy. Vlastní kytary také staví a opravuje. Nahrává u labelu Horton Records, album Tulsa Custom natočil v triu s basou a bicími.\n",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "seu-jorge",
@@ -40575,7 +40605,7 @@
       "added": "2026-11-30",
       "modified": "2026-12-03",
       "body": "Slovenská zpěvačka, písničkářka a multiinstrumentalistka. Její projekt Bardo (2018) stojí na slovenských textech a folkových vlivech, kapela Mammatus míchá alternativní jazz s příměsí psychedelie.\n",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sissokho-yakhouba",
@@ -41107,8 +41137,7 @@
       ],
       "added": "2026-11-27",
       "modified": "2026-12-03",
-      "body": "Son Lux vznikl kolem roku 2008 v New Yorku jako sólový projekt Ryana Lotta. Od roku 2015 je z něj trio s kytaristou Rafiqem Bhatiou a bubeníkem Ianem Changem. Skupina složila hudbu k filmu Všechno, všude, najednou, který získal nominaci na Oscara.\n",
-      "rank": 11
+      "body": "Son Lux vznikl kolem roku 2008 v New Yorku jako sólový projekt Ryana Lotta. Od roku 2015 je z něj trio s kytaristou Rafiqem Bhatiou a bubeníkem Ianem Changem. Skupina složila hudbu k filmu Všechno, všude, najednou, který získal nominaci na Oscara.\n"
     },
     {
       "id": "sonantes",
@@ -43989,7 +44018,7 @@
       ],
       "added": "2026-12-04",
       "body": "Newyorská rocková kapela, kterou v roce 1964 založili [[lou-reed|Lou Reed]] a John Cale. Spojením jednoduchého rock'n'rollu s avantgardním hlukem a temnými texty o městském životě ovlivnila celé generace alternativní hudby. Debutové album s Nico a Andy Warhol jako producentem a autorem obalu vyšlo v roce 1967.\n",
-      "rank": 1
+      "rank": 4
     },
     {
       "id": "theodosii-spassov",
@@ -48871,7 +48900,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "bombino-nomad",
@@ -49306,6 +49335,30 @@
       "body": ""
     },
     {
+      "id": "gurls-run-boy-run",
+      "name": "Run Boy, Run",
+      "bands": [
+        "gurls"
+      ],
+      "year": 2018,
+      "image": "img/cds/gurls-run-boy-run.avif",
+      "image_source": "https://open.spotify.com/album/5pNGpSFT1tL4tVbS27LWrz",
+      "bandcamp_id": 4195633401,
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/5pNGpSFT1tL4tVbS27LWrz"
+        },
+        {
+          "type": "bandcamp",
+          "url": "https://gurls.bandcamp.com/album/run-boy-run"
+        }
+      ],
+      "added": "2026-12-06",
+      "body": "",
+      "rank": 0
+    },
+    {
       "id": "hainbach-buchla-stories",
       "name": "Buchla Stories",
       "bands": [
@@ -49322,8 +49375,7 @@
         }
       ],
       "added": "2026-12-01",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "hannah-peel-the-endless-dance",
@@ -49611,7 +49663,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "katarina-gryvul-tysha",
@@ -49632,7 +49684,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "king-crimson-in-the-court-of-the-crimson-king",
@@ -49759,7 +49811,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "kovacs-shades-of-black",
@@ -49778,7 +49830,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "la-nina-furesta",
@@ -49876,7 +49928,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "lucrecia-dalt-a-danger-to-ourselves",
@@ -50249,7 +50301,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "rim-banna-the-mirrors-of-my-soul",
@@ -50268,7 +50320,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "rim-banna-voice-of-resistance",
@@ -50287,7 +50339,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "robert-fripp-evening-star",
@@ -50627,7 +50679,7 @@
       ],
       "added": "2026-12-02",
       "body": "",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "sisa-feher-bardo",
@@ -50820,7 +50872,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "thomas-naim-sounds-of-jimi",
