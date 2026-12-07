@@ -48900,7 +48900,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 6
+      "rank": 10
     },
     {
       "id": "bombino-nomad",
@@ -49356,7 +49356,7 @@
       ],
       "added": "2026-12-06",
       "body": "",
-      "rank": 0
+      "rank": 4
     },
     {
       "id": "hainbach-buchla-stories",
@@ -49662,8 +49662,7 @@
         }
       ],
       "added": "2026-12-03",
-      "body": "",
-      "rank": 9
+      "body": ""
     },
     {
       "id": "katarina-gryvul-tysha",
@@ -49683,8 +49682,7 @@
         }
       ],
       "added": "2026-12-03",
-      "body": "",
-      "rank": 10
+      "body": ""
     },
     {
       "id": "king-crimson-in-the-court-of-the-crimson-king",
@@ -49811,7 +49809,7 @@
       ],
       "added": "2026-12-03",
       "body": "",
-      "rank": 7
+      "rank": 11
     },
     {
       "id": "kovacs-shades-of-black",
@@ -49829,8 +49827,7 @@
         }
       ],
       "added": "2026-12-03",
-      "body": "",
-      "rank": 8
+      "body": ""
     },
     {
       "id": "la-nina-furesta",
@@ -49928,7 +49925,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 1
+      "rank": 5
     },
     {
       "id": "lucrecia-dalt-a-danger-to-ourselves",
@@ -50117,6 +50114,82 @@
       "body": ""
     },
     {
+      "id": "mulatu-astatke-inspiration-information-3",
+      "name": "Inspiration Information 3",
+      "bands": [
+        "mulatu-astatke"
+      ],
+      "year": 2009,
+      "image": "img/cds/mulatu-astatke-inspiration-information-3.avif",
+      "image_source": "https://open.spotify.com/album/2hb6aPSmJLdS99oFOp34EP",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/2hb6aPSmJLdS99oFOp34EP"
+        }
+      ],
+      "added": "2026-12-07",
+      "body": "",
+      "rank": 0
+    },
+    {
+      "id": "mulatu-astatke-mulatu-plays-mulatu",
+      "name": "Mulatu Plays Mulatu",
+      "bands": [
+        "mulatu-astatke"
+      ],
+      "year": 2025,
+      "image": "img/cds/mulatu-astatke-mulatu-plays-mulatu.avif",
+      "image_source": "https://open.spotify.com/album/7p6BngLDdLeAeY38yptAjc",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/7p6BngLDdLeAeY38yptAjc"
+        }
+      ],
+      "added": "2026-12-07",
+      "body": "",
+      "rank": 1
+    },
+    {
+      "id": "mulatu-astatke-mulatu-steps-ahead",
+      "name": "Mulatu Steps Ahead",
+      "bands": [
+        "mulatu-astatke"
+      ],
+      "year": 2010,
+      "image": "img/cds/mulatu-astatke-mulatu-steps-ahead.avif",
+      "image_source": "https://open.spotify.com/album/7jEivoGNSPuXZhpO2SQrLR",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/7jEivoGNSPuXZhpO2SQrLR"
+        }
+      ],
+      "added": "2026-12-07",
+      "body": "",
+      "rank": 2
+    },
+    {
+      "id": "mulatu-astatke-sketches-of-ethiopia",
+      "name": "Sketches of Ethiopia",
+      "bands": [
+        "mulatu-astatke"
+      ],
+      "year": 2013,
+      "image": "img/cds/mulatu-astatke-sketches-of-ethiopia.avif",
+      "image_source": "https://open.spotify.com/album/6V6wJHMllFp3uyn1IBlLw3",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/6V6wJHMllFp3uyn1IBlLw3"
+        }
+      ],
+      "added": "2026-12-07",
+      "body": "",
+      "rank": 3
+    },
+    {
       "id": "naissam-jalal-al-akhareen",
       "name": "Al Akhareen",
       "bands": [
@@ -50301,7 +50374,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 2
+      "rank": 6
     },
     {
       "id": "rim-banna-the-mirrors-of-my-soul",
@@ -50320,7 +50393,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 3
+      "rank": 7
     },
     {
       "id": "rim-banna-voice-of-resistance",
@@ -50339,7 +50412,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "robert-fripp-evening-star",
@@ -50678,8 +50751,7 @@
         }
       ],
       "added": "2026-12-02",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "sisa-feher-bardo",
@@ -50872,7 +50944,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 5
+      "rank": 9
     },
     {
       "id": "thomas-naim-sounds-of-jimi",
