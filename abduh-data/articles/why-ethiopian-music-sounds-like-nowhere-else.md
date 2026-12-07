@@ -9,6 +9,8 @@ countries:
   - "[[ethiopia]]"
 styles:
   - "[[jazz]]"
+tags:
+  - "[[video]]"
 source: https://www.youtube.com/watch?v=Xk1WyAkrqNE
 author: Project Nkali
 published: 2026-12-04

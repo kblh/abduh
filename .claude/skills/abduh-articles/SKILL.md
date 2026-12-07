@@ -16,6 +16,7 @@ Zpracuje složku `abduh-data/Clippings/` (články uložené Obsidian Web Clippe
 3. **U každého článku** (nejdřív zjisti, zda už není ve sbírce: `grep -l '<source>' abduh-data/articles/*.md`; pak stačí `{"clipping":"…"}`; čti clipping `parseClipping`, nebo přímo soubor):
    - **Kapely:** najdi v textu jména kapel/umělců a porovnej s `ls abduh-data/bands` (bez diakritiky, velikosti písmen). Zařaď jen ty, které ve sbírce jsou. Neexistující vypiš uživateli (neměj je v `bands`), nezakládej je.
    - **Země, styly, tagy:** jen z existujících (`ls abduh-data/countries abduh-data/styles abduh-data/tags`). Nápověda: rubriky článku (řádek „Rubriky"), země zařazených kapel. Co nenajdeš, vynech.
+   - **Video:** je-li článek video s transkriptem (`source` na youtube.com / youtu.be nebo text začíná `![](https://www.youtube.com/watch?v=…)` a obsahuje sekci `## Transcript`), přidej do `tags` tag `video`. Neexistuje-li, nejdřív ho založ: `{"type":"tag","fields":{"name":"video"}}` přes `add-entity.js`. U už zařazeného článku ho doplň přes `node scripts/add-entity.js --merge` (`{"type":"article","id":"…","fields":{"name":"<název>","tags":["video"]}}`).
    - **Shrnutí (u nového článku povinné, veřejné; u už zařazeného nech stávající):** 2–4 věty česky, vlastními slovy, bez citací a bez spoilerů celého textu.
 4. **Zařaď:**
    ```
