@@ -216,6 +216,7 @@ body[data-route="map"] .paper { padding: 0; }
 .map-dot:hover .map-circle, .map-dot:focus-visible .map-circle, .map-cluster:hover .map-circle, .map-cluster:focus-visible .map-circle { stroke: var(--ink); stroke-width: 4; }
 .map-title { position: absolute; left: var(--gutter); top: 12px; display: flex; flex-direction: column; gap: 6px; pointer-events: none; background: color-mix(in srgb, var(--bg) 85%, transparent); padding: 8px 12px; border: 2px solid var(--line-strong); }
 .map-title .eyebrow { font: 700 11px var(--font-body); letter-spacing: .12em; color: var(--ink-soft); }
+.map-title a { pointer-events: auto; padding: 6px 12px; align-self: flex-start; }
 .map-title strong { font: 400 20px/1.1 var(--font-display); text-transform: uppercase; }
 .map-controls { position: absolute; right: var(--gutter); bottom: 16px; display: flex; flex-direction: column; gap: 8px; }
 .map-btn { width: 44px; height: 44px; border: 2px solid var(--line-strong); background: var(--bg); font: 700 20px var(--font-body); cursor: pointer; }

@@ -140,7 +140,9 @@ export function render({ store, params }) {
     btn('−', 'Oddálit', () => pz.zoomBy(1 / 1.4)),
     btn('⤢', 'Zobrazit celou mapu', () => pz.fit(worldBounds)));
   const status = h('p', { class: 'state map-state' }, 'načítám mapu…');
-  const title = h('div', { class: 'map-title' }, h('span', { class: 'eyebrow' }, 'MAPA'), h('strong', null, `${located.length} kapel na mapě`));
+  const title = h('div', { class: 'map-title' }, h('span', { class: 'eyebrow' }, 'MAPA'), located.some((b) => b.id === focusId)
+    ? h('a', { class: 'stamp-link graph-back', href: `#/bands/${encodeURIComponent(focusId)}` }, '← zpět na detail')
+    : h('strong', null, `${located.length} kapel na mapě`));
   const wrap = h('div', { class: 'map-wrap' }, stage, title, controls, status);
 
   let fitted = false;
