@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[funk]]"
+location:
+  - 39.5
+  - -99.06
 tags:
   - "[[woman]]"
 image: bands/betty-davis.avif
