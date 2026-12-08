@@ -387,3 +387,20 @@ U kapel ve vzorku „styl + země“ zbývá asi 100 bez bia, u kapel bez stylu 
 - [ ] (Bandcamp follow, 41 kapel) Nově zapsáno ze 3 screenshotů Bandcampu, bio a odkazy z webu (Spotify nikde neověřen, jen Bandcamp/Wikipedia), styly jsou odhad: `goya-gumbani`, `lea-maria-fries`, `loraine-james`, `heinali-andriana-yaroslava-saienko`, `ursula-sereghy`, `tomas-niesner`, `pluhm`, `leoni-leoni`, `son-lux`, `evija-vebere`, `frederika`, `church-andrews-matt-davies`, `takeo-watanabe`, `isan`, `proem`, `floex`, `florist`, `anna-b-savage`, `rich-hinman`, `nala-sinephro`, `me-lost-me`, `vanishing-twin`, `sanam`, `sofie-birch`, `holly-herndon`, `arushi-jain`, `liv-e`, `matthew-herbert`, `tomaga`, `lndfk`, `amon-tobin`, `sam-gendel`, `c-mon-tigre`, `clap-clap`, `alif-hilal`, `cucina-povera`, `anna-butterss`, `jeff-parker`, `maia-barouh`, `astrid-engberg`, `laura-misch`.
 - [ ] (Bandcamp follow) Nejistá identita: `church-andrews-matt-davies` (na Bandcampu zkráceno, možná jen Church Andrews), `clap-clap` (na stránce spíš projekt Torozebu), `c-mon-tigre` (země Itálie, sídlo NY), `tomaga` (bez odkazu, oficiální Bandcamp nenalezen), `alif-hilal` (dříve Lyra Pramuk), `holly-herndon`, `amon-tobin`, `anna-butterss` (původem USA/Austrálie, zapsáno usa). Bez bia: `leoni-leoni`, `rich-hinman`. Bez obrázku všechny.
 - [ ] (Bandcamp follow) Vynecháno jako vydavatelství: Artificial Owl Recordings, prolog-records, Akuphone, Trovarobato, Kryptox, Okum, Health (UK), neuf.
+
+## 9. Z poslední session (GURLS, alba na poličce Indie Orient)
+
+- [ ] GURLS (`gurls`, `gurls-run-boy-run`): bio stojí na jednom útržku z vyhledávání (norské jazzové trio, debut na MaiJazz Stavanger 2017, album 2018). Členy jsem nenašel, v `members` nejsou. Ověřit.
+- [ ] Obrázek GURLS: fotka od uživatele z dailyscandinavian.com (autorka Julia Marie Naglestad), licence neznámá. Zkontrolovat ořez 400×400 a případně vyměnit.
+- [ ] GURLS: na Bandcampu je ještě album Oui (s Trondheim Jazz Orchestra) a další vydání, nezařazeno. Zeptat se, co přidat. Kapela ani album nejsou na žádné poličce.
+- [ ] Kovacs: bio zmiňuje Static Tears (2026), ale CD jsem na přání odebral. Rozhodnout, jestli bio upravit.
+- [ ] Bia Lou Reed, The Velvet Underground a Rim Banna (alba z poličky Indie Orient) nejsou ověřená.
+- [ ] Nové záznamy (GURLS, Katarina Gryvul, Betty Bonifassi, Kovacs, Lou Reed, VU, Rim Banna): detail a mapu jsem v prohlížeči nezkontroloval.
+- [ ] Lokace kapel z USA a Kanady jsou jen středy zemí (`set-locations.js`), na mapě se překrývají.
+- [ ] `grazia-peretz-zapomoenuty-klenot-z-izraele-70-let`: článek nemá odkaz na kapelu `grazia`.
+- [ ] `systema-solar`: chybí styly.
+- [ ] Kapely zmíněné v článcích, které ve sbírce nejsou: projít a rozhodnout, co založit.
+- [ ] `.env.example` pro `ABDUH_ARTICLE_KEY`: rozhodnout, jestli ho do repa dát (jen vzor bez hodnoty).
+- [ ] Po odemčení zkontrolovat v UI kvalitu zašifrovaných článků (obrázky, YouTube přehrávač).
+- [ ] Mapa: mobilní rozložení a světlé téma při husté mapě.
+- [ ] Nesledované soubory `add.md`, `map-page.md`, `new-articles.md` jsou tvoje zadání, necommitnuto.
