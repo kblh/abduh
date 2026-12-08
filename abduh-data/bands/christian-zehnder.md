@@ -12,3 +12,5 @@ image_source: https://www.deezer.com/artist/305668
 ---
 
 Švýcarský zpěvák a skladatel, narozený roku 1961 v Curychu.
+
+- Švýcarský hlasový kouzelník; album Kraah. (WMB 09-08-30)

@@ -17,3 +17,5 @@ links:
 ---
 
 Brazilská skupina z Salvadoru v Bahii, která vznikla v roce 2007. Je známá energickými koncerty a směsí bahijské hudby s elektronikou. Název se píše také BaianaSystem.
+
+- Dubová parta z Bahie (Brazílie); kapelník Robertinho Barreto hraje na malou kytarku baiana. (WMB 11-11-20)

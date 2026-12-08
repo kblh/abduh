@@ -15,3 +15,5 @@ links:
 ---
 
 Olivia Ruiz, vlastním jménem Olivia Blanc, je francouzská zpěvačka zařazovaná do žánru nouvelle chanson. Proslavila se v roce 2001, kdy došla do semifinále francouzské pěvecké soutěže Star Academy.
+
+- Rodačka z Carcassonne, kariéra od soutěže Star Academy 2001; album La Femme Chocolat (2006) (WMB 12-10-21)

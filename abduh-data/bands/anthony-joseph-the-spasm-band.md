@@ -15,3 +15,5 @@ links:
 ---
 
 Anthony Joseph (nar. 1966) je britsko-trinidadský básník, romanopisec, hudebník a vysokoškolský pedagog; za sbírku Sonnets for Albert získal v roce 2023 cenu T. S. Eliota. Hudebně vystupuje se skupinou The Spasm Band, působící od roku 2005 ve Velké Británii.
+
+- Trinidadský raper a básník; album Rubber Orchestras (2011); Petr Dorůžka: hip-hop s africkou magií, voodoo funk, "hudební recitace". (WMB 12-06-24)

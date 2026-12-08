@@ -17,3 +17,6 @@ links:
 ---
 
 Sväng je finské kvarteto, v němž hrají všichni členové na harmoniky. Založil je kolem roku 2003 Jouko Kyhälä a hraje v něm také Eero Turkka, [[eero-grundstrom|Eero Grundström]] a Pasi Leino na basovou harmoniku. Hudba skupiny vychází z finského folku a přidává balkánské rytmy a tango. Vydala několik alb, například Sväng Plays Sibelius (2015) a Svängo Nuevo (2024).
+
+- Finská kapela se čtyřmi foukacími harmonikami; Arctic Paradise 2012. (WMB 11-12-11)
+- Finské harmonikové kvarteto; album Hauptbahnhof (2017, Galileo). (WMB 17-08-20)

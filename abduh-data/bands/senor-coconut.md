@@ -15,3 +15,7 @@ links:
 ---
 
 Señor Coconut je přezdívka německého elektronického hudebníka a producenta Uwe Schmidta, známého i jako Atom™. V devadesátých letech se přestěhoval do Chile a pod tímto jménem se věnoval elektro-latinskému zvuku.
+
+- Uwe Schmidt, Němec žijící v Chile; Around the World (2008) (WMB 13-01-06)
+- Uwe Schmidt, Němec z chilské elektronické scény, od 90. let; El Baile Alemán (2000) (WMB 13-06-30)
+- Chilská kapela (producent Uwe Schmidt), album Fiesta Songs (2003, Emperor Norton), latinská verze Smoke on the Water (WMB 16-05-22)

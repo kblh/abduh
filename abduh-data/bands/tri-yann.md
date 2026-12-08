@@ -15,3 +15,5 @@ links:
 ---
 
 Tri Yann je francouzská skupina z Nantes, kterou v roce 1969 založili Jean Chocun, Jean-Paul Corbineau a Jean-Louis Jossic; jméno znamená bretonsky Tři Janové z Nantes. Hraje středověký folk rock postavený na tradičních bretonských baladách a je známá okázalými kostýmy. Debutovala albem Tri Yann an Naoned (1972).
+
+- Bretaňská folk-rocková kapela vzniklá 1970, navazuje na Alana Stivella; album La Découverte ou l'ignorance (WMB 10-05-23)

@@ -24,3 +24,6 @@ links:
 ---
 
 Anglický kytarista, skladatel a producent (nar. 1961 v Londýně), který část dětství prožil v Egyptě. V 80. letech hrál s Impossible Dreamers a v Invaders of the Heart Jaha Wobbla, později spolupracoval s [[robert-plant|Robertem Plantem]] na albu Mighty ReArranger. Jako producent stál za prvním a třetím albem [[tinariwen|Tinariwen]]. Spojuje blues se saharskou a západoafrickou hudbou – v duu s gambijským griotem Juldehem Camarou a později s italským hudebníkem Mauro Durantem.
+
+- Britský kytarista, proslul spoluprací s Robertem Plantem; člen tria Les Triaboliques; od 2007 duo JuJu s gambijským griotem Juldeh Camarou; producent alba Iness Mezel Beyond the Trance. (WMB 12-01-08)
+- Britský kytarista a producent, spoluhráč Roberta Planta; láska k hudbě severozápadní Afriky a Tuaregů; produkoval Iness Mezel (Beyond the Trance, 2010), Terakaft (Alone), Rachid Taha (Zoom), Bassekou Kouyaté, Tinariwen (Aman Iman 2007) (WMB 16-10-09)

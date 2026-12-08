@@ -10,3 +10,5 @@ location:
   - 44.18
   - 17.82
 ---
+
+- Bosenská formace. (WMB 12-06-17)

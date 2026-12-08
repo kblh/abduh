@@ -15,3 +15,5 @@ links:
 ---
 
 Český folkový hudebník narozený roku 1959.
+
+- Moravský rocker, autor písní, které zlidověly (Sbohem galánečko, Husličky, A vy páni muzikanti); album Každý den jinak (Ej dudy moje – autor Luboš Nohavica). (WMB 09-07-05)

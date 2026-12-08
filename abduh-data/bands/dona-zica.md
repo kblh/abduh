@@ -15,3 +15,5 @@ links:
 ---
 
 Euzébia Silva de Oliveira, známá jako Dona Zica, byla brazilská tanečnice sambou z escoly Mangueira v Riu de Janeiru. Později sehrála důležitou roli ve favele Mangueira.
+
+- Skupina ze São Paula; v čele Iara Rennó a Andreia Dias; album Composição (2004). (WMB 09-08-16)

@@ -15,3 +15,5 @@ links:
 ---
 
 Camélia Jordana je francouzská zpěvačka, autorka písní a herečka. Proslavila se v roce 2009 v televizní soutěži Nouvelle Star, kde skončila třetí. Od roku 2013 hraje také hlavní role ve filmech.
+
+- Mladá francouzská zpěvačka, 3. místo ve francouzské Superstar 2009; debut Camélia Jordana, pop s kořeny šansonu (WMB 12-10-21)

@@ -15,3 +15,5 @@ links:
 ---
 
 Kolumbijský písničkář a interpret música llanera, lidové hudby východních kolumbijských planin. Narodil se roku 1951 v Sogamosu a dětství prožil v oblasti Casanare, což se promítá do jeho písní. Natočil více než dvacet alb a v roce 2008 získal Latin Grammy za album ¡Caballo!.
+
+- Kolumbijský zpěvák "llanero" (kovbojská hudba, harfa, cuatro); album Caballo (2008) (WMB 10-07-11)

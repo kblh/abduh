@@ -15,3 +15,5 @@ links:
 ---
 
 Zpěvačka narozená roku 1961 v senegalském Dakaru, spojená především s Kapverdami, vlastí svých rodičů. Vyrůstala v Mauritánii a v jedenácti letech se přestěhovala do USA. Její hudba spojuje mornu s latinskými vlivy a salsou; za svou inspiraci a „kmotru“ označuje Cesárii Évora.
+
+- Kapverdská zpěvačka nar. v Dakaru, dětství v Mauretánii a na Rhode Islandu; Cesária Évora její hudební kmotra; album Danca Ma Mi (2005). (WMB 12-05-13)

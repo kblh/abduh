@@ -19,3 +19,6 @@ links:
 ---
 
 Brazilský bubeník a perkusionista, který se proslavil koncem šedesátých let v souboru Quarteto Novo. Po přesídlení do USA hrál jazzfusion s Milesem Davisem, Return to Forever, Weather Report a Santanou. Je manželem zpěvačky Flory Purim.
+
+- Nejslavnější brazilský jazzový bubeník a perkusista, téměř 70letý; album Seeds On The Ground (1971); vzor Miloše Vacíka (WMB 10-05-23)
+- Jeden z nejslavnějších brazilských perkusistů, velký oblíbenec Miloše Vacíka; album Seeds On The Ground (1971) s berimbau (WMB 12-07-29)

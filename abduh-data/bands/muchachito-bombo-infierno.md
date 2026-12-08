@@ -18,3 +18,5 @@ links:
 ---
 
 Muchachito Bombo Infierno je španělská kapela z Katalánska, z okolí Barcelony. Vydala alba Vamos que nos vamos (2005), Visto lo visto (2007), Idas y vueltas (2010), El Jiro (2016) a Qué puede salir mal (2023). Mezi členy patří Jairo Perera a Silvano Cirujano.
+
+- Barcelona, zpěvák Jairo Perera alias Muchachito; album Idas y Vueltas (2010). (WMB 11-07-24)

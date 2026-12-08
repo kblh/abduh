@@ -13,3 +13,5 @@ links:
 ---
 
 Orchestre National de Barbès je skupina založená roku 1995 v pařížské čtvrti Barbès, podle níž dostala jméno. Vytvořil ji baskytarista a skladatel Youcef Boukella a hraje směs alžírského raï, kabylské hudby, salsy, reggae, jazzu, funku a rocku. Mezi její alba patří En concert, Poulina, Alik a Dame de cœur.
+
+- Potomci alžírských emigrantů ve Francii; debut Poulina (2000), album Alik. (WMB 09-03-09)

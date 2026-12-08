@@ -17,3 +17,6 @@ links:
 ---
 
 Libanonská zpěvačka a hudebnice narozená roku 1968, známá také jako humanitární aktivistka. Patří k nejpopulárnějším hlasům arabského světa a zpívá často angažované písně s libanonskou a vlasteneckou tematikou.
+
+- Libanonská popová hvězda, proslavila se v 80. letech nacionálními písněmi; z umělecké rodiny (otec divadelní režisér, matka zpěvačka, bratr skladatel píše většinu jejích písní). Album Ta'awadna Aleik. (WMB 08-12-14)
+- zpívá na albu Ta'awadna Aleik. (WMB 09-09-27)

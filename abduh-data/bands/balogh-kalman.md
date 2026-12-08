@@ -15,3 +15,5 @@ links:
 ---
 
 Kálmán Balogh je maďarský hráč na cimbál, narozený v roce 1959, a vedoucí souboru Kálmán Balogh's Gypsy Cimbalom Band. Mezi jeho nahrávky patří například alba Gipsy Colours a Aroma.
+
+- Maďarský virtuoz na cimbál, album Delibab (2010) (WMB 13-09-15)

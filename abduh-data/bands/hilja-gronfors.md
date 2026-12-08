@@ -15,3 +15,5 @@ links:
 ---
 
 Finská zpěvačka, narozená roku 1952 v Juuce, která zpívá tradiční romské písně. Sbírala romské písňové dědictví, vydala tři alba a vystupuje se skupinou Latšo Džinta. Učila romskou hudbu v Kaustinenu i na Sibeliově akademii a v roce 2014 získala cenu Suomi za práci pro romskou kulturu.
+
+- Finská romská zpěvačka; sebrala přes 100 romských lidových písní; album Resorit (spec 11-12-06)

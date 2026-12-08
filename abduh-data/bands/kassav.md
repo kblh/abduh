@@ -20,3 +20,5 @@ links:
 ---
 
 Guadeloupská skupina založená roku 1979, která je často označována za průkopníka žánru zouk. Její hudba vychází z rytmů gwo ka a kombinuje kadans a lypso. K dlouholetým členům patří Jocelyne Béroard, Jean-Philippe Marthély, Jean-Claude Naimro a Georges Décimus.
+
+- Kapela hrající zouk (Guadeloupe, Martinik), od 1979; album Nou La (2000) (WMB 10-10-24)

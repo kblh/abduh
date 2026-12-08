@@ -15,3 +15,5 @@ links:
 ---
 
 Syrská zpěvačka a televizní osobnost narozená roku 1969 v Damašku, přezdívaná Megastar. Je dcerou zpěváka a skladatele Mustafy Nasriho a vystupovat začala už jako dítě. Patří k nejznámějším hlasům arabského světa.
+
+- Syrská zpěvačka; album Qanoun Kifak (2010) (WMB 14-08-23)

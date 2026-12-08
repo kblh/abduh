@@ -15,3 +15,5 @@ links:
 ---
 
 Chano Domínguez (nar. 1960 v Cádizu) je španělský klavírista latin jazzu, postbopu a flamenca. Začínal v progresivní rockové skupině CAI a později přešel k jazzu; vydal přes dvacet alb pod vlastním jménem. Spolupracoval například s Paquitem D’Riverou, Gonzalem Rubalcabou nebo Wyntonem Marsalisem a v roce 2012 byl nominován na Grammy za album Flamenco Sketches.
+
+- Flamenco na piano; album Flamenco Jazz; Solo con verte (WMB 08-01-13, 08-04-27)

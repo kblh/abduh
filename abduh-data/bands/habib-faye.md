@@ -13,3 +13,5 @@ links:
 ---
 
 Habib Faye byl senegalský baskytarista, klávesista, aranžér a producent. Od roku 1984 působil jako hudební ředitel doprovodné kapely [[youssou-n-dour|Youssou N'Doura]] Super Étoile de Dakar a produkoval téměř všechna jeho alba. Hrál také s [[peter-gabriel|Peterem Gabrielem]] a Branfordem Marsalisem a vedl vlastní soubory Harmattan a Habib Faye Quartet.
+
+- Senegalský basista, klávesista, na Grammy nominovaný producent, šéf doprovodné kapely Youssou N'Doura; album H2O (hosté Idrissa Diop, Manu Dibango); hrál s Gilbertem Gilem, Markem Knopflerem, Angélique Kidjo; mezi fanoušky Branford Marsalis a Joe Zawinul (WMB 12-08-26)

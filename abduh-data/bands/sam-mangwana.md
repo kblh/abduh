@@ -15,3 +15,5 @@ links:
 ---
 
 Zpěvák narozený roku 1945 v Léopoldvillu v tehdejším Belgickém Kongu angolským rodičům. Byl členem slavných souborů TPOK Jazz, African Fiesta a Afrisa International a vedl vlastní skupiny Festival des Maquisards a African All Stars. Hraje hlavně soukous smíšený s highlife, afrobeatem a biguine a v roce 1979 razil pojem „soukous sophistiqué“.
+
+- Narozen 1945 v Kinshase angolským rodičům; vyrostl na kubánské hudbě; album Galo Negro. (WMB 09-02-15)

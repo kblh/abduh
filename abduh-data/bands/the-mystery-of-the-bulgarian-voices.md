@@ -17,3 +17,5 @@ links:
 ---
 
 Název se pojí se souborem Le Mystère des Voix Bulgares, který tvoří ženský sbor Bulharského státního rozhlasu a televize pod vedením Krasimira Kjurkčijskiho. Stejnojmenné album sestavil v roce 1975 švýcarský etnomuzikolog a producent Marcel Cellier z nahrávek rozhlasu v Sofii. Ve Velké Británii ho v roce 1986 znovu vydalo 4AD a druhý díl (1988) získal Grammy za tradiční folkové album.
+
+- Bulharský a cappella projekt vydávaný od konce 80. let pod touto marketingovou značkou; Volume 3 (1991, Polygram) (WMB 16-05-15)

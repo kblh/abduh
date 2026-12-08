@@ -15,3 +15,5 @@ links:
 ---
 
 Les Cowboys Fringants jsou kanadská folk-rocková kapela z Québecu, založená v roce 1995 v Repentigny. Francouzské slovo fringant lze přeložit jako elegantní nebo hbitý.
+
+- Quebecká neo-tradicionalistická kapela s rockem; album La Grand-Messe (2004) (WMB 10-12-12)

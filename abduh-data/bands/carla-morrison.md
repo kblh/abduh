@@ -15,3 +15,6 @@ links:
 ---
 
 Mexická zpěvačka a kytaristka, jejíž hudba spadá do indie popu. Narodila se v roce 1986. Vydala tři studiová alba a získala několik ocenění, mimo jiné tři Latin Grammy a dvě nominace na Grammy.
+
+- Mexická folková písničkářka; album Déjenme llorar; Andrew Casillas: "Carla Morrison má co říct." (WMB 12-05-20)
+- Mexická držitelka Latin Grammy; album Dejenme Llorar (2012) (WMB 13-08-04)

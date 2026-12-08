@@ -15,3 +15,5 @@ links:
 ---
 
 Argentinská tangová skupina, kterou v roce 2003 v Barceloně založil argentinský hudebník a architekt Miguel Di Genova.
+
+- Projekt Balkan Airs: argentinské tango a balkánská cikánská hudba (2018) (WMB 19-01-27)

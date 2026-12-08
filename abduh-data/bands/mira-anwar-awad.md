@@ -17,3 +17,5 @@ links:
 ---
 
 Mira Awad, narozená 1975 v Ramehu, je palestinsko-izraelská zpěvačka, skladatelka a herečka. Její hudba spojuje pop, arabskou a world music. V roce 2009 reprezentovala Izrael na Eurovizi spolu s Noa. Hrála také v seriálu Arab Labor.
+
+- Izraelská arabská zpěvačka, herečka a skladatelka, nar. 1975 v Galileji (otec arabský křesťan lékař, matka Bulharka); 2009 Eurovision s Achinoam Nini - první Izraelka arabského původu a první píseň s arabským textem; album Bahlawan (2009) (WMB 15-06-20)

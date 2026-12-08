@@ -10,3 +10,5 @@ location:
 ---
 
 Noid je soubor z Petrozavodsku v Karélii, který vznikl v roce 2007. Skládá, aranžuje a hraje tradiční písně ve vepštině.
+
+- Karelská kapela, demo 2008 (WMB 10-10-31)

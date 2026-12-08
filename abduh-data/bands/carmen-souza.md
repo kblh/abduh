@@ -15,3 +15,5 @@ links:
 ---
 
 Portugalská jazzová zpěvačka a skladatelka kapverdského původu, narozená v roce 1981. Ve své hudbě spojuje kapverdské tradice s moderním i tradičním jazzem.
+
+- Kapverdská zpěvačka, album Kachupada (inspirované pokrmem cachupa) (WMB 13-02-03)

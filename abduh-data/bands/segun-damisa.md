@@ -17,3 +17,5 @@ links:
 ---
 
 Nigerijský afrobeatový hudebník, který podle dostupných zdrojů začínal jako perkusionista v komunitě Fely Kutiho a později spoluzaložil doprovodnou kapelu Femiho Kutiho Positive Force. Po usazení v Bordeaux ve Francii založil kolem roku 2004 skupinu Afro-Beat Crusaders, s níž natočil album s hostem Manu Dibangem.
+
+- Nigerijský perkusista, spolupracoval s Felou Kutim, Tonym Allenem, Femi Kutim; zemřel 2006 při natáčení alba Nigeria Dey Cry (vyšlo 2007) (WMB 14-08-02)

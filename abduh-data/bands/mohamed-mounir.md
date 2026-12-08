@@ -15,3 +15,5 @@ links:
 ---
 
 Egyptský zpěvák a herec narozený roku 1954, jehož kariéra trvá už přes čtyři desetiletí. Do své hudby míchá klasickou egyptskou hudbu, núbijskou tradici, blues, jazz i reggae. Jeho texty jsou známé filozofickým obsahem a vášnivým společenským i politickým komentářem. Fanoušci mu láskyplně říkají „El King“; rodina pochází z egyptské Núbie.
+
+- Nubijská rodina z Asuánu, zpěvák a herec, "El Malek" (král), jeden z nejpopulárnějších egyptských muzikantů; album Ahmar Shafayef (2003) (WMB 11-02-20)

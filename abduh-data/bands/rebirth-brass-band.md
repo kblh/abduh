@@ -17,3 +17,5 @@ links:
 ---
 
 Brass band z newyorské čtvrti Tremé v New Orleans, který v roce 1983 založili bratři Phillip a Keith Frazierovi, Kermit Ruffins a spolužáci ze střední školy. Navazuje na tradici second line a mísí ji s funkem, jazzem, soulem a hip hopem. V roce 2012 získal Grammy za album Rebirth of New Orleans a jeho úterní koncerty v baru Maple Leaf jsou v městě pojmem.
+
+- New Orleans, hrají od 1983 ve francouzské čtvrti; album Hot Venom (2001) (WMB 14-03-01)

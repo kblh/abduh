@@ -15,3 +15,5 @@ links:
 ---
 
 Senegalský zpěvák a skladatel žánru mbalax pocházející z rodiny wolofských griotů. Začínal v [[orchestra-baobab|Orchestre Baobab]], později založil vlastní skupinu Raam Daan, v níž působil až do své smrti v roce 2021.
+
+- Senegalský zpěvák, album Orientissime (podtitul Egypt - Indie - Senegal) (WMB 10-03-07)

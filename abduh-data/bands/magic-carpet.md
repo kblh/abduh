@@ -15,3 +15,5 @@ links:
 ---
 
 Průkopnická britská psychedelická folková kapela, která se poprvé objevila na počátku sedmdesátých let.
+
+- Psychedelická folková kapela z Londýna z počátku 70. let (dvě akustické kytary, sitár, tabla); debut 1972 (WMB 10-05-23)

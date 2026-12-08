@@ -19,3 +19,5 @@ links:
 ---
 
 Old Blind Dogs je skotská folková kapela z Aberdeenu, která působí od roku 1990. Zakládající členové se poznali na „buskerské dovolené“ ve skotské vysočině. Vedle skotské a keltské lidové hudby se v její hře objevují vlivy rocku, reggae, jazzu, bluesu i blízkovýchodních rytmů. Vydala například alba New Tricks (1992), Tall Tails (1994), Four on the Floor (2007) a Knucklehead Circus (2021).
+
+- Vznik léto 1990 při pouličním hraní; do 2010 12 alb; The Gab o Mey (2003) (WMB 14-09-27)

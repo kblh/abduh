@@ -15,3 +15,5 @@ links:
 ---
 
 Chorvatský rockový zpěvák, písničkář, básník a herec Darko Rundek (nar. 1956) začínal jako frontman skupiny Haustor. Po začátku jugoslávských válek odešel do Francie, kde nahrává s hudebníky z různých částí světa.
+
+- Chorvatský frontman Haustor, kabaretní styl, populární i mimo Chorvatsko; alba Mhm A-ha Oh Yeah Da-Da (2006), Live In Youth Club Belgrade (WMB 10-12-05)

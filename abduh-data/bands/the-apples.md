@@ -17,3 +17,5 @@ links:
 ---
 
 Izraelská kapela, kterou tvoří bubeník, kontrabasista, čtyři dechaři, dva DJové a zvukař u mixpultu. Hraje funk, jazz a groove.
+
+- Izraelská kapela: 2 DJ, bubeník, basák, velká dechová sekce; album Fly On It (2012) (WMB 14-01-25)

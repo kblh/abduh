@@ -15,3 +15,10 @@ links:
 ---
 
 Kubánský jazzový pianista z hudební rodiny: otec byl bubeník, matka profesionální zpěvačka a jeho nevlastními bratry jsou hudebníci Emilio Valdés a Jesús „Chuchito“ Valdés ml.
+
+- Kubánský pianista, album Yo, hosté ze západní Afriky: Sekou Kouyaté, Baba Sissoko, Fatoumata Diawara (WMB 13-06-23)
+- Kubánský pianista (36 let); Yo (2012), Neil Spencer (Observer) 4/5 hvězdiček (WMB 13-08-04)
+- Kubánský klavírista; koncert 27.3.2014 Divadlo Hybernia (WMB 14-03-15)
+- Kubánský klavírista; album ABUC (2016, Montuno) (WMB 16-12-11)
+- Kubánský klavírista, začínal jako bubeník v kapele hrající Beatles, vlastní afro-kubánské skladby od 14 let; album Yo (2012, JazzVillage); koncert 17. 10. 2018 v Divadle Hybernia (WMB 18-09-30)
+- Kubánský klavírista; album Yesun, host Ibrahim Maalouf (Libanon); kapelník Omary Portuondo (WMB 20-01-19)

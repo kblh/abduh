@@ -18,3 +18,5 @@ links:
 ---
 
 Esra Dalfidan je turecko-německá jazzová zpěvačka narozená roku 1975 v Solingenu. Studovala na konzervatoři v Amsterdamu a založila kapelu FIDAN, která spojuje jazz s lidovou hudbou Turecka a Ázerbájdžánu. Zpívá anglicky, německy a turecky a vydala alba Colors (2008) a CounterPoint (2010).
+
+- Zpěvačka tureckého původu, vyrostla v Solingenu, studuje jazz v Amsterdamu; album Counter Point (WMB 11-04-03)

@@ -15,3 +15,5 @@ links:
 ---
 
 Pětičlenná izraelská kapela, kterou v roce 2004 založili hudebníci z různých kulturních a etnických prostředí, jež společně tvoří izraelskou společnost.
+
+- Sefardské, jemenské a balkánské vlivy; album Erga (2009) (WMB 13-02-24)

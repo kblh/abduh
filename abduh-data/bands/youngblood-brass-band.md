@@ -17,3 +17,5 @@ links:
 ---
 
 Youngblood Brass Band je americká dechovka z Madisonu ve Wisconsinu, založená v roce 1998. Vydala šest alb a koncertovala po Spojených státech i Evropě.
+
+- Americká dechová kapela z Oregonu; album Pax Volumi (2013, Tru Thoughts); koncert 23. 10. 2017 Lucerna Music Bar. (WMB 17-09-10)

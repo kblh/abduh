@@ -17,3 +17,5 @@ links:
 ---
 
 La Fanfare du Belgistan je belgická dechovka se sídlem v okolí Bruselu, která vznikla v roce 2001 po inspiraci dechovými kapelami z Makedonie. Název odkazuje na smyšlený region východní Belgie. Později se rozrostla v Orchestre du Belgistan; vydala mimo jiné alba La Fanfare du Belgistan (2003) a Musiques et Danses du Belgistan (2009).
+
+- Belgická brass kapela, jazzovější, album Belgistan (2009) (WMB 11-04-10)

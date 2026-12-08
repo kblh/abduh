@@ -15,3 +15,5 @@ links:
 ---
 
 Francouzský zpěvák, kytarista, malíř a básník Emmanuel Cabut (1963–2010), původně kytarista punkové skupiny Chihuahua. Na počátku 90. let začal zpívat vlastní texty, debutoval albem La Marmaille nue (1993) a vydal také sbírku básní a román. Jeho hudba se od realistického šansonu a musette posunula k rocku a world music a písně často zachycují noční Paříž. Posledním studiovým albem je Rentrer au port (2009).
+
+- Francouzský šansoniér, v 17 letech punk-rock; zemřel na HIV ve 46 letech (2010); album In The Garden (2007) (WMB 12-10-21)

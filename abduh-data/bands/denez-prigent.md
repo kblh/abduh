@@ -15,3 +15,6 @@ links:
 ---
 
 Bretaňský písničkář a zpěvák, narozený roku 1966. Proslul zpěvem tradičních písní a cappella ve stylech kan ha diskan a gwerz, později začal zpívat i vlastní písně s technohudebním doprovodem. Vystupoval ve Francii i v zahraničí a nahrál sedm studiových a dvě živá alba.
+
+- Bretaň; Live Holl A-Gevret! (WMB 08-05-04)
+- Bretaňský zpěvák (nar. 1966), bretaňský folklór s elektronikou; album Live Holl A-Gevret! (2002). (WMB 09-09-04)

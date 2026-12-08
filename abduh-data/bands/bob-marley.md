@@ -20,3 +20,5 @@ links:
 ---
 
 Jamajský zpěvák, skladatel a kytarista, průkopník reggae a rastafariánská ikona. Společně s kapelou The Wailers dostal jamajskou hudbu do celého světa. Jeho synové Damian a Ky-Mani Marleyovi jsou rovněž hudebníci.
+
+- Reggae legenda, který dredy pro dnešek nejvíc proslavil; album Natty Dread (1974) (WMB 15-01-24)

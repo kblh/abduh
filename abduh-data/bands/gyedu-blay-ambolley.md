@@ -15,3 +15,5 @@ links:
 ---
 
 Ghanský hudebník, skladatel a producent hrající highlife. Byl prvním muzikantem z Ghany i ze světa, který začlenil rapové prvky do místních highlifeových rytmů, a vytvořil žánr simigwa.
+
+- Ghanský voodoo funk; kultovní album Simigwa (1975) (WMB 14-08-16)

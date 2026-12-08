@@ -15,3 +15,6 @@ links:
 ---
 
 Devítičlenná skupina z Montcada i Reixac u Barcelony, která vznikla v roce 2003 pod názvem Pegatina Sound System. Spojuje ska a katalánskou rumbu s prvky reggae a punku a v textech střídá katalánštinu, španělštinu, galicijštinu i portugalštinu. První album Al carrer! (2007) si kapela zaplatila sama, po velkém koncertování následovalo Via Mandarina (2009). V roce 2011 podnikla turné po Číně nazvané La PegaChina.
+
+- Katalánská rumba; název = samolepka; album Xapomelon (2011). (WMB 12-03-25)
+- Katalánská rumba; album Xapomelon (WMB 14-11-22)

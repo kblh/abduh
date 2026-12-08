@@ -17,3 +17,5 @@ links:
 ---
 
 Giora Feidman je argentinsko-izraelský klarinetista narozený roku 1936, který se specializuje na klezmer. Než začal sólovou kariéru, hrál v předních symfonických orchestrech.
+
+- Klarinetista narozený 1936 v Buenos Aires, nejmladší klarinetista Izraelské filharmonie; sólové party v Schindlerově seznamu (WMB 07-09-16)

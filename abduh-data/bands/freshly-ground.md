@@ -15,3 +15,5 @@ links:
 ---
 
 Jihoafrická afro-fusion popová kapela založená v roce 2002 v Kapském Městě. Nejvíc je známá písní Waka Waka, kterou nahrála s kolumbijskou zpěvačkou Shakirou; její videoklip má na YouTube přes čtyři miliardy zhlédnutí. Skupina se obvykle píše Freshlyground.
+
+- Jihoafrický afro-fusion band z Kapského Města, existuje od roku 2002; členové ze Jižní Afriky, Mosambiku a Zimbabwe. Album Nomvula (skladba Mowbray Kaap). (WMB 08-07-20)

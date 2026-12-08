@@ -16,3 +16,7 @@ links:
 ---
 
 Francouzsko-alžírská zpěvačka a skladatelka kabylského původu, vlastním jménem Fatiha Messaoudi. Začínala v doprovodné skupině alžírské hudebnice Djur Djury a poté se sestrou Malikou vytvořila duo. Její hudba spojuje funk, soul a jazz s berberskými a amazighskými vlivy; vydala alba Beyond the Trance (2011) a Strong (2015).
+
+- Alžírsko-francouzská zpěvačka (vlastním jménem Fatiha Messaoudi), nar. v Paříži, matka italsko-francouzská, otec alžírský kabylský; třetí album Beyond the Trance (2011) s producentem a kytaristou Justinem Adamsem; píše francouzsky. (WMB 11-07-10)
+- Beyond the Trance produkoval Justin Adams. (WMB 12-01-08)
+- Berberská zpěvačka z Alžírska; album Beyond the Trance (2010, produkce Justin Adams) (WMB 16-10-09)

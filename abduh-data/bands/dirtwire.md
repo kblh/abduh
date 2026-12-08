@@ -15,3 +15,5 @@ links:
 ---
 
 Americká kapela z oblasti San Francisco Bay Area, kterou tvoří Evan Fraser, David Satori a Mark Reveley. Hrají na neobvyklé nástroje z celého světa a spojují je s elektronikou do experimentální „swamptroniky“. Začínali jako duo Evana a Davida, Mark se přidal v roce 2016; všichni se potkali na California Institute of the Arts.
+
+- Americké duo David Satori a Evan Fraser, mnoho akustických nástrojů (kamale n'goni, berimbau) + elektronika; debut Dirtwire ke stažení na Bandcampu za dobrovolnou částku; objev od posluchače Martina Pobudy (WMB 12-12-09)

@@ -15,3 +15,5 @@ links:
 ---
 
 Tříčlenná kyperská kapela založená roku 2011 v Nikósii. Vystupovala na významných festivalech jako WOMEX, WOMAD nebo Rudolstadt a v roce 2019 získala cenu Songlines Music Awards v kategorii nejlepší skupina.
+
+- Kyperské trio (tzouras, kytara, trombon), jazzmani; album Angathin (2018); jméno = kouř (WMB 18-07-22)

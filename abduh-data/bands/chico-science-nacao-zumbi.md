@@ -19,3 +19,7 @@ links:
 ---
 
 Brazilská skupina z Pernambuka, kterou založil Chico Science, jedna z nejdůležitějších kapel hnutí manguebeat devadesátých let. Mísí rock, punk, funk, hip hop a regionální rytmy Pernambuca s důrazem na bicí. Chico Science zahynul při autonehodě v únoru 1997, kapela pak pokračovala jako Nação Zumbi. Za jeho života vydala alba Da lama ao caos (1994) a Afrociberdelia.
+
+- Chico Science (Francisco de Assis França) z Recife (Pernambuco), 1991 spojil bicí kapelu Lamento Negro s rockem; styl mangue bit; album Da Lama Ao Caos (1994), Afrociberdelia (WMB 10-09-26)
+- Album Da Lama Ao Caos (1994) s berimbau; proslavili velké maracatu bubny bombo spojené s rockovou kapelou, vznik stylu mangue bit (WMB 12-07-29)
+- Brazilská kapela ze státu Pernambuco (Recife), žánr manguebeat; rytmus maracatu a velké bubny s rockem a hip-hopem; debut Da Lama ao Caos (1994, Chaos/Sony Music) - přelom v brazilské hudbě po tropicálii (WMB 15-07-18)

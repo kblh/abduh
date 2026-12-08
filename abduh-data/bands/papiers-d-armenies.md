@@ -16,3 +16,5 @@ location:
 ---
 
 Papiers d'Arménies je skupina, která vystupuje na pařížských scénách, například v Le Comptoir nebo ve Studiu de l'Ermitage. Hrají v ní Macha Gharibian (klavír, zpěv), Dan Gharibian (kytara, zpěv), Aret Derderyan (akordeon, zpěv), Artyom Minasyan (duduk, klarinet) a Gerard Carcian (kamancha). První album vyšlo v roce 2006, novější deska se jmenuje Guentas Pashas.
+
+- Kapela Dana Gharibiana (frontman francouzské cikánské kapely Bratsch), arménský kytarista a zpěvák; název podle parfémovaných papírků od 1885; debut 2006 se stejným názvem, s kamancha a duduk (WMB 10-02-14)

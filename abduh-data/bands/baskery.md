@@ -19,3 +19,5 @@ links:
 ---
 
 Švédské americana a folkrockové trio tří sester Grety, Stelly a Sunnivy Bondessonových, které vzniklo v roce 2007. Začínalo jako odnož kapely Slaptones, v níž hrál na bicí jejich otec. Svůj styl samy označují za banjo punk, v roce 2014 se přestěhovaly do USA a v Nashvillu podepsaly smlouvu s Warner Bros. Vydaly šest studiových alb.
+
+- Švédské dívčí trio (Stockholm), banjo punk; debut Fall Among Thieves (2008, nahráno živě); New Friends (2011) (WMB 13-07-14)

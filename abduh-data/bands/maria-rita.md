@@ -17,3 +17,5 @@ links:
 ---
 
 Brazilská zpěvačka, dcera slavné zpěvačky Elis Reginy a klavíristy Césara Camarga Mariana. Mezinárodně se prosadila debutovým albem Maria Rita z roku 2003, po němž následovaly desky Segundo, Samba Meu nebo Elo. Spojuje MPB, jazz a samba a získala několik Latin Grammy.
+
+- Brazilská zpěvačka ze São Paula; album Elo (2011). (WMB 12-03-18)

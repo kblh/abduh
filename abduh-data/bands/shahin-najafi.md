@@ -15,3 +15,5 @@ links:
 ---
 
 Shahin Najafi, vlastním jménem Morteza Najafipour Moghadam, je íránský hudebník, zpěvák, skladatel, básník, autor a politický aktivista.
+
+- „Íránský Eminem“, žije v Německu; píseň Naghi (YouTube) – fatva a odměna 100 tisíc dolarů; album Hich Hich Hich (2012) (WMB 13-07-28)

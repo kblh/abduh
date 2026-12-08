@@ -15,3 +15,5 @@ links:
 ---
 
 Les Hurlements d'Léo je francouzská alternativní rocková skupina z Bordeaux, dnes osmičlenná. Inspirovala se kapelou Les Négresses Vertes a spojuje tradiční francouzský zvuk s akordeonem s prvky cikánské hudby, latiny, ska a punku.
+
+- Francouzská rocková šansonová kapela, nástupce Les Négresses Vertes / Mano Negra; první deska se prodala přes 50 000 kusů; album Bordel de luxe. (WMB 11-12-18)

@@ -15,3 +15,5 @@ links:
 ---
 
 Francouzský zpěvák, hudebník, autor písní a sběratel lidových písní tvořící v okcitánštině. Narodil se roku 1948 v marockém Meknesu a zemřel v roce 2025 v Arles.
+
+- Bývalý člen Mont-Joia; sólové album Pachiqueli ven de nuech. (WMB 08-08-17)

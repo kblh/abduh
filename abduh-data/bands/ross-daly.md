@@ -15,3 +15,5 @@ links:
 ---
 
 Ross Daly je hudebník irského původu, který se specializuje na krétskou lyru. Na Krétě žije více než třicet pět let.
+
+- V Londýně narozený Ir, mistr krétské lyry; původně chtěl hrát na sitár; na Krétě žije přes 35 let (Houdetsi u Iraklionu); album Microkosmos (2004) (WMB 16-02-06)

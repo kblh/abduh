@@ -15,3 +15,6 @@ links:
 ---
 
 Guillaume Perret (nar. 1980) je francouzský jazzový saxofonista a skladatel, hrající na tenorový a sopránový saxofon. S kapelou The Electric Epic vystupoval například na německém Deutsches Jazzfestival v roce 2013.
+
+- Francouzský saxofonista s hradbou efektů; zaujal na Womexu 2013, hudebně slabší, nejlepší skladba Ethiopic Vertigo (WMB 13-11-17)
+- Francouzský saxofonista s efekty (jako Hendrix přes wah-wah); debut produkoval John Zorn (Tzadik); Womex 2013, Colours 2014; album Open Me (2014); 26. 11. 2016 Akropolis (WMB 16-09-04)

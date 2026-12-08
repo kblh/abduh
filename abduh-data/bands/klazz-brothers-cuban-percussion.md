@@ -13,3 +13,5 @@ links:
 ---
 
 Mezinárodní hudební kvinteto, které spojuje klasickou hudbu a jazz s latinskoamerickými rytmy.
+
+- Album Classic Meets Cuba (2006), symfonická salsa (WMB 12-12-23)

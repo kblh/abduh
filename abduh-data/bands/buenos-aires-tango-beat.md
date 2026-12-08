@@ -10,3 +10,5 @@ location:
   - -35.22
   - -65.15
 ---
+
+- Moderní tangová kapela, debut 2009 (WMB 12-09-16)

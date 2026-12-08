@@ -15,3 +15,5 @@ links:
 ---
 
 Belgická folková skupina založená roku 1976 v prostředí mládežnického přírodního hnutí Wielewaaljongeren. Název odkazuje na salonní tanec kadrylu, vlámsky zvaný kwadril nebo kadril.
+
+- Vlámská kapela; tematické album De Andere Kust (2005) o imigrantech z Antverp do Ameriky (WMB 10-10-03)

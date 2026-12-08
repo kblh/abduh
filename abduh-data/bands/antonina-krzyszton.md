@@ -15,3 +15,5 @@ links:
 ---
 
 Polská písničkářka, skladatelka a textařka, rodným jménem Antonina Krzysztoń-Radomska, narozená 13. června 1954 v Krakově.
+
+- Polská písničkářka, skladatelka a textařka, vystupovala od roku 1980 (Festival zakázané písničky v Gdaňsku); objevila polskému publiku písně Karla Kryla – první kazeta Balady Karla Kryla (Bratříčku, zavírej vrátka). Album Perłowa Łódź. (WMB 08-12-07)

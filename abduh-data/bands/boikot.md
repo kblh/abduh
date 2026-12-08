@@ -15,3 +15,5 @@ links:
 ---
 
 Španělská punková kapela, která se vyznačuje společensky angažovanými texty.
+
+- Španělská ska-punková kapela; Bubamara (původně Goran Bregović, Kusturicův film Černá kočka, bílý kocour); album Amanecío. (WMB 09-01-18)

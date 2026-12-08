@@ -17,3 +17,9 @@ links:
 ---
 
 Chilská hudebnice narozená ve Francii (nar. 1977), politicky angažovaná rapperka. Proslavila se jako MC hip-hopové skupiny Makiza a později se prosadila i v latinskoamerickém popu.
+
+- Chilská raperka, druhá Chilanka nominovaná na Grammy; album La Bala (2011); DJ Dacel Elefant Mixtape (WMB 13-01-06)
+- Chilská raperka; album 1977 (2010) – nominace na Grammy za nejlepší latinskoamerickou nahrávku; La Bala (2012) dravější (WMB 13-01-20)
+- Debut 1977 (2009) (WMB 13-05-05)
+- Chilská raperka, dětství ve Francii (francouzský hip-hop); průlom album 1977 (2010); nové Vengo (2014) (host Shadia Mansour) (WMB 14-05-31)
+- Nominace na Grammy za album 1977 (v textu 1973/2009); rodiče utekli před Pinochetem do Francie; album Vengo (2014), host Juanito Ayala (WMB 14-09-20)

@@ -15,3 +15,5 @@ links:
 ---
 
 Anglická zpěvačka, herečka a spisovatelka indického původu, narozená roku 1965. Herectví se věnovala od konce sedmdesátých let a hudební kariéru zahájila na počátku let osmdesátých. Ta se předčasně uzavřela v roce 2009, kdy ji zastavil syndrom pálení v ústech.
+
+- Zpěvačka indického původu žijící v Británii; skladba Sacred Stones z alba Weaving My Ancestors' Voices. (WMB 08-09-28)

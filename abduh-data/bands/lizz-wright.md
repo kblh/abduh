@@ -19,3 +19,5 @@ links:
 ---
 
 Lizz Wright, vlastním jménem Elizabeth LaCharla Wright, je americká jazzová a gospelová zpěvačka.
+
+- Soul-jazzová zpěvačka (30 let, z Georgie), gospel, 4 sólová alba; The Orchard (2008) (WMB 10-11-28)

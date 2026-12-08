@@ -15,3 +15,5 @@ links:
 ---
 
 Takana Zion, občanským jménem Mohamed Mouctar Soumah, je guinejský zpěvák narozený roku 1986 v Konakry. Zpívá anglicky, francouzsky i v jazycích sosso, pular a malinké.
+
+- Guinejský reggae zpěvák; album Zion Prophet (2007) (WMB 14-09-13)

@@ -17,3 +17,5 @@ links:
 ---
 
 Hypnotic Brass Ensemble je osmičlenný chicagský dechový soubor složený z osmi synů jazzového trumpetisty Phila Cohrana. Jejich styl sahá od hip-hopu přes jazz a funk po rock, kalypso a cikánskou hudbu a nazývají ho „now music“.
+
+- 9členný brass band z Chicaga (WMB 10-11-28)

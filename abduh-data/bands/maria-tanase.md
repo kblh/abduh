@@ -15,3 +15,6 @@ links:
 ---
 
 Maria Tănase (1913–1963) byla rumunská zpěvačka a herečka, rodačka z Bukurešti. Na jevišti debutovala roku 1934, v rozhlase poprvé zazněla o čtyři roky později a v roce 1939 reprezentovala Rumunsko na světové výstavě v New Yorku. Spojovala tradiční rumunskou lidovou hudbu s romancí, tangem, šansonem a operetou. Je považována za rumunskou národní divu a často se srovnává s Édith Piaf.
+
+- "Rumunská Edith Piaf", zemřela 1963; jedna z největších postav rumunského ženského zpěvu (WMB 07-08-19)
+- Nejslavnější rumunská zpěvačka, nepřesně přezdívaná rumunská Edith Piaf; z movité rodiny (otec majitel zahradnictví), lidové písně se učila od zaměstnankyň; přenášela folklor do městského prostředí; album Malediction d'Amour (WMB 15-03-07)

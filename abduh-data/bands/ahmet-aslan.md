@@ -18,3 +18,6 @@ links:
 ---
 
 Turecký hudebník zazského původu z Dersimu. Hraje vlastní interpretace anatolské lidové hudby a zpívá turecky, zazaki a kurdsky. Používá nástroj di-tar, který sám vytvořil jako kříženec bağlamy a flamencové kytary. Album Budala Aurası vyšlo v roce 2019.
+
+- Kurdský zpěvák, kytarista a hráč na baglamu, 3 alba; Va U Waxt („Vítr a čas“) (WMB 13-02-10)
+- Kurdsko-zazský písničkář, rodák z Dersimu, bratranec Mikaila Aslana; po studiu v Istanbulu se přesunul do Německa; folk s pop a jazzovými vlivy; album Na-Mükemmel (2015, Kalan) (WMB 16-10-02)

@@ -17,3 +17,5 @@ links:
 ---
 
 Brazilská herečka, zpěvačka a skladatelka.
+
+- Brazilská zpěvačka z Rio de Janeira; album Thalma de Freitas (2006). (WMB 09-02-01)

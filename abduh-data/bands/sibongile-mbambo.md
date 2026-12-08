@@ -10,3 +10,5 @@ location:
 tags:
   - "[[woman]]"
 ---
+
+- Jihoafrická zpěvačka a výtvarnice; tříčlenná akustická kapela. (WMB 12-04-22)

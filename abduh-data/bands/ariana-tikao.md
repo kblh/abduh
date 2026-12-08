@@ -15,3 +15,5 @@ links:
 ---
 
 Ariana Tikao (nar. 1971 v Christchurchi) je novozélandská zpěvačka, hudebnice a autorka z kmene Kāi Tahu. Ve své tvorbě zkoumá maorskou identitu a často používá tradiční maorské nástroje taonga pūoro. Vydala tři sólová alba: Whaea, Tuia a From Dust to Light. V roce 2020 získala cenu Arts Foundation Laureate.
+
+- Maorská zpěvačka; album Tuia (2007); komorní, meditativní, tradice s elektronikou. (WMB 11-08-14)

@@ -15,3 +15,5 @@ links:
 ---
 
 Etiopský soubor, který v roce 1963 v Addis Abebě založil egyptsko-americký skladatel a etnomuzikolog Halim El-Dabh. Sdružoval až třicet hudebníků, zpěváků a tanečníků z různých oblastí a etnik země a byl prvním souborem tohoto typu, protože se tradiční nástroje a skupiny dosud takto nesetkávaly.
+
+- Etiopský ansámbl, tradiční hudba (Ethiopiques 23). (WMB 11-06-05)

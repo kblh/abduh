@@ -19,3 +19,5 @@ links:
 ---
 
 Americká skupina z Brooklynu, kterou založil a vede producent Rench (Oscar Owens). Spojuje pravý bluegrass s rapem do nového žánru a nejvíc se proslavila ústřední písní seriálu Justified stanice FX.
+
+- Newyorský Brooklyn, hip-hop + country; album Lightning On The Strings, Thunder On The Mic (2010); Colours of Ostrava – Drive scéna (WMB 13-07-14)

@@ -17,3 +17,6 @@ links:
 ---
 
 Doumbia Moussa Fakoly, známý jako Tiken Jah Fakoly, je ivorský reggae zpěvák a textař, narozený v roce 1968.
+
+- Africký reggae z Pobřeží slonoviny, žije v Bamaku; album African Revolution (2010); Colours of Ostrava 2013 (WMB 13-07-07)
+- Reggae zpěvák z Pobřeží slonoviny, dredy; album African Revolution (2010) (WMB 14-09-13)

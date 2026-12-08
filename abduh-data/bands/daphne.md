@@ -13,3 +13,5 @@ links:
 ---
 
 Daphné je francouzská písničkářka, autorka, skladatelka a zpěvačka narozená roku 1974 v Clermont-Ferrandu.
+
+- Francouzská zpěvačka, debut L'Émeraude (2005) – trip-hop s popem a šansonem; mezi oblíbenci Purcell, Mozart, Ravel, Stevie Wonder, Sting (WMB 12-10-21)

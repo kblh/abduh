@@ -17,3 +17,5 @@ links:
 ---
 
 Geoff Berner je kanadský zpěvák, písničkář a hudebník z Vancouveru. Na jevišti se obvykle doprovází na akordeon.
+
+- Kanadský zpěvák a akordeonista; novináři: "divoká kombinace šílenství a génia"; album Victory Party produkoval Josh Dolgin (Socalled). (WMB 11-07-31)

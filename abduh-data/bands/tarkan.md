@@ -18,3 +18,5 @@ links:
 ---
 
 Tarkan Tevetoğlu je v Německu narozený turecký zpěvák a skladatel.
+
+- Nejznámější turecký zpěvák, "popový princ", přes 15 mil. prodaných alb; hit Şımarık (TOP 10 v mnoha zemích); píseň Olurum Sana. (WMB 09-05-24)

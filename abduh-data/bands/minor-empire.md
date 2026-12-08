@@ -20,3 +20,5 @@ links:
 ---
 
 Turecko-kanadská skupina z Toronta, kterou v roce 2010 založili kytarista Ozan Boz a zpěvačka Ozgu Ozman. Míchá psychedelický rock, elektroniku, jazz a tradiční tureckou hudbu. Vydala alba Second Nature (2011) a Uprooted (2017).
+
+- Turecká kapela žijící v Kanadě; Petr Koláček je potkal na Womexu 2012; album Second Nature (2011) (WMB 13-02-10)

@@ -15,3 +15,5 @@ links:
 ---
 
 Francouzský romský kytarista gypsy jazzu, narozený 19. srpna 1962 v Saint-Denis.
+
+- Gipsy swing kytarista; album Gipsy Unity (2009) (WMB 14-07-19)

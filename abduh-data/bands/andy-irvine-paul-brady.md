@@ -12,3 +12,5 @@ image_source: https://www.deezer.com/search/andy-irvine-paul-brady
 ---
 
 Duo irských folkových hudebníků: multiinstrumentalisty Andyho Irvinea, spoluzakladatele [[sweeney-s-men|Sweeney's Men]] a [[planxty|Planxty]], a zpěváka a kytaristy Paula Bradyho. Společné album Andy Irvine/Paul Brady nahráli v srpnu 1976 ve studiu Rockfield a vyšlo v prosinci téhož roku.
+
+- 1976 album po rozpadu Planxty (WMB 13-03-17)

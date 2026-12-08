@@ -17,3 +17,6 @@ links:
 ---
 
 Djelimady Tounkara je malijský hudebník a jeden z nejvýznamnějších kytaristů Afriky.
+
+- Malijský kytarista z griotské rodiny; Sigui (WMB 07-08-05)
+- Malijský kytarista; album Djely Blues (2016, Label Bleu) (WMB 17-01-08)

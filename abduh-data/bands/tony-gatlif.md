@@ -15,3 +15,5 @@ links:
 ---
 
 Francouzský filmový režisér, který pracoval také jako scenárista, skladatel, herec a producent.
+
+- Romský režisér původem z Andalusie; k původu se přihlásil filmem Corre gitano (1981): "Jsem Cikán..."; Vengo (2000, 11. film, Antonio Canales), Gadjo Dilo (1997) (WMB 08-03-02)

@@ -17,3 +17,5 @@ links:
 ---
 
 Hudební projekt vzniklý v roce 1992, který spojuje newyorské salsové hudebníky se senegalskými zpěváky. Později se k němu přidali hudebníci z dalších afrických zemí pod názvem Africando All Stars.
+
+- Od 1990, salsa spojující americkou a africkou verzi; frontman ze Senegalu; album Ketukuba (WMB 10-03-28)

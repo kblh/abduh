@@ -17,3 +17,6 @@ links:
 ---
 
 Franco Luambo (1938–1989) byl konžský kytarista, zpěvák, skladatel a vůdce kapely, přezdívaný „čaroděj kytary“. Přes dvacet let vedl soubor TPOK Jazz, nejpopulárnější a nejvlivnější africkou kapelu své doby. Proslavil se mistrovským ovládnutím konžské rumby a jeho texty se dotýkaly lásky, vztahů i politiky.
+
+- Konžský kytarový velmistr; kompilace Guitar Hero (2011, Cantos Music) (WMB 12-10-28)
+- Konžský kytarista a klíčová postava moderní africké hudby 20. století, jeden z otců konžské rumby; album La Vérité de Franco (WMB 19-08-04)

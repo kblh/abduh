@@ -10,3 +10,5 @@ location:
 ---
 
 Maďarská world music kapela.
+
+- Maďarská kapela na kompilaci Putumayo Gypsy Groove (2007) (WMB 15-05-30)

@@ -15,3 +15,5 @@ links:
 ---
 
 Kolumbijský kytarista a skladatel (1948–2021), přezdívaný kmotr champety. Narodil se v Ciénaze a většinu života prožil v Barranquille. Jeho nahrávky z roku 1978 se často uvádějí jako první příklady champety criolla a reedice z let 2010 a 2013 mu přinesly mezinárodní pozornost.
+
+- Kolumbijský praotec žánru champeta; vánoční album El Maravilloso Mundo de Abelardo Carbono (1965, remasterováno) (WMB 14-08-16)

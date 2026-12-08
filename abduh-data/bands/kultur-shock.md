@@ -22,3 +22,6 @@ links:
 ---
 
 Folk-punková a gypsy-punková kapela ze Seattlu, aktivní od roku 1996, která o sobě říká, že je „živou kapelou dělnických přistěhovalců“. Mísí balkánský folk s punkem, rockem a metalem; zpívá a hraje na trubku Gino Srdjan Yevdjevich. Mezi alba patří Kultura-Diktatura (2004), We Came to Take Your Jobs Away (2006) a Ministry of Kultur (2011).
+
+- Multinárodní kapela (Srb, Bulhar, tři Američané, indonéský basista), balkánské standardy v drsném provedení; album Fucc The I.N.S. (WMB 09-05-31)
+- Americká kapela, album Kultura-Diktatura (WMB 10-01-01)

@@ -15,3 +15,5 @@ links:
 ---
 
 Chilská skladatelka, zpěvačka, folklioristka a výtvarnice (1917–1967). Byla průkopnicí hnutí Nueva Canción Chilena, které obnovilo chilskou lidovou hudbu a ovlivnilo i další země. Sbírala a zpracovávala tradiční písně a dnes patří k nejvýznamnějším postavám latinskoamerické hudby.
+
+- Zakladatelka chilské písničkářské tradice; Gracias a la vida (Mercedes Sosa, Elis Regina, Joan Baez); 1964 první Latinoameričanka s výstavou v Louvru; sbírala folklór (WMB 14-09-20)

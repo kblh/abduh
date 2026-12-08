@@ -15,3 +15,5 @@ links:
 ---
 
 Kapela švédského multiinstrumentalisty Aleho Möllera (nar. 1955), který hraje na mandolu, trubku, flétny, akordeon, buzuki a další nástroje. Möller začínal jako jazzový trumpetista, buzuki se naučil v Řecku a švédský folk propojuje s řeckými, indickými či západoafrickými vlivy. S kapelou vydal mimo jiné alba Bodjal (2004) a Argai (2012).
+
+- Švédský multiinstrumentalista Ale Möller; muzikanti z Řecka, Senegalu, Mexika, Kanady; album Djef Djel (2007). (WMB 09-11-15)

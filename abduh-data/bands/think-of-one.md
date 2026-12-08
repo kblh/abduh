@@ -15,3 +15,5 @@ links:
 ---
 
 Belgická hudební skupina z Antverp. Stálou sestavu tvoří David Bovée, Eric Morel, Tomas De Smet, Bart Maris a Roel Poriau, k nimž se přidávají inuitské hrdelní zpěvačky, gnawští hudebníci, brazilští virtuosové a mnoho dalších.
+
+- Belgický brass band; album Tráfico (2006) s Brazilci; nominace BBC World Music Awards 2007 (WMB 08-03-30)

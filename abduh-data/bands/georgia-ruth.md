@@ -15,3 +15,5 @@ links:
 ---
 
 Georgia Ruth (vlastním jménem Williams, nar. 1988) je velšská písničkářka a harfenistka, která zpívá anglicky i velšsky. Za debutové album Week of Pines získala v roce 2013 Welsh Music Prize. Později vydala alba Fossil Scale, Mai a Cool Head a moderuje pořad na BBC Radio Cymru.
+
+- Velšská harfenice a zpěvačka, hraje od dětství, unikátní styl vybrnkávání jako na kytaru; album Week of Pines (2013) (WMB 14-02-08)

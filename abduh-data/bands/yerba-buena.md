@@ -15,3 +15,5 @@ links:
 ---
 
 Yerba Buena byla latinskofúzní kapela, která působila v letech 2003 až 2009 a založil ji venezuelský hudebník a producent Andrés Levin. Spojovala kubánskou rumbu, kolumbijskou cumbii a karibskou socu s hip-hopem, soulem a afrobeatem.
+
+- Newyorská, nominovaná na Grammy; album Follow Me (2007) (WMB 13-06-30)

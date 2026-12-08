@@ -17,3 +17,5 @@ links:
 ---
 
 Jihoafrické hiphopové těleso kolem rapera Tumi Molekaneho s kytaristou Tiagem Correiou-Paulem, basistou Davidem Bergmanem a bubeníkem Paulem Chibangou. Hraje živý africký hip-hop s kytarami a rytmikou a sdílí část členů s mosambickou kapelou 340ml. Původně v ní hrála také houslistka Kyla-Rose Smith.
+
+- Jihoafrický MC, básník Tumi Molekane (30 let, nar. v Tanzanii, od 1992 v JAR); album Pick A Dream (2010). (WMB 11-09-25)

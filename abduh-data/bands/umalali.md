@@ -15,3 +15,7 @@ links:
 ---
 
 Hudební projekt belizského producenta Ivána Durána, postavený na příbězích Garifunského ženského projektu. Duran asi deset let nahrával garifunské zpěvačky a sbíral písně o životě garifunských žen, často v běžném prostředí, třeba v kuchyních nebo na ulici. Album The Garifuna Women's Project vyšlo v roce 2008 u Cumbanchy.
+
+- Belizský soubor; remix Miami (Phil Nicholas), Stonetree Records, 2017 (WMB 18-01-07)
+- Ženský protějšek Garifuna Collective, projekt Garifuna Women's Project, producent Ivan Duran (WMB 10-02-28)
+- Projekt tří silných ženských vokálů; Garifuna Women's Project (2008) (WMB 14-10-11)

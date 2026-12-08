@@ -17,3 +17,5 @@ links:
 ---
 
 Brazilská elektropopová skupina z Curitiby ve státě Paraná, ovlivněná baile funk (funk carioca). Původní sestavu tvořili Pedro D'Eyrot, Laura Taylor a Rodrigo Gorky. V roce 2006 je časopis Rolling Stone zařadil mezi nadějné kapely roku.
+
+- Brazilské elektro-popové trio; 2006 Rolling Stone zařadil mezi 10 kapel, které je třeba vidět naživo; album Tropical/Bacanal (2012), spolupráce s Rizzle Kicks (WMB 13-11-03)

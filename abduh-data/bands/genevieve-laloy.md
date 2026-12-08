@@ -15,3 +15,5 @@ links:
 ---
 
 Belgická písničkářka, hudebnice a sbormistryně narozená roku 1969 v Bruselu, známá hlavně francouzskými písněmi pro mladé publikum. Inspiraci čerpá z jazzu, folku, šansonu i world music. V roce 1990 spoluzaložila vokální soubor Méli-Mélo a za své nahrávky získala několik ocenění Akademie Charlese Crose.
+
+- Belgická zpěvačka a flétnistka (šanson), album Hirondelles (WMB 10-10-03)

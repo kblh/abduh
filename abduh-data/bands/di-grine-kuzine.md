@@ -15,3 +15,7 @@ links:
 ---
 
 Německá kapela založená roku 1993 v Berlíně, pojmenovaná podle klezmerové písně z roku 1921. Spojuje východoevropský klezmer a lidové písně se západními vlivy jako pop, ska nebo latin, což shrnuje heslem „Eastern Roots – Western Beats“. Mezi její alba patří Klezmer's Paradise (1999), Feribot (2001) a Berlin Wedding (2006). Získala několik cen, například německou cenu světové hudby RUTH (2002).
+
+- Německá kapela; SázavaFest 31. 7.-2. 8. 2008; Feribot (WMB 08-06-01)
+- Německo; SázavaFest 2008. (WMB 08-07-27)
+- Německý klezmer; 28. 3. 2012 v Akropoli. (WMB 12-03-25)

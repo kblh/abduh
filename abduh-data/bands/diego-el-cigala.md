@@ -15,3 +15,6 @@ links:
 ---
 
 Španělský romský flamencový zpěvák narozený roku 1968 v Madridu do rodiny romských umělců. Začínal v madridských flamencových klubech, vystupoval s tanečníky Mariem Mayou a Joaquínem Cortésem a nahrával s Tomatitem či Vicentem Amigem. Slavným se stal alby Lágrimas negras (2003) a Picasso en mis ojos (2005).
+
+- Vl. jménem Diego Ramón Jiménez Salazar, jeden z nejvýraznějších současných flamenco zpěváků, rád experimentuje; album Cigala & Tango (živě v Teatro Gran Rex, Buenos Aires), píseň Alfonsina y el mar proslavila nedávno zesnulá Mercedes Sosa (WMB 10-08-15)
+- Diego Ramón Jiménez Salazar, přezdívka "humr"; album Dos lágrimas (2008, kubánsko-španělské). (WMB 11-10-16)

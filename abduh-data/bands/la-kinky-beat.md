@@ -15,3 +15,5 @@ links:
 ---
 
 Španělská kapela, která vznikla v Barceloně roku 2003 a hrála do roku 2013. Vyrostla ze splynutí několika projektů: Trimelón, [[jaleo-real|Jaleo Real]], Radio Bemba, Afrodisian Band a Radar Bcn.
+
+- Barcelona; album Massive Underground; dub, reggae, drum'n'bass, rock, ska, punk, samba. (WMB 11-07-24)

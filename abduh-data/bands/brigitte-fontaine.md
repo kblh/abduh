@@ -15,3 +15,5 @@ links:
 ---
 
 Brigitte Fontaine (nar. 1939) je francouzská zpěvačka avantgardní hudby, která ve své tvorbě spojuje rock and roll, folk, jazz, elektroniku, mluvené slovo i prvky world music. Spolupracovala například se Stereolab, Sonic Youth, Archiem Sheppem nebo s Art Ensemble of Chicago. Je také spisovatelkou, dramatičkou, básnířkou a herečkou.
+
+- Francouzská zpěvačka; první album Brigitte Fontaine est folle (1968); po setkání s Areski Belkacemem (alžírský původ) fúze šansonu a arabských rytmů (WMB 07-08-19)

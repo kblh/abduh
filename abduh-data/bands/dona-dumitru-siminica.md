@@ -12,3 +12,5 @@ image_source: https://www.deezer.com/artist/182290
 ---
 
 Rumunský zpěvák lăutărského stylu, tradiční hudby rumunských romských hudebníků (1926–1979).
+
+- Rumunský zpěvák (nar. 1926), nahrávka z 60. let s falzetem; Sounds From A Bygone Age Vol. 3. (WMB 09-01-11)

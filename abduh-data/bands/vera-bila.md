@@ -15,3 +15,6 @@ links:
 ---
 
 Česká romská zpěvačka Věra Bílá (rozená Giňová, 1954 Rokycany – 2019 Plzeň) byla samouk a zpívala romsky, česky i slovensky. Dlouhá léta koncertovala po Evropě s kapelou Kale, kterou několik let před smrtí opustila, a příležitostně spolupracovala s [[ida-kelarova|Idou Kelarovou]]. K jejím nahrávkám patří desky Rovava a Rom-Pop s Kale a Queen of Romany.
+
+- Nar. 1954 v Rokycanech v muzikantské rodině Giňů; počátkem 90. let ji objevila Zuzana Navarová a pomohla jí vydat album Rom-Pop (WMB 08-07-13)
+- Největší česká romská zpěvačka, jedna ze 7 dětí Karola Gini, samouk; v 90. letech s Kale na prestižních festivalech, pak pád (ztratila manžela, adoptivního syna, peníze); comeback s Janem Bendigem přerušila smrt v 64 letech (březen 2019); album Kale Kaloré (WMB 19-11-03)

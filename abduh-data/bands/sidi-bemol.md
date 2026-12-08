@@ -16,3 +16,5 @@ links:
 ---
 
 Cheikh Sidi Bémol je rocková skupina, kterou v roce 1992 založil Hocine „Elho“ Boukella v pařížském předměstí. Její zvuk spojuje rock a blues s keltsky laděnými baladami a tradičními alžírskými žánry, jako je chaâbi, gnawa a melhoun. Vydala například alba El Bandi, Gourbi Rock nebo Chouf!.
+
+- Pařížská gumbri-rocková formace od 1992 (členové Amazigh Kateb z Gnawa Diffusion, Youcef Boukella z Orchestre national de Barbès); album Afya (WMB 14-05-03)

@@ -17,3 +17,5 @@ links:
 ---
 
 Brazilská zpěvačka, skladatelka, tanečnice a producentka narozená roku 1965 v Salvadoru. Prodala přes 11 milionů desek a získala Latin Grammy za album Balé Mulato. Proslavila se energickou směsicí axé a brazilských rytmů.
+
+- Brazilská zpěvačka, držitelka Latin Grammy, alba se prodávají v milionech; album Canibália (2009) (WMB 12-07-29)

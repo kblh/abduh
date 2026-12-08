@@ -15,3 +15,5 @@ links:
 ---
 
 Jihoafrická skupina hrající mbaqangu z provincie KwaZulu-Natal, kterou roku 1975 založili Moses Ngwenya a David Masondo. Vydala více než 45 alb a prodala přes pět milionů nosičů. V roce 2001 získala cenu South Africa Music Award za skladbu Intombi Yami.
+
+- Jihoafrická mbaqanga kapela; The Rough Guide to the Soul Brothers (2001). (WMB 11-12-04)

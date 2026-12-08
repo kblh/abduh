@@ -15,3 +15,5 @@ links:
 ---
 
 Llan de Cubel je keltská folková kapela z Asturie na severu Španělska. Specializuje se na výzkum, hraní a nahrávání asturské lidové hudby.
+
+- Asturská skupina založená 1984, název podle pohoří v Cuideiru; divočák s dudami ve znaku z katedrály v Oviedu (WMB 07-09-09)

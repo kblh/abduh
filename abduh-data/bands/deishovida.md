@@ -10,3 +10,5 @@ location:
 ---
 
 Rakouská folková skupina, která ukončila činnost v roce 2008.
+
+- Rakouská kapela (world, jazz, moderní klasika); niněra Matthias Loibner (1. cena St. Chartier 1997) (WMB 08-05-04)

@@ -16,3 +16,5 @@ links:
 ---
 
 Skotská folková skupina, kterou v roce 1984 založil Donald Shaw a vede ji zpěvačka Karen Matheson. Hraje tradiční gaelské písně i novější skladby v angličtině a tradiční látku proměňuje moderní produkcí a nástroji, jako je elektrická kytara a baskytara.
+
+- Skotská kapela založená počátkem 80. let spolužáky z Oban High School Donaldem Shawem a Karen Matheson; 30 let alba At The Heart Of It All (2013); Michael McGoldrick (WMB 14-09-27)

@@ -15,3 +15,5 @@ links:
 ---
 
 Chilský reggae zpěvák a skladatel, dlouholetý hlavní zpěvák kapely Gondwana, dnes sólový umělec. Je považován za nejznámější tvář španělsky zpívaného reggae v Chile.
+
+- Chilský reggae zpěvák, vystoupil na Colours of Ostrava 2012; album Alma (WMB 12-08-12)

@@ -17,3 +17,6 @@ links:
 ---
 
 Americký improvizující vokalista, zpěvák a dirigent. Proslul technikou rychlých skoků v intonaci, scatem, vícehlasým zpěvem a hlasovou perkusí. Jeho nejznámější písní je Don't Worry, Be Happy.
+
+- Album VOCAbuLarieS (2010), 7 let práce s Rogerem Treecem, přes 1400 stop v 15 jazycích, virtuální sbor ~50 hlasů (WMB 10-06-20)
+- Hlasový virtuóz; Colours of Ostrava 2012; album VOCabuLarieS (2010). (WMB 12-07-01)

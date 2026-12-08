@@ -17,3 +17,5 @@ links:
 ---
 
 Izraelsko-palestinská zpěvačka, herečka a producentka (nar. 1968).
+
+- V Izraeli žijící palestinská zpěvačka, album Amal (1998) (WMB 10-09-05)

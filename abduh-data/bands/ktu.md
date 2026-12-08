@@ -20,3 +20,5 @@ links:
 ---
 
 KTU (čti „K2“) je finsko-americká progresivní a experimentální superskupina. V roce 2004 začali spolupracovat Trey Gunn a Pat Mastelotto z dua TU s Kimmem Pohjonenem a Samulim Kosminenem z dua Kluster.
+
+- Finská superformace akordeonisty Kimma Pohjonena (vystudoval Sibeliovu akademii, lidová hudba); album 8 Armed Monkey (2005). (WMB 11-07-17)

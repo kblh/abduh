@@ -15,3 +15,6 @@ links:
 ---
 
 Kolumbijská zpěvačka a písničkářka, interpretka bullerengue, původní hudby karibského pobřeží Kolumbie. Za album Ancestras získala v roce 2021 cenu Latin Grammy za nejlepší folkové album.
+
+- Tradiční kolumbijská zpěvačka; remixová kolekce Petronica Special Edition Vol. 1.7 (Electronic Suite, 2017): remixy DJ Panko a King Coya (WMB 18-01-07)
+- Téměř 80letá kolumbijská legenda, remixové album Petronica (WMB 19-01-06)

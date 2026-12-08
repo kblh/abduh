@@ -15,3 +15,6 @@ image_source: https://www.deezer.com/artist/16858
 ---
 
 Turecký perkusionista Burhan Öçal pochází z Kırklareli v Thrákii a žije mezi Istanbulem a Curychem. Projekt Trakya All Stars založil jako poctu rodné Thrákii a spojil v něm tamní mistry lidové hudby. Album vyšlo v roce 2003 u Doublemoon Records.
+
+- Turecký perkusista (spolupráce s Joe Zawinulem, Paco de Lucía, Natachou Atlas, Stingem); soubor hudebníků z Trákie; elektronika od Smadje; album Oynamaya Geldik (2006). (WMB 11-07-17)
+- Turecká kapela, předkové členů přišli ze Soluně; album Oynamaya Geldik (2006), hit Limoncu (WMB 15-10-03)

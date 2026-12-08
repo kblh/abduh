@@ -8,3 +8,5 @@ location:
   - 15.1
   - -23.6
 ---
+
+- Kapverdská "Edith Piaf" (nar. 1942), album Do Sal. (WMB 09-07-19)

@@ -15,3 +15,5 @@ links:
 ---
 
 Rocková kapela z mexického Monterrey, kterou v roce 1993 založili bratři Tony a Cano Hernándezovi pod názvem La Zona del Silencio. Míchá rock, reggae, dancehall a hip-hop s latinskoamerickými formami jako cumbia, vallenato a norteño a v textech se často věnuje životu v barriu. Vydala alba jako Libres y Locos (1998), Chúntaros Radio Poder (2000) nebo Comunicaflow Underground (2006).
+
+- Kapela z Monterrey (rock, reggae, dancehall, dub, cumbia); album Revolusound Contra Systema (2010) (WMB 13-06-30)

@@ -15,3 +15,5 @@ links:
 ---
 
 Polská folková skupina založená roku 1997 ve Štětíně. Svou hudbu označuje jako Hudba čtyř stran východu, protože čerpá z lidových tradic mnoha etnik, například polské, běloruské, bulharské, makedonské, židovské, romské či kurdské. Hraje vlastní skladby i tradiční písně v nových úpravách.
+
+- Polská skupina okouzlená balkánskými písněmi a nepravidelnými rytmy; album Muzyka Czterech Stron Wschodu (Gajde Jano). (WMB 08-08-10)

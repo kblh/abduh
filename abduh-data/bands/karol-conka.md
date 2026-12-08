@@ -17,3 +17,6 @@ links:
 ---
 
 Karol Conká (vl. jm. Karoline dos Santos Oliveira, nar. 1986 v Curitibě) je brazilská rapperka, zpěvačka a textařka. Moderní hip hop spojuje s prvky brazilského popu a tradiční hudby. Proslavilo ji debutové album Batuk Freak (2013).
+
+- Brazilská zpěvačka, raperka, skladatelka; album Batuk Freak (WMB 13-05-05)
+- Brazilská raperka; album Batuk Freak (2013) (WMB 14-05-31)

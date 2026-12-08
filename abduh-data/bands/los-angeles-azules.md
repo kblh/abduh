@@ -17,3 +17,6 @@ links:
 ---
 
 Los Ángeles Azules jsou mexická hudební skupina, která hraje mexickou cumbii, tedy styl cumbie, jak se vyvinul v různých regionech Mexika.
+
+- Mexická cumbia rodina bratří Elíase, Hilaria a Alfreda Avante, od 1976; úspěch na festivalu Vive Latino 2013, nové album Como te voy a olvidar s hosty Saúl Hernández (Caifanes), Carla Morrison, Kinky, Celso Piña, Lila Downs (WMB 13-06-30)
+- Mexická cumbia kapela z Iztapalapy, založená 1976 bratry Elíasem, Hilariem a Alfredem Mejía Avante; sensace na festivalu Vive Latino 2013; album Como te voy a olvidar (2013, Sony BMG), hosté Saúl Hernández, Lila Downs, Kinky, Carla Morrison, Celso Piña, Bomba Estéreo; producenti Camilo Lara a Toy Selectah (WMB 15-11-07)

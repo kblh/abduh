@@ -15,3 +15,5 @@ links:
 ---
 
 Britsko-australská neoklasická darkwave skupina, kterou v Melbourne roku 1981 založili Brendan Perry a Lisa Gerrard, než se o rok později přestěhovali do Londýna. Vydávali u labelu 4AD a od alba Spleen and Ideal (1985) pomohli vytvořit žánr neoklasické darkwave, do něhož přinesli prvky středověké a renesanční hudby i world music.
+
+- Australské duo Lisa Gerrard a Brendan Perry; inspirace ve středověké hudbě; album Aion. (WMB 09-10-18)

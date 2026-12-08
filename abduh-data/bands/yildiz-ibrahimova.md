@@ -18,3 +18,5 @@ links:
 ---
 
 Yıldız İbrahimova (nar. 1952 v Silistře) je bulharská zpěvačka tureckého původu. Kromě jazzu nahrávala bulharské, turecké, cikánské a ruské lidové písně a vystupovala v desítkách zemí na několika kontinentech. Od roku 1993 žije v Turecku.
+
+- Bulharská zpěvačka na pomezí world music a jazzu; album Balkanatolia (WMB 07-08-19, 07-08-26)

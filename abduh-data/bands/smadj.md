@@ -17,3 +17,6 @@ links:
 ---
 
 Francouzský hráč na úd tuniského původu, vlastním jménem Jean-Pierre Smadja, narozený roku 1966 v Tunisu. Spojuje jazz s různorodými zvuky a založil duo duOud s Medhim Haddabem. Spolupracoval například s Ericem Truffazem na albu Selin a jeho první album vyšlo v roce 1994.
+
+- Jean-Pierre Smadja, v Tunisku narozený hráč na oud žijící ve Francii; projekt DuOuD s Mehdi Haddabem; album Selin (2010) s Talvinem Singhem (tabla) a Ericem Truffazem (trumpeta) (WMB 10-02-07)
+- Jean-Pierre Smadja, tuniský oudista žijící ve Francii; duo DuOud s Mehdi Haddabem (druhé místo BBC World Music Awards); album Spleen (2015, JazzVillage) – hosté Ibrahim Maalouf, Ballaké Sissoko, Bojan Z, Sofiane Saidi. (WMB 17-10-01)
