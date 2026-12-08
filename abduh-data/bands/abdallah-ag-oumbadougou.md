@@ -14,3 +14,5 @@ image_source: https://www.deezer.com/artist/152633
 ---
 
 Tuarežský kytarista a zpěvák z Nigeru, představitel tuarežského rocku (tishoumaren). Ve svých písních zpívá o osudu a identitě tuarežského lidu.
+
+- Tuareg z Nigeru, host na albu Folila Amadou & Mariam (WMB 12-11-25)

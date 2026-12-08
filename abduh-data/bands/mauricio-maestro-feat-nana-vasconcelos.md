@@ -15,3 +15,5 @@ links:
 ---
 
 Mauricio Maestro je brazilský zpěvák, aranžér, baskytarista, kytarista a skladatel z Rio de Janeira (narozen 1949). Hraje hlavně MPB a sambu; začínal ve vokální skupině Momentoquatro a v roce 1978 spoluzaložil skupinu Boca Livre. Později vydal i sólová alba, například Amizade (2013) a Viola de Bem Querer (2019).
+
+- Joyce Moreno, Nana Vasconcelos a Maurício Maestro natočili 1976 desku Visions of Dawn, vydanou až po 33 letech labelem Far Out; v 2011 nové album Upside Down. (WMB 12-03-18)

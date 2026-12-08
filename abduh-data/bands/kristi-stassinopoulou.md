@@ -22,3 +22,7 @@ links:
 - Řecká zpěvačka narozená v Aténách; album The Secrets of the Rocks (2003) uspělo v World Music Charts Europe. (WMB 11-06-12)
 - Řecká zpěvačka, od 1989 spolupráce se Stathisem Kalyviotisem; byzantská melodika, rembetiko, psychedelický rock, elektronika; album Los Secretos de las Rocas (2002) (WMB 13-10-13)
 - Řecká zpěvačka, album Echotropia. (WMB 17-07-02)
+
+- Řecké duo; tradiční řecká hudba, elektronika a psychedelický rock; album NYN (2016, World Music Network) je reakcí na ekonomickou krizi v Řecku (WMB 16-09-11)
+- Před čtyřmi lety albem Greekadelia rozvířili řeckou folkovou scénu spojením tradiční loutny lauto s elektronikou a samply; NYN hodnotil Guardian (Robin Denselow) 3/5 hvězd jako psych-folk reakci na krizi (WMB 16-09-11)
+- NYN ("Nyní" ve starořečtině, 2016, World Music Network) – "Greekadelic": folk, rebetiko, byzantský zpěv, psychedelický rock, punk, elektronika; mellotron, gamelan, upravené lauto; reakce na řeckou krizi (nezaměstnanost ~25 %) (WMB 17-01-22)

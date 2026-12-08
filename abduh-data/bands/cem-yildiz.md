@@ -18,3 +18,5 @@ links:
 ---
 
 Turecký multiinstrumentalista, který spojuje anatolskou hudbu s psychedelií a folkem a hraje na elektrickou baglamu. Studoval na konzervatoři Istanbulské technické univerzity a pořadatelé ho označují za moderního ašika, tedy anatolského potulného pěvce. Proslavila ho spolupráce s Acid Arab a vystupoval například na Montreux Jazz Festivalu. Z alb vyšlo například Cem’an (2016) a Ben Uçarım Gökler Uçar (2022).
+
+- Zpěvák, hráč na baglamu, producent (dříve Orient Expressions); album Hu (2010) (WMB 13-02-10)

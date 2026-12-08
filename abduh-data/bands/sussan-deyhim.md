@@ -21,3 +21,5 @@ links:
 - Íránská zpěvačka žijící v USA, "hlasová čarodějka"; po deseti letech nové album City of Leaves (elektronika, hlasové koláže). (WMB 11-05-29)
 - žije od 80. let v New Yorku; od 13 let členka Národního baletu Íránu; spolupráce s Bobbym McFerrinem, Peterem Gabrielem, Billem Laswellem; zpěvačka, herečka, tanečnice; City of Leaves (2011) po 10leté pauze. (WMB 11-10-09)
 - Íránská avantgardní zpěvačka žijící v USA (Manhattan, LA); s Richardem Horowitzem; album City of Leaves (2011) – poezie Sohraba Sepehriho (WMB 13-07-28)
+
+- Íránská zpěvačka a americký basista/producent z New Yorku; album Shy Angels (1998) (WMB 14-12-06)

@@ -17,3 +17,5 @@ links:
 ---
 
 Americký klarinetista, klezmerový hudebník, etnomuzikolog a znalec židovské hudby. Do klezmerového revivalu se zapojil koncem 70. let a od té doby klezmer zkoumá, vyučuje i hraje. Působil mimo jiné ve skupinách [[brave-old-world|Brave Old World]], Joel Rubin Ensemble a Veretski Pass.
+
+- Klarinetista a klávesista; album Azoy Tsu Tsveyt (2011, Tzadik, produkce John Zorn) (WMB 14-03-29)

@@ -15,3 +15,5 @@ links:
 ---
 
 Karolina Cicha (nar. 1979 v Bělostoku) je polská zpěvačka, herečka, skladatelka a multiinstrumentalistka, samouk s doktorátem z literární vědy. Ve svých albech se věnuje hudebnímu dědictví polských menšin, mimo jiné židovskému, tatarskému a karaimskému. Vystupovala na festivalech v Evropě, Asii i Americe.
+
+- Z Białystoku, multiinstrumentalistka; album Wieloma Językami zpívá v 9 jazycích (píseň Bialystok Majn Hejm od Mordechaje Gebirtiga, zahynul v krakovském ghettu) (WMB 13-11-24)

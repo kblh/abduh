@@ -16,3 +16,5 @@ links:
 ---
 
 Hughes de Courson je francouzský hudebník, skladatel a producent, zakládající člen a producent skupiny [[malicorne|Malicorne]]. K jeho nahrávkám patří například Mozart l'Égyptien a O'stravaganza, fantazie na Vivaldiho a keltskou hudbu Irska.
+
+- Francouzský skladatel; počátkem 70. let s Gabrielem Yacoubem založil folk-rockovou kapelu Malicorne; Mozart in Egypt (o 25 let později), pokračování Mozart L'Égyptien 2 (2005, s Ahmedem al Maghrebym) (WMB 12-12-23)

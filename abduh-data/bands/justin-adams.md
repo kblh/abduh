@@ -27,3 +27,9 @@ Anglický kytarista, skladatel a producent (nar. 1961 v Londýně), který čás
 
 - Britský kytarista, proslul spoluprací s Robertem Plantem; člen tria Les Triaboliques; od 2007 duo JuJu s gambijským griotem Juldeh Camarou; producent alba Iness Mezel Beyond the Trance. (WMB 12-01-08)
 - Britský kytarista a producent, spoluhráč Roberta Planta; láska k hudbě severozápadní Afriky a Tuaregů; produkoval Iness Mezel (Beyond the Trance, 2010), Terakaft (Alone), Rachid Taha (Zoom), Bassekou Kouyaté, Tinariwen (Aman Iman 2007) (WMB 16-10-09)
+
+- Crossoverová kapela JuJu gambijského hráče na jednostrunné housle ritti Juldeha Camary a kytaristy Justina Adamse (člen kapely Roberta Planta) (WMB 15-10-24)
+
+- Britský kytarista Justin Adams a gambijský hráč na ritti Juldeh Camara; pod novým jménem JuJu na Babel Med 2011; album Tell No Lies (2009); Respect Festival před dvěma lety (WMB 11-04-10)
+- Bývalý spoluhráč Roberta Planta, kytarista Justin Adams (VB), a Juldeh Camara z Gambie; album Tell No Lies; 26. 6. 2009 Respect na Štvanici. (WMB 09-06-14)
+- s perkusistou Salah Dawson Millerem; Juldeh hraje na jednostrunné housle riti gambijských griotů; Banjul Girl v Top 40 Songlines. (WMB 09-10-25)

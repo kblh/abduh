@@ -20,3 +20,5 @@ Ablaye Cissoko (nar. 1970) je senegalský hráč na kora, zpěvák a skladatel z
 
 - Senegalský griot a virtuoz na 21strunnou harfu koru; s německým jazzovým trumpetistou Volkerem Goetzem album Amanke Dionti, natočené v Paříži v dřevěném kostele z 19. století (WMB 12-08-26)
 - S Volkerem Goetzem Amanke Dionti (2012) – nejkřehčí zážitek Babel Medu 2013 (WMB 13-04-14)
+
+- Duo kora (Senegal) a trumpeta (Německo); koncert 27.1.2014 Divadlo u hasičů (WMB 14-01-25)

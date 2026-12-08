@@ -15,3 +15,5 @@ links:
 ---
 
 Hudební supergroup Damona Albarna, Fleaa a Tonyho Allena, vzniklá v roce 2008. Jediné album Rocket Juice & the Moon vyšlo 26. března 2012 u Honest Jon's a nahrávalo se v letech 2008 až 2011 v londýnském Studiu 13. Spojuje afrobeat a psychedelický funk, hostovali na něm mimo jiné Erykah Badu a [[hypnotic-brass-ensemble|Hypnotic Brass Ensemble]].
+
+- Side-projekt Damona Albarna s Fleaem (RHCP) a Tonym Allenem; hosté Fatoumata Diawara, M.anifest, Erykah Badu (WMB 13-03-24)

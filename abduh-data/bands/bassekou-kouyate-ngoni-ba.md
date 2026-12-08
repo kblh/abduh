@@ -40,3 +40,7 @@ Malijský hráč na ngoni Bassekou Kouyaté (narozen 1966) a jeho kapela Ngoni B
 - Do mezinárodní scény ho prosadila britská etnomuzikoložka Lucy Duran; album I Speak Fula (2009), hosté Vieux Farka Touré, Toumani Diabaté (WMB 15-11-14)
 - Malijský virtuoz na loutnu ngoni, někdejší spoluhráč Toumaniho Diabatého, největší popularizátor ngoni; čtvrté album s kapelou Ngoni Ba – Ba Power (2015) (WMB 16-01-09)
 - Na albu AfroCubism hraje Bassekou Kouyaté na zesílené basové ngoni (WMB 16-02-13)
+
+- Malijský virtuos na loutnu ngoni; album Ba Power (2016, Glitterbeat), producent Justin Adams (WMB 16-10-09)
+- Malijský virtuóz na ngoni; album Miri (2019, OutHere) s Habibem Koité (WMB 19-02-24)
+- Malijský virtuoz na ngoni, album Miri; Nick Gold a Ry Cooder si ho vybrali na počátku 90. let na kubánsko-africký projekt, ale africké hudebníky nedostali víza a vznikl Buena Vista Social Club (WMB 20-01-12)

@@ -15,3 +15,6 @@ links:
 ---
 
 Izraelská zpěvačka, textařka a herečka (1957 až 2000), na Západě přezdívaná Madonna východu. Pocházela z jemensko-mizrachijské rodiny a spojovala tradiční blízkovýchodní zpěv s popem, západní instrumentací a taneční hudbou. Koncem osmdesátých let byla mezinárodně úspěšná, zvláště v Evropě a v Americe.
+
+- Izraelská zpěvačka, narozená v Tel Avivu, předkové z Jemenu; album Kirya (1992). (WMB 09-04-19)
+- Izraelská zpěvačka; album Kirya (1992), skladba Innocent - A Requiem for Refugees (WMB 15-05-09)

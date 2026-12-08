@@ -16,3 +16,5 @@ Klezmerová kapela vedená harmonikářem Jasonem Rosenblattem, která podle dos
 - Kanadská kapela založená 1990 harmonikářem Jasonem Rosenblattem (hraje chromaticky na diatonickou foukací harmoniku); album Spicy Paprikash; hostuje Socalled (WMB 07-09-16)
 - Jason Rosenblatt, klezmer na foukací harmoniku; Spicy Paprikash (WMB 08-04-27)
 - Projekt kanadského harmonikáře Jasona Rosenblatta, klezmer a balkánská hudba na diatonickou foukací harmoniku (chromaticky); album Spicy Paprikash (2004). (WMB 09-07-12)
+
+- Kanadský harmonikář Jason Rosenblatt a turecký oud/zpěvák; album Fenci's Blues (2006) (WMB 14-03-29)

@@ -22,3 +22,5 @@ Anglická folková zpěvačka a houslistka narozená roku 1975, dcera folkových
 - Dcera Martina Carthyho a Normy Waterson, zpěvačka a houslistka; od 90. let rozhýbala scénu; singl Fade & Fall (Love Not) (2016, Topic) s The Wayward Band; v její kapele hrál Jon Boden; členka The Imagined Village (WMB 16-11-20)
 - Anglická zpěvačka a houslistka; The Wayward Band, album Big Machine (2017, Topic) (WMB 18-02-04)
 - Anglická houslistka a zpěvačka; 2017 Devil in the Woman s Wayward Band; 2019 komorní "kuchyňské" album Restitute, výtěžek pro členy Wayward Bandu; hosté otec Martin Carthy, Jon Boden, Dave DeLarre, Ben Seal (WMB 19-09-29)
+
+- Britská houslistka a zpěvačka Eliza Carthy se souborem The Wayward Band; album Big Machine (2017, Topic Records), singl Fade & Fall (Love Not) vyšel v prosinci 2016 (WMB 17-04-02)

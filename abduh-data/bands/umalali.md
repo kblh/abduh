@@ -19,3 +19,5 @@ Hudební projekt belizského producenta Ivána Durána, postavený na příběz�
 - Belizský soubor; remix Miami (Phil Nicholas), Stonetree Records, 2017 (WMB 18-01-07)
 - Ženský protějšek Garifuna Collective, projekt Garifuna Women's Project, producent Ivan Duran (WMB 10-02-28)
 - Projekt tří silných ženských vokálů; Garifuna Women's Project (2008) (WMB 14-10-11)
+
+- Projekt producenta Ivana Durana (label Stonetree Records), Umalali znamená "hlasy"; album věnované ženám jako nositelkám garifunské tradice. Andy Palacio zemřel předčasně v lednu 2008. (WMB 09-01-04)

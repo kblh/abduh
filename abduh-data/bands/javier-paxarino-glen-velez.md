@@ -13,3 +13,5 @@ links:
 ---
 
 Javier Paxariño (nar. 1953 v Granadě) je španělský hudebník a skladatel zaměřený na dechové nástroje, zejména etnické flétny středomořské oblasti, a jeden z průkopníků fúze. Spolupráce s americkým perkusionistou Glenem Velezem vyústila v album Temurá (1994).
+
+- Španělský jazzový saxofonista; album Tierra Baja s perkusionistou Glenem Velezem (rámové bubny) (WMB 07-08-26)

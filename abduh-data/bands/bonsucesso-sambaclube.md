@@ -16,3 +16,5 @@ image_source: https://www.deezer.com/artist/1256847
 ---
 
 Pernambucká kapela spjatá s Olindou, hrající veselé, neustále se obnovující samba. Vydala desky Bonsucesso Sambaclube (2003), Tem Arte Na Barbearia (2005) a Coração da Boca Sai (2015). Sestava se mezi alby mění.
+
+- Brazilská samba kapela; 3. album Coração da boca sai (2014) (WMB 15-01-31)

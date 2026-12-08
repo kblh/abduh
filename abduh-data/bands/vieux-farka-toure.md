@@ -27,3 +27,5 @@ Vieux Farka Touré (nar. 1981) je malijský zpěvák, skladatel a kytarista. Je 
 - Malijský kytarista, syn Aliho Farky Touré, někdy označován jako "saharský Jimi Hendrix"; album Samba (2017, Six Degrees), host Idan Raichel. (WMB 17-07-30)
 - Malijský kytarový velikán; album Samba (2017, Six Degrees) s izraelským klavíristou Idanem Raichelem (WMB 18-01-14)
 - Malijský kytarista; Samba Si Kairi remixoval čadský producent Afrotronix (WMB 19-01-06)
+
+- Malijský kytarista, syn Aliho Farky Tourého ("Hendrix Sahary"), a americká zpěvačka z Georgie žijící v Brooklynu; album Touristes (2015, Six Degrees; název z Touré + Easterlin), vzniklo po setkání v New Yorku 2014; cover Dylanova Masters of War, In the Pines, Fever Ray; Guardian 4 hvězdy; dříve projekt s Idanem Raichelem a album Mon Pays (WMB 15-11-21)

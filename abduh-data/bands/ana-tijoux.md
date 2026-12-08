@@ -23,3 +23,6 @@ Chilská hudebnice narozená ve Francii (nar. 1977), politicky angažovaná rapp
 - Debut 1977 (2009) (WMB 13-05-05)
 - Chilská raperka, dětství ve Francii (francouzský hip-hop); průlom album 1977 (2010); nové Vengo (2014) (host Shadia Mansour) (WMB 14-05-31)
 - Nominace na Grammy za album 1977 (v textu 1973/2009); rodiče utekli před Pinochetem do Francie; album Vengo (2014), host Juanito Ayala (WMB 14-09-20)
+
+- Francouzsko-čilská raperka (Anamaría Merino), dětství ve Francii (rodiče utekli před Pinochetem), dříve skupina Makizam; solo 1977 (2009), nominace na Grammy. (WMB 11-09-25)
+- nové album La Bala (2012); rodiče utekli před Pinochetem do Francie. (WMB 12-05-20)

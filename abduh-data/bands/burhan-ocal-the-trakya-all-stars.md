@@ -18,3 +18,5 @@ Turecký perkusionista Burhan Öçal pochází z Kırklareli v Thrákii a žije 
 
 - Turecký perkusista (spolupráce s Joe Zawinulem, Paco de Lucía, Natachou Atlas, Stingem); soubor hudebníků z Trákie; elektronika od Smadje; album Oynamaya Geldik (2006). (WMB 11-07-17)
 - Turecká kapela, předkové členů přišli ze Soluně; album Oynamaya Geldik (2006), hit Limoncu (WMB 15-10-03)
+
+- Turecký perkusista; remix DJ Spooky (WMB 14-11-01)

@@ -21,3 +21,6 @@ No Smoking Orchestra vznikla v roce 1993 v Bělehradě, když Nele Karajlić po 
 
 - Režisér studoval na pražské FAMU u Otakara Vávry; hraje v kapele i jeho syn; dvorním skladatelem Goran Bregović (WMB 07-12-23)
 - Život je zázrak (2004), píseň Evergreen; Goran Bregović: Arizona Dream (Iggy Pop) (WMB 08-03-02)
+
+- Srbský režisér a muzikant se svou kapelou; album Oh, Danube, Ma, Danube (2001) (WMB 16-05-15)
+- Po několikaleté odmlce album Corps Diplomatique (2018) (WMB 18-08-05)
