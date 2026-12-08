@@ -7,8 +7,8 @@ countries:
 styles:
   - "[[funk]]"
 location:
-  - 39.5
-  - -99.06
+  - 35.994
+  - -78.8986
 tags:
   - "[[woman]]"
 image: bands/betty-davis.avif
