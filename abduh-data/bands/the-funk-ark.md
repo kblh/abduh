@@ -11,4 +11,6 @@ location:
   - -99.06
 ---
 
-Funkový a afrobeatový soubor z Washingtonu, D.C., který založil klavírista a skladatel Will Rast ([[antibalas|Antibalas]], Thievery Corporation) z místních jazzových hudebníků. Debutové album From the Rooftops vyšlo u ESL Music.
+The Funk Ark je osmičlenná formace z Washingtonu D.C., kterou v roce 2007 založil klávesista Will Rast, známý i z [[antibalas|Antibalas]] a Thievery Corporation. Vychází z lásky k big bandovému funku a afrobeatu. Vydala alba From the Rooftops a Man Is a Monster.
+
+- 8členný americký band; album From the Rooftops (2011) (WMB 15-04-04)
