@@ -97,9 +97,28 @@ export function linkify(text, store) {
   return out;
 }
 
+const BULLET = /^\s*[-*]\s+/;
+
+// Blank-line separated blocks; lines starting with "- " form a bulleted list, other lines a paragraph.
 export function prose(body, store) {
-  const paras = String(body ?? '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
-  return paras.length ? h('div', { class: 'prose' }, paras.map((p) => h('p', null, linkify(p, store)))) : null;
+  const blocks = String(body ?? '').split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean).flatMap((b) => {
+    const out = [];
+    let cur = null;
+    for (const line of b.split('\n')) {
+      const bullet = BULLET.test(line);
+      if (bullet) {
+        if (cur?.type !== 'ul') out.push((cur = { type: 'ul', items: [] }));
+        cur.items.push(line.replace(BULLET, '').trim());
+      } else if (cur?.type === 'p') cur.text += ` ${line.trim()}`;
+      else out.push((cur = { type: 'p', text: line.trim() }));
+    }
+    return out;
+  });
+  return blocks.length
+    ? h('div', { class: 'prose' }, blocks.map((b) => (b.type === 'ul'
+      ? h('ul', null, b.items.map((i) => h('li', null, linkify(i, store))))
+      : h('p', null, linkify(b.text, store)))))
+    : null;
 }
 
 export function countryLinks(store, ids = []) {

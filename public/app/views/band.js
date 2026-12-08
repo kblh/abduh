@@ -5,7 +5,7 @@ import { CONTINENTS } from '../labels.js';
 
 // first paragraph, cut at a word boundary
 function excerpt(body, max = 140) {
-  const p = stripWikilinks(body).split(/\n\s*\n/).map((x) => x.trim()).find(Boolean);
+  const p = stripWikilinks(body).split(/\n\s*\n/).map((x) => x.trim()).find((x) => x && !/^[-*]\s/.test(x));
   if (!p) return '';
   return p.length <= max ? p : `${p.slice(0, max).replace(/\s+\S*$/, '')}…`;
 }
