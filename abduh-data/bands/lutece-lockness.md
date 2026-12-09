@@ -8,6 +8,9 @@ styles:
   - "[[experimental]]"
   - "[[psychedelic]]"
   - "[[electronic]]"
+location:
+  - 46.61
+  - 2.34
 image: bands/lutece-lockness.avif
 image_source: https://open.spotify.com/artist/3KbWQBPHvNvIWIe8hMDcG2
 links:

@@ -27508,6 +27508,10 @@
         "psychedelic",
         "electronic"
       ],
+      "location": [
+        46.61,
+        2.34
+      ],
       "image": "img/bands/lutece-lockness.avif",
       "image_source": "https://open.spotify.com/artist/3KbWQBPHvNvIWIe8hMDcG2",
       "links": [
@@ -48949,7 +48953,7 @@
       ],
       "added": "2026-12-08",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "betty-davis-they-say-i-m-different",
@@ -48968,7 +48972,7 @@
       ],
       "added": "2026-12-08",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "bombino-nomad",
@@ -49424,7 +49428,7 @@
       ],
       "added": "2026-12-06",
       "body": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "hainbach-buchla-stories",
@@ -49992,7 +49996,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "lucrecia-dalt-a-danger-to-ourselves",
@@ -50040,6 +50044,26 @@
       ],
       "added": "2026-11-17",
       "body": ""
+    },
+    {
+      "id": "lutece-lockness-le-cha",
+      "name": "Le Châ",
+      "bands": [
+        "lutece-lockness"
+      ],
+      "year": 2026,
+      "label": "Pan European Recording",
+      "image": "img/cds/lutece-lockness-le-cha.avif",
+      "image_source": "https://open.spotify.com/album/71Dm5ocxuxmGuuAAW8JOT6",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/71Dm5ocxuxmGuuAAW8JOT6"
+        }
+      ],
+      "added": "2026-12-09",
+      "body": "",
+      "rank": 0
     },
     {
       "id": "marina-herlop-dja-dja",
@@ -50197,7 +50221,7 @@
       ],
       "added": "2026-12-07",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "mulatu-astatke-mulatu-plays-mulatu",
@@ -50216,7 +50240,7 @@
       ],
       "added": "2026-12-07",
       "body": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "mulatu-astatke-mulatu-steps-ahead",
@@ -50235,7 +50259,7 @@
       ],
       "added": "2026-12-07",
       "body": "",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "mulatu-astatke-sketches-of-ethiopia",
@@ -50254,7 +50278,7 @@
       ],
       "added": "2026-12-07",
       "body": "",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "naissam-jalal-al-akhareen",
@@ -50441,7 +50465,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "rim-banna-the-mirrors-of-my-soul",
@@ -50460,7 +50484,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "rim-banna-voice-of-resistance",
@@ -50479,7 +50503,7 @@
       ],
       "added": "2026-12-04",
       "body": "",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "robert-fripp-evening-star",
@@ -51010,8 +51034,7 @@
         }
       ],
       "added": "2026-12-04",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "thomas-naim-sounds-of-jimi",
