@@ -26,4 +26,5 @@ bands:
   - "[[takeo-watanabe]]"
   - "[[hatis-noit]]"
   - "[[katarina-gryvul]]"
+  - "[[lutece-lockness]]"
 ---

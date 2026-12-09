@@ -5744,7 +5744,7 @@
       ],
       "added": "2026-12-03",
       "body": "Kanadská zpěvačka žijící v Montrealu, původem z Francie. Má hluboký kontraaltový hlas a zpívá jazz, blues, tradicionály i elektroniku, anglicky i francouzsky. Proslavila se hlasem hrdinek animovaného filmu Iluzionista z Belleville, později vytvořila s Robertem Lepagem show SLĀV podle písní amerických otroků.\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "betty-davis",
@@ -5776,7 +5776,7 @@
       ],
       "added": "2026-12-08",
       "body": "Americká zpěvačka, skladatelka a modelka (1944–2022), druhá manželka Milese Davise. Na počátku 70. let nahrála syrová, rytmicky nabitá funková alba, proslulá otevřeně sexuálními texty a provokativními vystoupeními. Za svého života zůstala spíš kultovní postavou, dnes ji uznávají jako předchůdkyni mnoha pozdějších umělkyň.\n",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "bevinda",
@@ -8959,7 +8959,7 @@
       ],
       "modified": "2026-12-08",
       "body": "Palestinsko-libanonští bratři Farid (nar. 1975) a Rami (nar. 1976) Chehadeovi pocházejí ze Starého Města v Jeruzalémě. Hudbě se věnují od mládí a ovládají arabské formy jako zadžal, ghazal nebo taksím. Rami je zpěvák a oba hrají na řadu nástrojů, mimo jiné na úd, buzuk, kánún, kamandža a nej. Profesionální kariéru jim nastartoval producent Michel Elefteriades; debutové album A Bridge Over the Mediterranean (2004, Warner Music) jim vyneslo dvě nominace na cenu BBC Radio 3 za světovou hudbu.\n\n- Palestinští bratři Farid a Rami Chehade z Jeruzaléma; album A Bridge Over The Mediterranean (2005), nominace na BBC Radio 3 Awards ve dvou kategoriích (WMB 10-09-05)\n",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "cheick-tidiane-seck",
@@ -17824,7 +17824,7 @@
       ],
       "added": "2026-12-06",
       "body": "Norské jazzové trio, které debutovalo na festivalu MaiJazz ve Stavangeru v roce 2017. V roce 2018 vydalo debutové album Run Boy, Run.\n",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "guru-martins",
@@ -18117,8 +18117,7 @@
       ],
       "added": "2026-12-01",
       "modified": "2026-12-03",
-      "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n",
-      "rank": 11
+      "body": "Berlínský skladatel a performer elektronické hudby, který vytváří proměnlivé zvukové krajiny. Časopis The Wire o jeho hudbě napsal, že je to „one hell of a trip“. Vydával u labelů Opal Tapes, Seil Records, Spring Break Tapes, Limited Interest a Marionette.\n"
     },
     {
       "id": "hakan-vreskala",
@@ -22864,7 +22863,7 @@
       ],
       "added": "2026-12-03",
       "body": "Ukrajinská skladatelka, houslistka a hudební producentka s klasickým vzděláním. Spojuje koncept holofonie s avantgardními technikami a vytváří osobité zvukové krajiny z nástrojů, hlasu, analogových syntezátorů a prostorového zvuku.\n",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "kate-rusby",
@@ -24184,7 +24183,7 @@
       ],
       "added": "2026-12-03",
       "body": "Nizozemská zpěvačka Sharon Kovacs s hlubokým, dramatickým hlasem a temnou, filmovou atmosférou písní. Debutovala albem Shades of Black (2015) a pokračovala deskami Child Of Sin (2023) a Static Tears (2026).\n",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "krar-collective",
@@ -27128,7 +27127,7 @@
       ],
       "added": "2026-12-04",
       "body": "Americký zpěvák, kytarista a skladatel z New Yorku, zakládající člen [[the-velvet-underground|The Velvet Underground]]. Po odchodu z kapely vydával sólová alba od syrového rocku po experimentální hluk, s drsnými příběhy z městských periferií. K jeho známým deskám patří Transformer (1972) a Songs for Drella (1990), vzpomínka na Andyho Warhola, vytvořená s Johnem Calem.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "lou-seriol",
@@ -27497,6 +27496,33 @@
         }
       ],
       "body": "Lura (vlastním jménem Maria de Lurdes Assunção Pina, nar. 1975) je zpěvačka narozená v Lisabonu v kapverdské rodině. Její tvorba čerpá z tradiční kapverdské hudby, například morny, funaná a batuque, a spojuje ji s africkými i současnými západními vlivy. Mezi její alba patří Di Korpu Ku Alma, M'bem di fora, Eclipse a Herança.\n\n- Kapverdská zpěvačka narozená 1975 v Lisabonu kapverdským rodičům; na Kapverdách byla poprvé ve 21 letech; alba Di Korpu Ku Alma (2005). (WMB 09-05-10)\n- album Eclipse (Marinhero). (WMB 09-10-25)\n"
+    },
+    {
+      "id": "lutece-lockness",
+      "name": "Lutèce Lockness",
+      "countries": [
+        "france"
+      ],
+      "styles": [
+        "experimental",
+        "psychedelic",
+        "electronic"
+      ],
+      "image": "img/bands/lutece-lockness.avif",
+      "image_source": "https://open.spotify.com/artist/3KbWQBPHvNvIWIe8hMDcG2",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/3KbWQBPHvNvIWIe8hMDcG2"
+        },
+        {
+          "type": "other",
+          "url": "https://paneuropeanrecording.com/en/artists/lutece-lockness/"
+        }
+      ],
+      "added": "2026-12-09",
+      "body": "Francouzská transdisciplinární umělkyně a samouk, která hudbu vnímá nezávisle na slovech. Působí i v projektu Bande organisée a v punkové kapele Forsissies. Debutové album Le Châ (2026, Pan European Recording) spojuje psychedelické zvuky, středověké barvy, digitální textury a dronové plochy, s hosty jako varhaník Jean Rondeau.\n",
+      "rank": 0
     },
     {
       "id": "luxus",
@@ -32851,7 +32877,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-04",
       "body": "Nico (vlastním jménem Christa Päffgen, 1938–1988) byla německá zpěvačka, modelka a herečka. Proslavila se hostováním na albu *[[the-velvet-underground|The Velvet Underground]] & Nico* (1967) a poté nahrála sólová alba s temným, minimalistickým zvukem, v němž dominuje její hluboký hlas a harmonium.\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "nicolas-krassik",
@@ -37423,7 +37449,7 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Rim_Banna",
       "modified": "2026-12-04",
       "body": "Rim Banna (1966–2018) byla palestinská zpěvačka a skladatelka z Nazaretu, která hudbu studovala v Moskvě. Proslula moderními úpravami tradičních palestinských písní a básní, na počátku 90. let nahrávala ohrožené dětské písně. Mezi její alba patří The Mirrors of My Soul (2005) a Songs from a Stolen Spring (2014); zemřela na rakovinu prsu.\n\n- Zpěvačka z Nazaretu; The Mirrors of My Soul (WMB 08-05-25)\n- Palestinská zpěvačka a básnířka; dětské album April Blossoms (2009), první CD zdarma do uprchlických táborů (WMB 10-09-05)\n- Palestinská zpěvačka; dětské album April Blossoms (2009) (WMB 13-12-22)\n- Nejslavnější palestinská zpěvačka, slavná od počátku 90. let; album Revelation of Ecstasy & Rebellion (2013) k 2. výročí Arabského jara (WMB 14-06-21)\n- Palestinská zpěvačka a skladatelka, studovala v Moskvě; album The Dream (1993, dětské písně), Revelation of Ecstasy and Rebellion (2013, Kirkelig Kulturverksted, producent Bugge Wesseltoft; básně súfijských básníků); Lullabies from the Axis of Evil (2003) (WMB 16-03-12)\n- Zemřela v 51 letech po téměř 10 letech boje s rakovinou; poslední album Voice of Resistance (2018, Kirkelig Kulturverksted) – elektronika Checkpoint 303 z dat z rentgenů, klavír Bugge Wesseltoft (WMB 18-11-04)\n- Palestinská zpěvačka a básnířka, nar. 1966 v Nazaretu v křesťanské rodině, hudební vzdělání na moskevské konzervatoři; první album Jafra jako teenagerka za první intifády; matka Zuhaira Sabbagh; zemřela koncem března 2018 v 51 letech po téměř 10letém boji s rakovinou (WMB 18-05-27)\n- Proslavila ji deska The Mirrors of My Soul (2005, Kirkelig Kulturverksted); album pro děti April Blossoms (2009); 13. a poslední album Voice of Resistance (2018) s elektronickým duem Checkpoint 303 (podklady z rentgenů a CT snímků) a klavíristou Buggem Wesseltoftem – natočeno, když už nemohla zpívat a recitovala (WMB 18-05-27)\n- Citát: \"Bojuji se dvěma rakovinami. Jedna je uvnitř mého těla, ta druhá je okupace.\"; autor ji přirovnává k Zuzaně Navarové (WMB 18-05-27)\n- Voice of Resistance autor označil za nejsilnější nahrávku 2018 (WMB 19-01-27)\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "rima-khcheich",
@@ -43468,7 +43494,7 @@
       ],
       "modified": "2026-12-08",
       "body": "The Funk Ark je osmičlenná formace z Washingtonu D.C., kterou v roce 2007 založil klávesista Will Rast, známý i z [[antibalas|Antibalas]] a Thievery Corporation. Vychází z lásky k big bandovému funku a afrobeatu. Vydala alba From the Rooftops a Man Is a Monster.\n\n- 8členný americký band; album From the Rooftops (2011) (WMB 15-04-04)\n",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "the-funkees",
@@ -44023,7 +44049,7 @@
       ],
       "added": "2026-12-04",
       "body": "Newyorská rocková kapela, kterou v roce 1964 založili [[lou-reed|Lou Reed]] a John Cale. Spojením jednoduchého rock'n'rollu s avantgardním hlukem a temnými texty o městském životě ovlivnila celé generace alternativní hudby. Debutové album s Nico a Andy Warhol jako producentem a autorem obalu vyšlo v roce 1967.\n",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "theodosii-spassov",
@@ -51103,7 +51129,7 @@
       "added": "2026-11-25",
       "modified": "2026-12-04",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "ex",
@@ -51131,12 +51157,13 @@
         "arushi-jain",
         "takeo-watanabe",
         "hatis-noit",
-        "katarina-gryvul"
+        "katarina-gryvul",
+        "lutece-lockness"
       ],
       "added": "2026-11-17",
-      "modified": "2026-12-04",
+      "modified": "2026-12-09",
       "body": "",
-      "rank": 2
+      "rank": 0
     },
     {
       "id": "gems",
@@ -51274,7 +51301,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-08",
       "body": "",
-      "rank": 0
+      "rank": 1
     }
   ],
   "countries": [
