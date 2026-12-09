@@ -64,6 +64,16 @@ Polička (`type: "shelf"`) je pojmenovaný seznam kapel a/nebo CD (obojí může
 - Nová polička: `{"type":"shelf","fields":{"name":"Pouštní blues","bands":["tinariwen"],"cds":["tinariwen-tassili"]}}` přes `add-entity.js`.
 - Přidání na existující poličku: `--merge` s týmž `name` připojí nové ID do `bands`/`cds` (bez duplicit), existující položky nechá; jen s potvrzením uživatele.
 
+### Zkrácený zápis `… -> POLIČKA`
+
+V argumentech může být šipka `->` a za ní název poličky (např. `EX`). Takový zápis je **výslovný pokyn** přidat na tu poličku (potvrzení se neptej, `--merge` na existující poličku). **Pozice šipky určuje, co na poličku přijde; všechny URL se vždy přidají do knihovny**, ať jsou před šipkou, nebo za ní:
+- `url_kapely -> EX url_cd1 url_cd2`: kapela i alba se přidají do knihovny, na poličku jde **jen kapela**.
+- `url_kapely url_cd1 url_cd2 -> EX`: na poličku jde **kapela i všechna uvedená CD**.
+- Alba uvedená v argumentech se zařadí rovnou, bez dotazu na výběr alb (výběr z diskografie se ptá jen tehdy, když CD zadána nejsou).
+- Zbytek za názvem poličky (`-> EX (pouze kapelu)`) je poznámka; řiď se jí, jen když je jednoznačná.
+- Je-li za šipkou jen název poličky bez dalších URL, jde na poličku vše před šipkou.
+- Název poličky musí odpovídat existující poličce (`ls abduh-data/shelves`); jinak se zeptej.
+
 ## Apple Notes
 
 Jedna poznámka může obsahovat více odkazů.
