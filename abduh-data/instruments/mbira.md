@@ -2,6 +2,8 @@
 name: mbira
 aliases:
   - mbira
+image: instruments/mbira.avif
+image_source: https://mbira.org/
 ---
 
 Hlavní tradiční nástroj lidu Šona ze Zimbabwe (mbira dzavadzimu, „mbira duchů předků“), na který se hraje přes tisíc let při obřadech, na královských dvorech i při společenských příležitostech. Má 22 až 28 kovových jazýčků na dřevěné desce, obvykle vložené do velké tykve (deze) jako rezonátoru. Hraje se dvěma palci shora dolů a pravým ukazovákem zdola nahoru.
