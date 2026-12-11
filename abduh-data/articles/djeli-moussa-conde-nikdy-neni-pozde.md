@@ -14,6 +14,8 @@ countries:
   - "[[france]]"
 styles:
   - "[[fusion]]"
+instruments:
+  - "[[kora]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Djeli%20Moussa%20Cond%C3%A9%20-%20nikdy%20nen%C3%AD%20pozd%C4%9B

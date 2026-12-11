@@ -4,7 +4,7 @@ const RELATIONS = {
   band: [['countries', 'country'], ['styles', 'style'], ['instruments', 'instrument'], ['tags', 'tag']],
   cd: [['bands', 'band'], ['styles', 'style']],
   shelf: [['bands', 'band'], ['cds', 'cd']],
-  article: [['bands', 'band'], ['countries', 'country'], ['styles', 'style'], ['tags', 'tag']],
+  article: [['bands', 'band'], ['countries', 'country'], ['styles', 'style'], ['instruments', 'instrument'], ['tags', 'tag']],
 };
 export const LINK_TYPES = ['spotify', 'bandcamp', 'apple-music', 'youtube', 'website', 'wikipedia', 'discogs', 'other'];
 

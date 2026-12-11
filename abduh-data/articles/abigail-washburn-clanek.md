@@ -9,6 +9,8 @@ countries:
   - "[[usa]]"
 styles:
   - "[[bluegrass]]"
+instruments:
+  - "[[banjo]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Abigail%20Washburn

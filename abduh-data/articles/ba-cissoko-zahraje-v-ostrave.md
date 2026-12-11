@@ -6,6 +6,8 @@ bands:
   - "[[ba-cissoko]]"
 countries:
   - "[[guinea]]"
+instruments:
+  - "[[kora]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Ba%20Cissoko%20zahraje%20v%20Ostrav%C4%9B

@@ -11,6 +11,8 @@ countries:
 styles:
   - "[[tango]]"
   - "[[folk]]"
+instruments:
+  - "[[accordion]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Johanna%20Juhola%20-%20seversk%C3%A9%20tango%20poh%C3%A1dkov%C3%A9ho%20sk%C5%99%C3%ADtka

@@ -9,6 +9,8 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+instruments:
+  - "[[harp]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Bj%C3%B6rk%20-%20s%20harfou%20a%20sb%C3%ADje%C4%8Dkou

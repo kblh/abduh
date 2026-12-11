@@ -6,6 +6,9 @@ countries:
   - "[[usa]]"
 styles:
   - "[[jazz]]"
+instruments:
+  - "[[sax]]"
+  - "[[flute]]"
 tags:
   - "[[blind]]"
 source: https://www.mlog.cz/#3%20saxofony%2C%202%20ruce%2C%201%20Rahsaan%20Roland%20Kirk

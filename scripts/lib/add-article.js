@@ -26,7 +26,7 @@ function keepOriginal(dataDir, id, raw) {
 
 // Encrypts the text of one clipping, writes articles/<id>.md and moves the readable original
 // (without the "clippings" tag) to the git-ignored articles-text/<id>.md.
-export async function addArticle({ clippingPath, summary, bands = [], countries = [], styles = [], tags = [], dataDir = 'abduh-data', gesture = gestureFromEnv() }) {
+export async function addArticle({ clippingPath, summary, bands = [], countries = [], styles = [], instruments = [], tags = [], dataDir = 'abduh-data', gesture = gestureFromEnv() }) {
   if (!gesture) throw new Error('ABDUH_ARTICLE_KEY is not set (gesture for article encryption)');
   gestureKey(String(gesture).split('-').map(Number));
 
@@ -46,7 +46,7 @@ export async function addArticle({ clippingPath, summary, bands = [], countries 
   if (same) {
     // the same article is clipped again: regenerate text, title, author and date; links and summary stay unless given
     const next = { ...same, fields: { ...same.fields, name: clip.title, author: clip.author, published: clip.published, text }, body: summary?.trim() ? `${summary.trim()}\n` : same.body };
-    for (const [k, v] of Object.entries({ bands, countries, styles, tags })) if (v.length) next.fields[k] = v;
+    for (const [k, v] of Object.entries({ bands, countries, styles, instruments, tags })) if (v.length) next.fields[k] = v;
     const errors = validate(all.map((e) => (e === same ? next : e)));
     if (errors.length) throw new Error(errors.join('\n'));
     writeFileSync(join(dataDir, 'articles', `${same.id}.md`), serializeEntity(next));
@@ -54,7 +54,7 @@ export async function addArticle({ clippingPath, summary, bands = [], countries 
     rmSync(file);
     return { id: same.id, created: false, regenerated: true };
   }
-  const fields = { name: clip.title, source: clip.source, author: clip.author, published: clip.published, bands, countries, styles, tags, text };
+  const fields = { name: clip.title, source: clip.source, author: clip.author, published: clip.published, bands, countries, styles, instruments, tags, text };
   const result = addEntity({ type: 'article', id, fields, body: `${summary.trim()}\n` }, { dataDir });
 
   keepOriginal(dataDir, result.id, raw);

@@ -41,6 +41,12 @@ export function articleRow(store, a, { today = new Date() } = {}) {
     meta ? h('small', null, meta) : null);
 }
 
+// "Články" section (title + list) or null when there are none
+export function articlesSection(store, articles, { today } = {}) {
+  if (!articles?.length) return null;
+  return h('div', null, sectionTitle('Články', articles.length, 'articles'), h('div', { class: 'article-list' }, articles.map((a) => articleRow(store, a, { today }))));
+}
+
 export function emptyState(title, text, cta) {
   return h('div', { class: 'empty-state' },
     h('span', { class: 'empty-art', 'aria-hidden': 'true' }, '✎'),

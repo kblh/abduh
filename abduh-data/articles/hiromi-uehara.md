@@ -8,6 +8,8 @@ countries:
   - "[[japan]]"
 styles:
   - "[[jazz]]"
+instruments:
+  - "[[piano]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Hiromi%20Uehara

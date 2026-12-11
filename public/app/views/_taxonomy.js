@@ -1,7 +1,7 @@
 // Shared template for styles and tags: register (list) and detail views.
 import { icon } from '../ui/icons.js';
 import { h } from '../ui/dom.js';
-import { bandRow, graphLink, prose, sectionTitle } from '../ui/components.js';
+import { articlesSection, bandRow, graphLink, prose, sectionTitle } from '../ui/components.js';
 import { normalize, prettyStyle } from '../text.js';
 import { buildHash } from '../router.js';
 import { plural } from '../labels.js';
@@ -59,6 +59,7 @@ export function detailView({ store, params, today }, o) {
         const c = store.byId.countries.get(id);
         return h('li', null, h('a', { href: `#/bands?${o.filterKey}=${enc(entity.id)}&country=${enc(id)}` }, `${c?.flag ?? ''} ${c?.name ?? id}`.trim()), h('small', null, n));
       }))) : null) : null,
+    articlesSection(store, o.articlesMap(store).get(entity.id), { today }),
     sectionTitle('Kapely'),
     h('div', { class: 'filters' },
       h('select', { class: 'filter-select', 'aria-label': 'Země', onChange: (e) => { country = e.target.value; paint(); } }, h('option', { value: '' }, 'ZEMĚ ▾'), countries.map(([id, n]) => h('option', { value: id }, `${store.byId.countries.get(id)?.name ?? id} (${n})`))),

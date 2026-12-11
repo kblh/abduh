@@ -11,6 +11,9 @@ styles:
   - "[[funk]]"
   - "[[brass]]"
   - "[[punjabi]]"
+instruments:
+  - "[[dhol]]"
+  - "[[drums]]"
 tags:
   - "[[new-york]]"
 source: https://www.mlog.cz/#Red%20Baraat%20-%20bhangra%20funk%20z%20New%20Yorku

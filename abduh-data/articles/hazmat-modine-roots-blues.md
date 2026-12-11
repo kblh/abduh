@@ -9,6 +9,8 @@ countries:
 styles:
   - "[[blues]]"
   - "[[klezmer]]"
+instruments:
+  - "[[harmonica]]"
 tags:
   - "[[new-york]]"
 source: https://www.mlog.cz/#Hazmat%20Modine%20-%20roots%20blues

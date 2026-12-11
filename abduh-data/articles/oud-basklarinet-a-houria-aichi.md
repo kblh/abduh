@@ -10,6 +10,9 @@ countries:
   - "[[france]]"
 styles:
   - "[[berber]]"
+instruments:
+  - "[[oud]]"
+  - "[[clarinet]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Oud%2C%20basklarinet%20a%20Houria%20A%C3%AFchi

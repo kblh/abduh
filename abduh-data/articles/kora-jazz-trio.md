@@ -13,6 +13,8 @@ countries:
 styles:
   - "[[jazz]]"
   - "[[trio]]"
+instruments:
+  - "[[kora]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Kora%20Jazz%20Trio

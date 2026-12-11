@@ -60,13 +60,13 @@ Vazby jsou přes ID, ne přes pozici, a build zkontroluje, že všechna ID exist
 
 ## Články
 
-Články se sbírají Obsidian Web Clipperem do `abduh-data/Clippings/`. Skill `/abduh-articles` je zařadí přes `scripts/add-article.js`: doplní kapely, země, styly a tagy, napíše veřejné shrnutí (tělo souboru) a **zašifruje plný text**. Do `abduh-data/articles/<id>.md` jde jen frontmatter (`name`, `source`, `author`, `published`, vazby), shrnutí a pole `text` (blok `v1.<sůl>.<iv>.<šifra>`); čitelný originál se přesune do gitignorované složky `abduh-data/articles-text/`. Repo je veřejné, proto se čitelný text nikdy necommituje.
+Články se sbírají Obsidian Web Clipperem do `abduh-data/Clippings/`. Skill `/abduh-articles` je zařadí přes `scripts/add-article.js`: doplní kapely, země, styly, nástroje a tagy, napíše veřejné shrnutí (tělo souboru) a **zašifruje plný text**. Do `abduh-data/articles/<id>.md` jde jen frontmatter (`name`, `source`, `author`, `published`, vazby), shrnutí a pole `text` (blok `v1.<sůl>.<iv>.<šifra>`); čitelný originál se přesune do gitignorované složky `abduh-data/articles-text/`. Repo je veřejné, proto se čitelný text nikdy necommituje.
 
 - Šifra: PBKDF2-SHA256 (300 000 iterací) → AES-256-GCM (`public/app/article-crypto.js`, stejný modul běží v Node i v prohlížeči). Klíč se odvodí z gesta v 9bodové mřížce (kanonický zápis `0-1-2-5-8`, políčka 0–8 po řádcích, min. 4 body).
 - Gesto je v lokálním `.env` (`ABDUH_ARTICLE_KEY`, vzor `.env.example`), v kódu aplikace ani v repu není. Aplikace má jen mřížku, kterou ho uživatel zadá; odemčený text zůstává jen v paměti stránky.
 - Ochrana není silná: gesto má asi 390 tisíc kombinací, takže odhodlaný útočník by ho offline prolomil. Brání běžnému čtení a automatickému sběru.
 - ID článku je slug titulku, při kolizi s jinou entitou (typicky s kapelou stejného jména) má příponu `-clanek`. Duplicitní `source` se odmítne.
-- Článek se zobrazuje v seznamu `#/articles`, v detailu kapely (sekce Články) a v hledání (název, autor, shrnutí; šifrovaný text ne). Text se vykresluje malým bezpečným převodníkem Markdownu (`ui/markdown.js`) bez HTML.
+- Článek se zobrazuje v seznamu `#/articles`, v detailu kapely, země, stylu, nástroje a tagu (sekce Články) a v hledání (název, autor, shrnutí; šifrovaný text ne). Text se vykresluje malým bezpečným převodníkem Markdownu (`ui/markdown.js`) bez HTML.
 
 ## Obsidian
 

@@ -7,6 +7,7 @@ bands:
   - "[[omer-avital]]"
 countries:
   - "[[israel]]"
+  - "[[yemen]]"
 styles:
   - "[[blues]]"
   - "[[funk]]"

@@ -28,6 +28,7 @@ export function buildStore(data) {
   for (const g of GROUPS) byId[g] = new Map((data[g] ?? []).map((e) => [e.id, e]));
   const sortedBands = [...(data.bands ?? [])].sort(byName);
   const cdsByBand = groupBy([...(data.cds ?? [])].sort(byName), 'bands');
+  const sortedArticles = [...(data.articles ?? [])].sort(byName);
   const shelves = data.shelves ?? [];
   const shelvesOf = (type, id) => {
     const key = type === 'band' ? 'bands' : 'cds';
@@ -42,7 +43,11 @@ export function buildStore(data) {
     bandsByInstrument: groupBy(sortedBands, 'instruments'),
     bandsByTag: groupBy(sortedBands, 'tags'),
     cdsByBand,
-    articlesByBand: groupBy([...(data.articles ?? [])].sort(byName), 'bands'),
+    articlesByBand: groupBy(sortedArticles, 'bands'),
+    articlesByCountry: groupBy(sortedArticles, 'countries'),
+    articlesByStyle: groupBy(sortedArticles, 'styles'),
+    articlesByInstrument: groupBy(sortedArticles, 'instruments'),
+    articlesByTag: groupBy(sortedArticles, 'tags'),
     shelvesOf,
     continentOf: (countryId) => byId.countries.get(countryId)?.continent ?? '',
   };

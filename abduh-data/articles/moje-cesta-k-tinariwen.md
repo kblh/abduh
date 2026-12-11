@@ -14,6 +14,7 @@ countries:
   - "[[mali]]"
   - "[[algeria]]"
   - "[[niger]]"
+  - "[[libya]]"
 styles:
   - "[[tuareg]]"
   - "[[blues]]"

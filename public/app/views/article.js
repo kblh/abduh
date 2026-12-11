@@ -13,8 +13,9 @@ export function render({ store, params }) {
   const meta = articleMeta(a);
   const bands = (a.bands ?? []).map((id) => chip(store.byId.bands.get(id)?.name ?? id, `#/bands/${encodeURIComponent(id)}`, 'style'));
   const styles = (a.styles ?? []).map((id) => chip(prettyStyle(store.byId.styles.get(id)?.name ?? id), `#/styles/${encodeURIComponent(id)}`, 'style'));
+  const instruments = (a.instruments ?? []).map((id) => chip(store.byId.instruments.get(id)?.name ?? id, `#/instruments/${encodeURIComponent(id)}`, 'instrument'));
   const tags = (a.tags ?? []).map((id) => chip(store.byId.tags.get(id)?.name ?? id, `#/tags/${encodeURIComponent(id)}`, 'tag'));
-  const chips = [...bands, ...styles, ...tags];
+  const chips = [...bands, ...styles, ...instruments, ...tags];
 
   // full text: encrypted in data.json, opened by drawing the gesture (kept in memory only)
   const box = h('div', { class: 'article-lock' });

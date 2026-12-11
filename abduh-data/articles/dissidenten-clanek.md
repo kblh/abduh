@@ -8,6 +8,7 @@ bands:
 countries:
   - "[[germany]]"
   - "[[morocco]]"
+  - "[[india]]"
 styles:
   - "[[electronic]]"
   - "[[fusion]]"

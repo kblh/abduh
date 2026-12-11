@@ -10,6 +10,8 @@ countries:
 styles:
   - "[[electronic]]"
   - "[[experimental]]"
+instruments:
+  - "[[oud]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Kamilya%20Jubran%20-%20elektronika%20m%C5%AF%C5%BEe%20b%C3%BDt%20i%20komorn%C3%AD

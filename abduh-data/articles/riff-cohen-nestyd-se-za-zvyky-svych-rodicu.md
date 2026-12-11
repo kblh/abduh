@@ -6,6 +6,8 @@ bands:
   - "[[riff-cohen]]"
 countries:
   - "[[israel]]"
+  - "[[tunisia]]"
+  - "[[algeria]]"
 styles:
   - "[[rock]]"
 tags:

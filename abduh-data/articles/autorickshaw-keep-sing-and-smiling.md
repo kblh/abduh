@@ -10,6 +10,8 @@ countries:
 styles:
   - "[[jazz]]"
   - "[[fusion]]"
+instruments:
+  - "[[tabla]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Autorickshaw%20-%20keep%20sing%20and%20smiling

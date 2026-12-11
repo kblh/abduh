@@ -10,6 +10,8 @@ countries:
   - "[[mali]]"
 styles:
   - "[[rock]]"
+instruments:
+  - "[[ngoni]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Bassekou%20Kouyate%20-%20ngoni%20rocker

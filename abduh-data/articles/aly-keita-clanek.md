@@ -9,6 +9,8 @@ countries:
   - "[[ivory-coast-cote-d-ivoire]]"
 styles:
   - "[[jazz]]"
+instruments:
+  - "[[balafon]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Aly%20Keita

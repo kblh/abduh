@@ -1,5 +1,5 @@
 import { h } from '../ui/dom.js';
-import { bandRow, chip, prose, sectionTitle } from '../ui/components.js';
+import { articlesSection, bandRow, chip, prose, sectionTitle } from '../ui/components.js';
 import { prettyStyle } from '../text.js';
 import { CONTINENTS, plural } from '../labels.js';
 
@@ -21,6 +21,7 @@ export function render({ store, params, today }) {
         h('h1', { class: 'detail-title' }, country.name), h('small', { class: 'count' }, plural(bands.length, 'kapela', 'kapely', 'kapel')),
         h('div', { class: 'chips' }, ordered.filter(([s]) => s).slice(0, 6).map(([s, bs]) => chip(`${prettyStyle(store.byId.styles.get(s)?.name ?? s)} · ${bs.length}`, `#/bands?country=${encodeURIComponent(country.id)}&style=${encodeURIComponent(s)}`, 'style'))))),
     body ? h('div', null, sectionTitle('Hudba a historie'), body, long ? h('button', { class: 'more-btn', type: 'button', onClick: (e) => { body.classList.remove('clamped'); e.target.remove(); } }, 'číst dál ↓') : null) : null,
+    articlesSection(store, store.articlesByCountry.get(country.id), { today }),
     ordered.map(([s, bs]) => h('section', { class: 'style-group' },
       h('header', { class: 'group-head' },
         s ? chip(prettyStyle(store.byId.styles.get(s)?.name ?? s), null, 'style') : h('span', { class: 'hand-note' }, 'bez stylu'),

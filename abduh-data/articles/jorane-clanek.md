@@ -11,6 +11,8 @@ countries:
 styles:
   - "[[rock]]"
   - "[[folk]]"
+instruments:
+  - "[[cello]]"
 tags:
   - "[[woman]]"
 source: https://www.mlog.cz/#Jorane

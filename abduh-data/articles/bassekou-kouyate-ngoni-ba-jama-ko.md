@@ -9,6 +9,8 @@ bands:
   - "[[taj-mahal]]"
 countries:
   - "[[mali]]"
+instruments:
+  - "[[ngoni]]"
 tags:
   - "[[griot]]"
 source: https://www.mlog.cz/#Bassekou%20Kouyat%C3%A9%20%26%20Ngoni%20ba%20-%20Jama%20Ko

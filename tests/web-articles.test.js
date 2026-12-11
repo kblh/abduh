@@ -40,3 +40,9 @@ test('router parses article list and detail and buildHash round-trips', () => {
   assert.equal(buildHash('article', { id: 'sam-lee-clanek' }), '#/articles/sam-lee-clanek');
   assert.equal(parseHash('#/articles/x/map').route, 'notfound');
 });
+
+test('articles are grouped by country, style, instrument and tag', () => {
+  for (const [map, key] of [['articlesByCountry', 'countries'], ['articlesByStyle', 'styles'], ['articlesByInstrument', 'instruments'], ['articlesByTag', 'tags']]) {
+    for (const a of data.articles) for (const id of a[key] ?? []) assert.ok(store[map].get(id).some((x) => x.id === a.id), `${map} ${id}`);
+  }
+});
