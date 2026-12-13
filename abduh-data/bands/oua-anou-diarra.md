@@ -10,6 +10,9 @@ styles:
 instruments:
   - "[[ngoni]]"
   - "[[flute]]"
+location:
+  - 12.31
+  - -1.78
 tags:
   - "[[griot]]"
 image: bands/oua-anou-diarra.avif

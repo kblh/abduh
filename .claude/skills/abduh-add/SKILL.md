@@ -31,7 +31,8 @@ Vstupem je URL (Spotify, Bandcamp, web) nebo jméno.
    ```
    Vypíše `{id, created}`.
 10. **Prolinkuj bio:** `add-entity` sám odkáže jména jiných kapel v bio nové kapely (`[[id|text]]`, i skloněné tvary). Aby se odkazy objevily i v bio ostatních kapel, které novou kapelu zmiňují, spusť po zápisu (a po doplnění obrázku) `node scripts/link-bios.js --write` (bez `--write` jen vypíše návrh). Uveď v shrnutí počet nových odkazů.
-11. **Ověř:** `npm run build` (musí skončit bez chyby) a **shrň**, co bylo přidáno, doplněno a co se nenašlo.
+11. **Poloha pro mapu:** nová kapela musí mít `location` ([lat, lng]), jinak se nezobrazí na mapě. Po zápisu (a po `npm run build`, skript čte `public/data.json`) spusť `node scripts/set-locations.js --last N` (N = počet právě přidaných kapel; doplní polohu z kotvy první země). Má-li kapela známé konkrétní město původu, můžeš polohu upřesnit přes `--merge` s `"location":[lat,lng]`, ale jen když souřadnice znáš jistě. Pak build spusť znovu.
+12. **Ověř:** `npm run build` (musí skončit bez chyby), že každá nová kapela má `location`, a **shrň**, co bylo přidáno, doplněno a co se nenašlo.
 
 ## Přidání alba
 

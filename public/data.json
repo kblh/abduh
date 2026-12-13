@@ -10235,7 +10235,7 @@
       "image_source": "https://www.deezer.com/artist/406086",
       "modified": "2026-12-13",
       "body": "Daara J je senegalská hiphopová skupina z Dakaru, založená začátkem 90. let. Rap v wolofštině, francouzštině i angličtině spojuje s africkými rytmy a sociálními texty. Z členů se později proslavil [[faada-freddy|Faada Freddy]].\n\n- Senegalský raper; album Boomerang (2003; Le Cycle feat. Rokia Traoré). (WMB 09-11-01)\n- Legendární senegalské hip-hopové trio; album Boomerang (2003) (WMB 13-07-21)\n",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "daau",
@@ -14618,6 +14618,10 @@
       "countries": [
         "senegal"
       ],
+      "location": [
+        14.35,
+        -14.51
+      ],
       "image": "img/bands/faada-freddy.avif",
       "image_source": "https://open.spotify.com/artist/7EBwTCv2UZ1vm4WmfNCiEK",
       "links": [
@@ -14628,7 +14632,7 @@
       ],
       "added": "2026-12-13",
       "body": "Senegalský zpěvák a písničkář, vlastním jménem Souleymane Faye, původně člen hiphopové skupiny [[daara-j|Daara J]]. Na sólové dráze spojuje gospel, soul a pop a místo klasických nástrojů staví na vokálech, vícehlasech a perkusích těla – tleskání, dupání a bubnování na hrudník. Debutové album Gospel Journey vyšlo v roce 2015, následovalo Golden Cages (2023).\n",
-      "rank": 4
+      "rank": 0
     },
     {
       "id": "faela",
@@ -23853,6 +23857,10 @@
         "Móglaí Bap",
         "DJ Próvaí"
       ],
+      "location": [
+        53.18,
+        -8.01
+      ],
       "image": "img/bands/kneecap.avif",
       "image_source": "https://www.deezer.com",
       "links": [
@@ -23863,7 +23871,7 @@
       ],
       "added": "2026-12-13",
       "body": "Rapové trio z Belfastu, které rapuje převážně v irštině. Mo Chara a Móglaí Bap rapují a DJ Próvaí stojí za gramofony. Texty jsou provokativní a politické a skupina se opírá o irskou identitu a jazyk.\n",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "kobo-town",
@@ -30783,6 +30791,10 @@
       "instruments": [
         "guitar"
       ],
+      "location": [
+        18.9,
+        -72.66
+      ],
       "tags": [
         "woman",
         "diaspora"
@@ -34642,6 +34654,10 @@
         "ngoni",
         "flute"
       ],
+      "location": [
+        12.31,
+        -1.78
+      ],
       "tags": [
         "griot"
       ],
@@ -34655,7 +34671,7 @@
       ],
       "added": "2026-12-13",
       "body": "Burkinský hudebník z griotské rodiny (v jeho rodném dialektu „anou“ znamená griot), který vychází z bwabského a fulbského dědictví. Hraje na fulbskou rákosovou flétnu, podpažní bubínek tamani a djéli n'goni a k tomu zpívá a recituje. Tradiční nástroje propojuje s efektovými pedály a elektronikou a hledá spojení mezi předky předanou tradicí a současným zvukem.\n",
-      "rank": 5
+      "rank": 3
     },
     {
       "id": "oudaden",
@@ -36508,6 +36524,10 @@
         "accordion",
         "harmonium"
       ],
+      "location": [
+        53.18,
+        -8.01
+      ],
       "tags": [
         "woman",
         "dublin"
@@ -36522,7 +36542,7 @@
       ],
       "added": "2026-12-13",
       "body": "Irská zpěvačka a multiinstrumentalistka z Dublinu, členka folkové skupiny Lankum. Hraje na akordeon, harmonium a concertinu a specializuje se na tradiční irské písně, které podává syrově a temně. Album No Human Tongue Can Tell (2026) je její sólová nahrávka.\n",
-      "rank": 1
+      "rank": 4
     },
     {
       "id": "radio-babel-marseille",

@@ -8,6 +8,9 @@ styles:
   - "[[folk]]"
 instruments:
   - "[[guitar]]"
+location:
+  - 18.9
+  - -72.66
 tags:
   - "[[woman]]"
   - "[[diaspora]]"

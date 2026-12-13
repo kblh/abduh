@@ -4,6 +4,9 @@ aliases:
   - Faada Freddy
 countries:
   - "[[senegal]]"
+location:
+  - 14.35
+  - -14.51
 image: bands/faada-freddy.avif
 image_source: https://open.spotify.com/artist/7EBwTCv2UZ1vm4WmfNCiEK
 links:

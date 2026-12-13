@@ -10,6 +10,9 @@ members:
   - Mo Chara
   - Móglaí Bap
   - DJ Próvaí
+location:
+  - 53.18
+  - -8.01
 image: bands/kneecap.avif
 image_source: https://www.deezer.com
 links:
