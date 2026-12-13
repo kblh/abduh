@@ -12,6 +12,8 @@ instruments:
   - "[[flute]]"
 tags:
   - "[[griot]]"
+image: bands/oua-anou-diarra.avif
+image_source: https://oua-anou-diarra.fr/
 links:
   - type: spotify
     url: https://open.spotify.com/artist/1mIQWAMxJoXzs2xz8a56d5
