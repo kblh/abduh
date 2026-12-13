@@ -8,6 +8,7 @@ bands:
   - "[[betty-bonifassi]]"
   - "[[kovacs]]"
   - "[[betty-davis]]"
+  - "[[melissa-laveaux]]"
 cds:
   - "[[ani-difranco-revolutionary-love]]"
   - "[[ani-difranco-unprecedented-sh-t]]"
