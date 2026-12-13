@@ -18,7 +18,7 @@ links:
 
 Jihosúdánsko-kanadský raper, herec, autor a aktivista, v dětství voják v občanské válce. Svůj příběh popsal v autobiografii War Child (2009) a hudbou se věnuje míru a vzdělávání.
 
-- Súdánský raper; ztratil matku v 7 letech, dětský voják v Etiopii, utekl a v 11 letech ho adoptovala britská humanitární pracovnice Emma McCune (manželka Rieka Machara), propašovala ho do Keni; po její smrti při autonehodě pokračoval ve studiu; Live 8 Cornwall; 2005 American Gospel Music Award; album Ceasefire s Abdelem Gadirem Salimem (WMB 07-09-23)
+- Súdánský raper; ztratil matku v 7 letech, dětský voják v Etiopii, utekl a v 11 letech ho adoptovala britská humanitární pracovnice Emma McCune (manželka Rieka Machara), propašovala ho do Keni; po její smrti při autonehodě pokračoval ve studiu; Live 8 Cornwall; 2005 American Gospel Music Award; album Ceasefire s [[abdel-gadir-salim|Abdelem Gadirem Salimem]] (WMB 07-09-23)
 - Súdánský raper, bývalý dětský voják; album Warchild (2008). (WMB 09-09-20)
 - Súdánský raper, album Warchild (2008) (WMB 10-05-02)
 - Třicetiletý súdánský raper, jako dítě viděl zabití rodiny, vypálení vesnice, byl dětským vojákem; hudba jako terapie; píseň Vagina (WMB 10-05-02)

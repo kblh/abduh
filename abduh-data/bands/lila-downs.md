@@ -21,7 +21,7 @@ Mexická zpěvačka, skladatelka, herečka a antropoložka (vlastním jménem An
 - Mexická zpěvačka (film Frida); 13. 11. 2008 Palác Akropolis; zpívá Paloma Negra. (WMB 08-11-09, 08-09-07)
 - mexická diva; alba Shake Away (cover Black Magic Woman), La Cantina (2006). (WMB 09-09-13)
 - Slavná mexická zpěvačka, hlas z oscarového filmu Frida. Alba La Cantina (2006), Border / La Línea (2001). (WMB 11-05-15)
-- narodila se v Oaxace, angažuje se za dědictví národa Mixtec; 2009 kampaň One Drop (Salma Hayek, Shakira, U2); album Pecados y Milagros, host Celso Piña a Toto la Momposina. (WMB 12-05-20)
+- narodila se v Oaxace, angažuje se za dědictví národa Mixtec; 2009 kampaň One Drop (Salma Hayek, Shakira, U2); album Pecados y Milagros, host Celso Piña a [[toto-la-momposina|Toto la Momposina]]. (WMB 12-05-20)
 - Mexická zpěvačka; album Balas y Chocolate (2015) (WMB 15-06-13)
 - Mexická zpěvačka, mezinárodně známá ze soundtracku filmu Frida; 10 sólových alb; Tree of Life (2000) (WMB 15-11-07)
 - Mexická zpěvačka; album Una Sangre (One Blood, 2004, Narada), skladby Cielo Rojo, La Cucaracha (WMB 16-03-26)

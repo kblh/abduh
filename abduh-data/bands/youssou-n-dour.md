@@ -17,7 +17,7 @@ links:
 Youssou N'Dour je senegalský zpěvák, skladatel a politik narozený v Dakaru v roce 1959. Patřil k tvůrcům stylu mbalax a stal se jedním z nejznámějších afrických hudebníků, přičemž svůj zvuk obohacuje o jazz, soul či hip-hop. Světově proslul duetem „7 Seconds“ s Neneh Cherry a za album Egypt získal v roce 2005 cenu Grammy. V letech 2012 až 2013 byl senegalským ministrem cestovního ruchu.
 
 - Senegalský zpěvák; píseň Nelson Mandela (Live in Athens 1987, Real World) (WMB 18-06-17)
-- Začal ve 12 letech, počátek 70. let Star Band, 1979 vlastní kapela, produkoval Orchestra Baobab; Rokku Mi Rokka (WMB 08-01-20)
+- Začal ve 12 letech, počátek 70. let Star Band, 1979 vlastní kapela, produkoval [[orchestra-baobab|Orchestra Baobab]]; Rokku Mi Rokka (WMB 08-01-20)
 - Album Set (WMB 08-04-06)
 - Senegalský zpěvák; Rolling Stone 2004: nejslavnější současný zpěvák Senegalu a většiny Afriky. Album Joko (Beykat, From Village To Town). (WMB 08-08-24)
 - Senegalská megastar; dokument Youssou N'Dour: I Bring What I Love (2008), soundtrack 2010 (WMB 10-04-04)

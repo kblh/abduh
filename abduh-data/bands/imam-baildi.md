@@ -21,4 +21,4 @@ Imam Baildi je řecká skupina založená v Athénách v roce 2007 bratry Oresti
 - Řecká kapela založená 2007 bratry Orestisem a Lysandrosem Falireasovými; remixy starých řeckých nahrávek ze 40.-60. let, mix rebetiko s jinými žánry; název podle osmanského jídla z lilku (WMB 16-09-11)
 - Otec bratří vlastnil vydavatelství specializované na rebetiko a obchod s gramodeskami v centru Atén (WMB 16-09-11)
 - Debut 2007 (EMI Greece), 2010 The Imam Baildi Cookbook (hosté Delinquent Habits, Maxwell Wright z Ojos de Brujo), 2014 Imam Baildi III (Kukin Music) (WMB 16-09-11)
-- Přes 130 koncertů, předskokani Massive Attack, Ojos de Brujo, Gogol Bordello; festivaly Roskilde, Transmusicales de Rennes (WMB 16-09-11)
+- Přes 130 koncertů, předskokani Massive Attack, Ojos de Brujo, [[gogol-bordello|Gogol Bordello]]; festivaly Roskilde, Transmusicales de Rennes (WMB 16-09-11)

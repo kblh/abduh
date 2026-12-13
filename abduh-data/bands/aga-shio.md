@@ -10,4 +10,4 @@ location:
 ---
 
 - Duo, album Aga-Shio (WMB 10-05-30)
-- Japonský soubor hráče na šamisen Hiromitsu Agatsumy (WMB 11-02-27)
+- Japonský soubor hráče na šamisen [[hiromitsu-agatsuma|Hiromitsu Agatsumy]] (WMB 11-02-27)

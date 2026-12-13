@@ -17,4 +17,4 @@ Ballaké Sissoko je malijský hráč na kora, narozený roku 1968. Spolupracoval
 
 - Hráč na koru, spoluhráč Toumani Diabatého; album At Peace (WMB 12-11-25)
 
-- Duo malijského hráče na koru a francouzského violoncellisty; album Chamber Music (No Format), nahráno ve studiu Moffou Salifa Keity v Bamaku (WMB 15-10-24)
+- Duo malijského hráče na koru a francouzského violoncellisty; album Chamber Music (No Format), nahráno ve studiu Moffou [[salif-keita|Salifa Keity]] v Bamaku (WMB 15-10-24)

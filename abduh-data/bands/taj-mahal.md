@@ -20,4 +20,4 @@ Henry St. Claire Fredericks Jr., známý jako Taj Mahal, je americký bluesový 
 
 - Dvojnásobný držitel Grammy, bluesman; album Maestro (WMB 10-11-28)
 - "Mr. Blues", album Maestro (2008) (WMB 10-11-28)
-- Americký bluesman; album Mkutano (2005) nahrál na Zanzibaru s Culture Musical Club of Zanzibar (WMB 15-02-21)
+- Americký bluesman; album Mkutano (2005) nahrál na Zanzibaru s [[culture-musical-club-of-zanzibar|Culture Musical Club of Zanzibar]] (WMB 15-02-21)

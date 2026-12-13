@@ -19,4 +19,4 @@ Transglobal Underground je britská skupina, která kolem roku 1990 vznikla v Lo
 - SázavaFest 2008; skladba Total Rebellion z Moonshout (WMB 08-06-01)
 - Velká Británie; SázavaFest 2008. (WMB 08-07-27)
 - Britská formace; album Impossible Broadcasting vydalo Indies v licenci pro ČR a SR v roce 2005 (WMB 10-02-21)
-- Britští world dance fusioneři, projekt Kabatronics (2013) s Fanfarou Tirana (WMB 16-05-29)
+- Britští world dance fusioneři, projekt Kabatronics (2013) s [[fanfara-tirana|Fanfarou Tirana]] (WMB 16-05-29)

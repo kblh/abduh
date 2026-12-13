@@ -16,7 +16,7 @@ links:
 
 Francouzská zpěvačka Isabelle Geffroy, narozená 1. května 1980 v Tours. Spojuje jazz, francouzskou populární hudbu, soul a akustický zvuk. Průlom jí přinesl singl Je veux z debutového alba Zaz (2010), které už v listopadu téhož roku získalo dvojitou platinu. Do února 2023 prodala přes pět milionů alb.
 
-- Isabelle Geffroy, ještě před 4 lety zpívala na ulici na Montmartru; první album (květen 2010) za 5 měsíců 3x platinové; hit Je veux; srovnávána s Edith Piaf; šanson, swing, jazz, scat (WMB 10-12-05, 11-01-16)
+- Isabelle Geffroy, ještě před 4 lety zpívala na ulici na Montmartru; první album (květen 2010) za 5 měsíců 3x platinové; hit Je veux; srovnávána s [[edith-piaf|Edith Piaf]]; šanson, swing, jazz, scat (WMB 10-12-05, 11-01-16)
 - Isabelle Geffroy, francouzská zpěvačka, "nová Edith Piaf"; album Zaz (2010), hit Je veux; Rudolstadt 2011. (WMB 11-09-18)
 - začínala na ulici na Montmartru; srovnání s Edith Piaf; Colours of Ostrava 2012; cover Dans ma rue. (WMB 12-07-01)
 - Isabelle Geffroy, „nová Edith Piaf“; debut 2010 diamantový; živé album Sans Tsu Tsou (2011), hit Je Veux; koncert na Colours of Ostrava 2012 – s překladatelkou z publika rozezpívala dav (WMB 12-10-21)

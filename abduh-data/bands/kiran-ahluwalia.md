@@ -19,5 +19,5 @@ Kiran Ahluwalia je kanadská zpěvačka a skladatelka narozená v roce 1965 v in
 
 - Album Wanderlust. (WMB 09-09-27)
 - Indická zpěvačka žijící od dětství v Kanadě; album Wanderlust (2007) (WMB 12-09-09)
-- Indická zpěvačka žijící v Kanadě; album Aam Zameen Common Ground (2012) – Tinariwen, produkce Justin Adams (WMB 13-09-01)
+- Indická zpěvačka žijící v Kanadě; album Aam Zameen Common Ground (2012) – [[tinariwen|Tinariwen]], produkce [[justin-adams|Justin Adams]] (WMB 13-09-01)
 - Narozena v Indii, vyrostla v Kanadě, žije v New Yorku; směs indické, západoafrické a západní hudby; 2009 cena Songlines; album 7 Billion (2018) (WMB 19-02-10)

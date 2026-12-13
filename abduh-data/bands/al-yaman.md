@@ -13,5 +13,5 @@ Al-Yaman je pražská fúzní kapela spojující jemenské a arabské písňové
 
 - Multietnická pražská formace; album Insanyya (leden 2010, Indies), křest 16. 2. 2010 v Akropoli po roční pauze (WMB 10-02-14, 10-02-21)
 - Jádro tvoří v Jemenu narozená zpěvačka Ashwaq Abdulla Kulaib a kytarista Aleš Hyvnar; festival Na jednom břehu 29. 5. 2010 (WMB 10-05-09)
-- Album Hurriya (2004), remix Ya-helw od českých Hypnotix (WMB 11-01-02)
-- Pražská česko-jemenská kapela, 2 desky; Hurriya (2004) s remixem Transglobal Underground (WMB 13-01-06)
+- Album Hurriya (2004), remix Ya-helw od českých [[hypnotix|Hypnotix]] (WMB 11-01-02)
+- Pražská česko-jemenská kapela, 2 desky; Hurriya (2004) s remixem [[transglobal-underground|Transglobal Underground]] (WMB 13-01-06)

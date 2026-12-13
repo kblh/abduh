@@ -20,4 +20,4 @@ Skupina založená v roce 1979 v Arles na jihu Francie, jejíž členové mají 
 - Z Arles a Montpellier, proslavili rumba catalana, konec 80. let; album Gipsy Kings (1988) (WMB 10-08-08)
 - Nejúspěšnější francouzská kapela, gipsy rumba z jihu Francie; album Savor Flamenco (2013) (WMB 14-07-19)
 - 1987 hit Bamboléo, album Gipsy Kings (PEM). (WMB 17-06-25)
-- Originální autoři Bamboléo (1987, PEM); Celia Cruz natočila cover krátce po nich (WMB 19-04-28)
+- Originální autoři Bamboléo (1987, PEM); [[celia-cruz|Celia Cruz]] natočila cover krátce po nich (WMB 19-04-28)

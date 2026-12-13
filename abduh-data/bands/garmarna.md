@@ -15,4 +15,4 @@ Garmarna je švédská folkrocková kapela, jejíž písně vycházejí hlavně 
 
 - Švédská kapela založená 1990, inspirovaná starou švédskou hudbou; elektronika od alba Vittrad; Hildegard von Bingen (WMB 07-08-12)
 - Švédská kapela; album Hildegard von Bingen. (WMB 12-03-11)
-- Švédská kapela založená 1990 (Stefan Brisland-Ferner, Gotte Ringqvist, Rickard Westman, později Jens Höglin, zpěvačka Emma Härdelin od 1993); staré švédské písně; alba Vittrad, Guds spelemän (1996, Omnium; Herr Mannelig), Vedergällningen (1999), Hildegard von Bingen (2001); v roce 2015 nové album v práci. Píseň Vänner och Fränder převzaly české Braagas (WMB 15-12-19)
+- Švédská kapela založená 1990 (Stefan Brisland-Ferner, Gotte Ringqvist, Rickard Westman, později Jens Höglin, zpěvačka Emma Härdelin od 1993); staré švédské písně; alba Vittrad, Guds spelemän (1996, Omnium; Herr Mannelig), Vedergällningen (1999), Hildegard von Bingen (2001); v roce 2015 nové album v práci. Píseň Vänner och Fränder převzaly české [[braagas|Braagas]] (WMB 15-12-19)

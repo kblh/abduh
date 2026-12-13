@@ -19,4 +19,4 @@ Romská dechovka z makedonského města Kočani, aktivní od roku 1994. Spojuje 
 - Makedonská dechovka; remix s tuniským hráčem na oud Smadjem (Electric Gypsyland 2) (WMB 08-01-06)
 - Makedonská balkánská dechovka, klasika; album Alone At My Wedding (Siki, siki baba). (WMB 08-08-03)
 - album The Ravished Bride (2008), Sokeres, Gelum ko bijav. (WMB 09-09-06)
-- Makedonská romská dechová kapela, "nejfunkovější balkánská brass band"; album The Ravished Bride (2008, Crammed Discs), hosté Uri Kinrot (Balkan Beat Box), Vincent Kenis; fanoušek Zach Condon (Beirut) (WMB 16-03-26)
+- Makedonská romská dechová kapela, "nejfunkovější balkánská brass band"; album The Ravished Bride (2008, Crammed Discs), hosté Uri Kinrot ([[balkan-beat-box|Balkan Beat Box]]), Vincent Kenis; fanoušek Zach Condon ([[beirut|Beirut]]) (WMB 16-03-26)

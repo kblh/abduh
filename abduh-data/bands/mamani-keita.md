@@ -16,7 +16,7 @@ links:
     url: https://en.wikipedia.org/wiki/Mamani_Keita
 ---
 
-Malijská zpěvačka, vlastním jménem Assitan Keïta, narozená roku 1965 v Bamaku; přezdívka Mamani znamená v bambaře babička. Začínala jako doprovodná zpěvačka [[salif-keita|Salifa Keity]]. Nejznámější je album [[electro-bamako|Electro Bamako]] (2002), které natočila s Marcem Minellim; dále vydala alba Yelema (2006) a Gagner l'argent français (2011), obě produkoval Nicolas Repac, a Kanou (2014). Zpívá také na čtyřech skladbách ze soundtracku k animovanému filmu [[kirika|Kirikou]] a divoká zvířata.
+Malijská zpěvačka, vlastním jménem Assitan Keïta, narozená roku 1965 v Bamaku; přezdívka Mamani znamená v bambaře babička. Začínala jako doprovodná zpěvačka [[salif-keita|Salifa Keity]]. Nejznámější je album [[electro-bamako|Electro Bamako]] (2002), které natočila s Marcem Minellim; dále vydala alba Yelema (2006) a Gagner l'argent français (2011), obě produkoval Nicolas Repac, a Kanou (2014). Zpívá také na čtyřech skladbách ze soundtracku k animovanému filmu Kirikou a divoká zvířata.
 
 - Malijská zpěvačka, začínala jako sbórista Salifa Keity; od 1987 v Paříži; třetí sólové album Gagner l'argent Français (2011); partner Nicolas Repac (elektronika). (WMB 11-09-11)
 - Gagner l'argent Français je podle moderátora nejlepší africká nahrávka 2011; do Evropy 1987 jako doprovodná zpěvačka Salifa Keity, po vypršení víza zůstala jako nelegální imigrantka, což se odráží v tvorbě. (WMB 12-01-08)

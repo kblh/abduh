@@ -14,7 +14,9 @@ const SUFFIX = {
 // Names that are also ordinary words / too short or generic: never linked automatically.
 export const STOPLIST = new Set(['opa', 'kila', 'oi', 'garcia', 'dona rosa', 'rodrigo', 'cuba', 'africa', 'brasil', 'gypsy',
   // album titles / generic words / first names
-  'metamorphosis', 'interzone', 'mosaic', 'kabbalah', 'galego', 'magica', 'madera', 'marina', 'karolina', 'shakti', 'kurosh']);
+  'metamorphosis', 'interzone', 'mosaic', 'kabbalah', 'galego', 'magica', 'madera', 'marina', 'karolina', 'shakti', 'kurosh',
+  // names that in bios usually mean an album, song or phrase, not the band
+  'history', 'lemonada', 'galactic', 'deluxe', 'tassili', 'kabako', 'kirika', 'bella ciao']);
 
 function tokenPattern(tok) {
   const base = esc(tok);

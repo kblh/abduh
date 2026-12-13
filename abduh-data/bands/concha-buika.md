@@ -22,7 +22,7 @@ links:
 - Album La Noche Más Larga (Warner, nahráno v Miami, jazzovější) s coverem Ne me quitte pas; živě na pódiu bezohledná, v pořadu Songlines Top 50 (WMB 15-10-17)
 - Španělská zpěvačka, host na Santanově Africa Speaks (WMB 19-08-04)
 - Nar. 1972 na Mallorce, rodiče z Rovníkové Guineje; objevila coplu v romských čtvrtích Palmy; flamenco, jazz, soul, R'n'B; v dětství exot: "Začala jsem psát písně, abych potlačila nenávist. Začala jsem zpívat, abych se nezbláznila." Album Buika (2006). (WMB 09-03-01)
-- Španělská zpěvačka tmavé pleti, osobitý styl nad žánry; album La Noche Más Larga (2013), cover Ne Me Quitte Pas (Jacques Brel) (WMB 14-01-18)
+- Španělská zpěvačka tmavé pleti, osobitý styl nad žánry; album La Noche Más Larga (2013), cover Ne Me Quitte Pas ([[jacques-brel|Jacques Brel]]) (WMB 14-01-18)
 - Španělská zpěvačka, rodiče z Rovníkové Guineje (z politických důvodů); album La Noche Más Larga (WMB 15-05-09)
 - Španělská zpěvačka, vl. jm. Maria Concepción Balboa Buika, dcera politického uprchlíka z Rovníkové Guineje, vyrostla jako členka jediné černošské rodiny v Palma de Mallorca; učitelka zpěvu jí řekla, že zpívá jako pes; původně chtěla být bubenicí; flamenco/copla/jazz; album Niña de Fuego (2008, WEA; producent Javier Limón), Mi Niña Lola, La Noche Más Larga (2013, hostuje Pat Metheny); vzory Tina Turner, Coltrane; píše poezii; otec se vrátil po 26 letech (WMB 16-02-06)
 - Album Vivir Sin Miedo (2015, Warner Music Spain), převážně anglicky, producent Martin Terefe, reggae a dub, hostuje Jason Mraz a flamenco zpěvák Potito; La Noche Más Larga získala Latin Grammy 2013; usazená v Miami (WMB 16-02-27)

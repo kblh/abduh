@@ -15,7 +15,7 @@ Tuaregská kapela pouštního blues ze severního Mali, kterou kolem roku 2001 z
 
 - Tuaregští pouštní bluesmani z Mali; název znamená karavana; album Aratan N Azawad. (WMB 11-07-10)
 - Malijská tuaregská formace (pouštní blues), vyrostli ve stínu Tinariwen; album Kel Tamasheq (2012), Aratan N Azawad (WMB 12-11-11)
-- Zpěvák zatčen v Gau při návratu z turné (květen 2013), po několika dnech propuštěn; album Kel Tamasheq (2012) produkoval Justin Adams (spoluhráč Roberta Planta); Respect Festival 2013 (WMB 13-05-19, WMB 13-06-02)
+- Zpěvák zatčen v Gau při návratu z turné (květen 2013), po několika dnech propuštěn; album Kel Tamasheq (2012) produkoval [[justin-adams|Justin Adams]] (spoluhráč [[robert-plant|Roberta Planta]]); Respect Festival 2013 (WMB 13-05-19, WMB 13-06-02)
 - Zahráli na Respect Festivalu 2013 (WMB 13-10-27)
 - Tuaregská skupina z Mali, pionýři pouštního rocku; páté album Alone / Ténéré (8. 5. 2015, Out Here Records), producent Justin Adams; základ tvoří Diara (bývalý Tinariwen, zmeškal let do Bamaka a přišel o místo) a synovec Sanou, zakladatel kapely; dřívější alba Aratan N Azawad, Kel Tamasheq (WMB 15-11-21)
 - Tuarežská kapela z Mali, průkopníci pouštního rocku; páté album Alone / Ténéré (2015, Out Here Records), producent Justin Adams; jádro Diara (dříve Tinariwen) a synovec Sanou; předchozí alba Aratan N Azawad, Kel Tamasheq (WMB 16-01-16)

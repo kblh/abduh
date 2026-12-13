@@ -19,5 +19,5 @@ Italská skupina z Mura Leccese v Apulii, kterou od konce 90. let vede Claudio �
 - Italská elektro-pizzica formace; album Gitanistan. (WMB 12-01-01)
 - jeden z nejprogresivnějších představitelů pizzicy ze Salenta; album Gitanistan (2011). (WMB 12-02-19)
 - Italská elektro-pizzica ze Salenta, jeden z nejprogresivnějších představitelů žánru; album Gitanistan (2011) (WMB 12-08-19)
-- Základ: bratři Claudio a Cosimo Giagnotti a Carlo De Pascali; o generaci starší než Nidi d'Arac, nepotřebují velkou show; album Gitanistan (2011) (WMB 12-11-11)
+- Základ: bratři Claudio a Cosimo Giagnotti a Carlo De Pascali; o generaci starší než [[nidi-d-arac|Nidi d'Arac]], nepotřebují velkou show; album Gitanistan (2011) (WMB 12-11-11)
 - Od 1997, založil Claudio "Cavallo" Giagnotti s bratrem Cosimem, původně z Říma, nyní Muro Leccese; album Pizzica Dance Hall Party / Montanara (2016) (WMB 18-11-11)

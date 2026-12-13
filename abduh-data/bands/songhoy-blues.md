@@ -20,7 +20,7 @@ Pouštní bluesová kapela z Timbuktu v Mali, která vznikla v Bamaku poté, co 
 
 - Malijská kapela, vznikla v Bamaku po útěku z północi před islamisty z Ansar Dine; kytarista Garba Touré a zpěvák Aliou Touré z národa Songhoy; hrají důležitou roli v dokumentu They Will Have to Kill Us First (2015) (WMB 17-05-14)
 - Garba Touré: "I když nekouřím ani nepiju, miluji kytaru. Takže jsem musel odejít na jih." Přes strýce se dostali k projektu Africa Express (producent Marc-Antoine Moreau, kytarista Nick Zinner); živé album Live from Spotify NYC (2016, Transgressive Records) (WMB 17-05-14)
-- Čtyřčlenná malijská formace (dvě kytary, basa, bicí), vrchol 1. dne Babel Med 2015; připomíná Amadou & Mariam; debut Music in Exile produkoval Marc-Antoine Moreau (K'naan, Amadou & Mariam) (WMB 15-04-11)
+- Čtyřčlenná malijská formace (dvě kytary, basa, bicí), vrchol 1. dne Babel Med 2015; připomíná [[amadou-mariam|Amadou & Mariam]]; debut Music in Exile produkoval Marc-Antoine Moreau ([[k-naan|K'naan]], Amadou & Mariam) (WMB 15-04-11)
 - Mladá kapela ze severu Mali; vyhnáni islamisty do Bamaka, kde si jich všiml manažer Amadou & Mariam Marc-Antoine Moreau pro projekt Africa Express; spolupráce s Nickem Zinnerem (Yeah Yeah Yeahs), debut Music in Exile (2015, Transgressive Records) koprodukce Moreau a Zinner; P. Koláček je viděl živě (WMB 16-01-16)
 - Mladá malijská kapela z Timbuktu/severu Mali; po obsazení regionu džihádisty v roce 2012 (zákaz hudby) uprchli do Bamaka, kde je zaznamenal Damon Albarn a manažer Amadou & Mariam Marc-Antoine Moreau (Africa Express) (WMB 16-05-01)
 - Debut Music in Exile (2015, Transgressive Records), koprodukce Moreau a Nick Zinner (Yeah Yeah Yeahs); Guardian 4 hvězdy (WMB 16-05-01)

@@ -23,4 +23,4 @@ Velšská alternativní folková skupina, kterou v roce 2005 v Bethesdě založi
 - Nové album Tincian (2014) (WMB 14-07-05)
 - Velšská skupina, umělecké duo: vokalistka Lisa Jên a kytarista Martin Hoyland; debut 2009, na druhé album Tincian (2014) čekali 5 let (WMB 15-01-10)
 - Zádumčivé písně o hornících, silných ženách, liškách, opuštěných domech; píseň Plentyn (Dítě) je o "ukradených generacích" aboridžinských dětí odebíraných rodičům do konce 70. let - Lisa Jên potkala přímé oběti (WMB 15-01-10)
-- Velšská kapela vedená zpěvačkou Lisou Jên (klavír, texty); album Anian (2016, Real World Records), Guardian 3/5; v doprovodném spoken-word albu hostuje Peter Gabriel a Lou Bennett (WMB 17-01-22)
+- Velšská kapela vedená zpěvačkou Lisou Jên (klavír, texty); album Anian (2016, Real World Records), Guardian 3/5; v doprovodném spoken-word albu hostuje [[peter-gabriel|Peter Gabriel]] a Lou Bennett (WMB 17-01-22)

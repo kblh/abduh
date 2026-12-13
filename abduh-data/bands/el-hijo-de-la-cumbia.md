@@ -17,4 +17,4 @@ Argentinský projekt spojený s cumbií, který vydal alba Freestyle de Ritmos (
 
 - Emiliano Gómez z Argentiny, elektro-cumbia; album Freestyle de Ritmos (2008) (WMB 11-01-02)
 - Pseudonym argentinského DJe Emiliana Gómeze; album Freestyle de Ritmos (2008). (WMB 11-05-15)
-- Argentinský mladý talent cumbie s dvanáctiletou historií; album Freestyle de Ritmos (2008/2009, Soot Records) - hip-hop, reggae, dub, drum'n'bass; spolupracuje s La Dame Blanche (WMB 15-07-18)
+- Argentinský mladý talent cumbie s dvanáctiletou historií; album Freestyle de Ritmos (2008/2009, Soot Records) - hip-hop, reggae, dub, drum'n'bass; spolupracuje s [[la-dame-blanche|La Dame Blanche]] (WMB 15-07-18)

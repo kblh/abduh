@@ -26,6 +26,6 @@ Skupina pouličních hudebníků z Kinshasy v Demokratické republice Kongo, kte
 - Roger Landu – sirotek, ke kapele se přidal ve 12 letech, hraje na vlastnoručně vyrobený nástroj satongé (jedna struna na miniaturním luku s plechovkou) (WMB 12-09-30)
 - Druhé album Bouger le Monde! vydal 2012 Crammed Discs (WMB 13-01-13)
 - Skupina handicapovaných bezdomovců z ulic Kinshasy (objevili je francouzští filmaři u zoologické zahrady); druhé album Bouger le Monde! (2012) (WMB 15-03-28)
-- Vznikli před 15 lety v Kinshase, rozhádali se a rozpadli se kvůli náhlému úspěchu; zakladatelé Coco Ngambali a Theo Nzonza vytvořili Mbongwana Star (WMB 15-06-06)
+- Vznikli před 15 lety v Kinshase, rozhádali se a rozpadli se kvůli náhlému úspěchu; zakladatelé Coco Ngambali a Theo Nzonza vytvořili [[mbongwana-star|Mbongwana Star]] (WMB 15-06-06)
 - Kapela hendikepovaných pouličních hudebníků z Kinshasy (vozíčkáři); rozpadla se po dvou albech; druhé Bouger le Monde! (Crammed Discs, producent Vincent Kenis, nahráno ve studiu Renapec, nový bubeník Montana); koncertovala i v ČR; z ní vzešli zakladatelé Mbongwana Star (WMB 15-10-24)
 - Kapela objevená a řízená belgickým manažerem Michelem Winterem; album Bouger le Monde! (2012) (WMB 15-11-14)

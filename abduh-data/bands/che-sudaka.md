@@ -16,7 +16,7 @@ links:
 
 Čtyřčlenná kapela složená z Argentinců a Kolumbijců žijících v Barceloně. Sama sebe označuje jako punk reggae party a míchá reggae a ska s rytmy inspirovanými hip-hopem.
 
-- Barcelonská ska-reggae parta, za 10 let přes 1000 koncertů ve 23 zemích; spolupráce s Manu Chao a Amparanoia; album 10. (WMB 12-03-25)
+- Barcelonská ska-reggae parta, za 10 let přes 1000 koncertů ve 23 zemích; spolupráce s [[manu-chao|Manu Chao]] a [[amparanoia|Amparanoia]]; album 10. (WMB 12-03-25)
 - Španělská kapela; koncert 16.2.2014 Palác Akropolis; album 10 (2012) (WMB 14-02-08)
 - Argentinsko-kolumbijská kapela žijící ve Španělsku (Barcelona), členové ilegální imigranti; píseň Inmigrant soul; album 10 (2012) (WMB 14-04-19)
 - Energická parta muzikantů z Kolumbie a Argentiny sídlící v Barceloně; 25. 1. 2015 Lucerna Music Bar Praha (WMB 15-01-24)

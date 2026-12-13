@@ -20,7 +20,7 @@ Khaled Hadj Ibrahim (nar. 1960 v Oranu) je alžírský zpěvák raï, který za�
 
 - Král raie, v arabském světě slavnější než Beatles; album Ya-Rayi (2004) (WMB 07-07-07)
 - Celým jménem Khaled Hadj Brahim, dříve Cheb Khaled; nejslavnější alžírský zpěvák; píseň použil Luc Besson ve filmu Pátý element (N'ssi N'ssi) (WMB 07-08-19)
-- Král raie; 1998 společný koncert Khaleda, Faudela a Rachida Tahy (album 1,2,3 Soleils) otevřel raii cestu do světa; z Alžírska emigroval do Francie 1986; dříve Cheba Khaled; Ya-Rayi (WMB 07-12-02)
+- Král raie; 1998 společný koncert Khaleda, [[faudel|Faudela]] a [[rachid-taha|Rachida Tahy]] (album 1,2,3 Soleils) otevřel raii cestu do světa; z Alžírska emigroval do Francie 1986; dříve Cheba Khaled; Ya-Rayi (WMB 07-12-02)
 - V Alžírsku považují konzervativci rai za kacířskou zábavu; fundamentalisté nechali zavraždit zpěváky Cheba Hasniho a Cheba Azize; 1967 vláda zakázala alkohol i rai (cheikhové vs. chebové) (WMB 07-12-02)
 - Král alžírského rai; album Liberté (2009) po pěti letech od Ya-Rayi: vrací se k akordeonu a starému syntezátoru Kawai 900, producent Martin Meissonnier (producent jeho prvního alba Kutché); Jiří Moravčík: nejlepší album jeho života, zbavil se handlů s popmusic. Z Alžírska odešel 1986 před hrozbou fundamentalistů; o osm let později byli zavražděni Cheb Hasni a Cheb Aziz. (WMB 09-07-12, 09-08-02, 09-03-22)
 - Král alžírského stylu rai; hity Aicha, Didi (album Sahra), album Ya-Rayi (2004) (WMB 10-01-01, 10-01-03)

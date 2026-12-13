@@ -23,4 +23,4 @@ Watcha Clan je francouzská kapela z Marseille, která spojuje reggae, dub, elek
 
 - Francouzsko-alžírská formace; album Diaspora Hi-Fi (A Mediterranean Caravan). (WMB 09-11-15)
 - Marseillská formace (severoafrické, španělské, francouzské, arabské, židovské vlivy + elektronika); album Radio Babel; Akropolis 1. 4. 2011 (WMB 11-03-27)
-- Marseille; arabská a židovská kultura; začínali jako předskokani Asian Dub Foundation a Transglobal Underground; album Radio Babel; Diaspora Remixed (2009) s remixem Transglobal Underground a Dunkelbunt. (WMB 11-12-25, WMB 12-01-01)
+- Marseille; arabská a židovská kultura; začínali jako předskokani Asian Dub Foundation a [[transglobal-underground|Transglobal Underground]]; album Radio Babel; Diaspora Remixed (2009) s remixem Transglobal Underground a [[dunkelbunt|Dunkelbunt]]. (WMB 11-12-25, WMB 12-01-01)

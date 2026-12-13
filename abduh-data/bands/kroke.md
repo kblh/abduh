@@ -18,4 +18,4 @@ Polský instrumentální soubor world music, jehož jméno je jidiš název Krak
 
 - Klezmer trio z Krakova (1992); s houslistou Nigelem Kennedym album East Meets East (2003); Eden (1997); skladba ve filmu Davida Lynche Inland Empire (WMB 07-10-07)
 - Známá polská klezmerová skupina; 10. 5. 2011 koncert ve Španělské synagoze v Praze jako předzvěst Respect Festivalu. (WMB 11-05-08)
-- Polská skupina z Krakova (od 1992; Jerzy Bawoł akordeon, Tomasz Kukurba viola, Tomasz Lato kontrabas), klezmer-artrock; spolupráce s Natachou Atlas, Peterem Gabrielem, Nigelem Kennedym; společný projekt s Annou Marií Jopek (WMB 16-07-10)
+- Polská skupina z Krakova (od 1992; Jerzy Bawoł akordeon, Tomasz Kukurba viola, Tomasz Lato kontrabas), klezmer-artrock; spolupráce s [[natacha-atlas|Natachou Atlas]], [[peter-gabriel|Peterem Gabrielem]], Nigelem Kennedym; společný projekt s Annou Marií Jopek (WMB 16-07-10)

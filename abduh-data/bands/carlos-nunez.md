@@ -22,4 +22,4 @@ Carlos Núñez (nar. 1971 ve Vigu) je galicijský multiinstrumentalista, který 
 - Galicijský hráč na dudy gaita, údajně nejrychlejší; album Os Amores Libres (2000) (WMB 12-08-19)
 - Galicijský virtuóz na gaitu; album Brotherhood of Stars (1997) (WMB 13-12-22)
 - Galicijský virtuos na dudy gaita, nar. 1971 ve Vigu; hraje od 8 let; absolvent madridské konzervatoře (zobcová flétna); "7. člen" The Chieftains (album Santiago); spolupráce s Ry Cooderem, Sinéad O'Connor, Sharon Shannon, Altan (WMB 16-09-25)
-- Album A Irmandade das Estrelas / Brotherhood of Stars (1996, BMG) se prodalo 100 000 kusů; Os Amores Libres (1999) s producentem Hectorem Zazou; hudba k filmu Gedo Senki (2006); přezdívka "Hendrix of the bagpipes" (WMB 16-09-25)
+- Album A Irmandade das Estrelas / Brotherhood of Stars (1996, BMG) se prodalo 100 000 kusů; Os Amores Libres (1999) s producentem [[hector-zazou|Hectorem Zazou]]; hudba k filmu Gedo Senki (2006); přezdívka "Hendrix of the bagpipes" (WMB 16-09-25)

@@ -21,4 +21,4 @@ Mor Karbasi je izraelská zpěvačka a skladatelka narozená 1986 v Jeruzalémě
 
 - Sefardská zpěvačka, nar. 1986 v Jeruzalémě, matka marockého původu, otec Peršan; album The Beauty And The Sea (WMB 13-02-24)
 - Izraelská zpěvačka, sefardské písně v ladinu s blízkovýchodní ornamentací; album La Tsadika; naživo moderátora přesvědčila (WMB 14-04-05)
-- Zpěvačka proslulá ladinem, hostuje na albu Blues from Elsewhere Koby Israelite (hebrejsky, "židovské blues") (WMB 15-06-20)
+- Zpěvačka proslulá ladinem, hostuje na albu Blues from Elsewhere [[koby-israelite|Koby Israelite]] (hebrejsky, "židovské blues") (WMB 15-06-20)

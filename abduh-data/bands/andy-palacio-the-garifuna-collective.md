@@ -23,7 +23,7 @@ Belizský hudebník a aktivista za garifunskou kulturu Andy Palacio (1960–2008
 - Garifuna z Belize, nedávno zesnulý; hvězda tanečního stylu punta rock (Honduras, Belize od 70. let), album Keimoun (Beat On) (WMB 10-02-28)
 - S producentem Ivanem Duranem znovuobjevil garifunskou parandu na albu Watina (5 let práce, velmi oceňované) s The Garifuna Collective (WMB 10-02-28)
 - Wátina (2007), Womex cena, brzy poté předčasně zemřel (WMB 11-03-06)
-- Belizská velká postava; deska Wátina (2007) oživila paranda; Amazon ji označil za nejlepší world music album všech dob (před Buena Vista Social Club, Bob Marley, Fela Kuti) (WMB 13-08-04)
+- Belizská velká postava; deska Wátina (2007) oživila paranda; Amazon ji označil za nejlepší world music album všech dob (před [[buena-vista-social-club|Buena Vista Social Club]], [[bob-marley|Bob Marley]], [[fela-kuti|Fela Kuti]]) (WMB 13-08-04)
 - Belizský hudebník, pionýr punta rocku (Keimoun, 1995, Stonetree), později obnovil garifunskou hudbu paranda; jediná přelomová deska Watina (2007, Cumbancha) s The Garifuna Collective; zemřel krátce po vydání; Garifunové – potomci černých otroků v Hondurasu, Nikaragui, Belize (WMB 16-03-12)
 - Belize, zachránil kulturní dědictví Garifunů; cena UNESCO 2007; s The Garifuna Collective, Cumbancha. (WMB 17-06-25)
 

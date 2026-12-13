@@ -23,7 +23,7 @@ Slepý malijský manželský pár, který se potkal v bamacké škole pro nevido
 
 - Malijský slepecký pár; 9. studiové album La confusion (2017, Because Music) - moderátor ho hodnotí jako nepříliš zdařilý pokus o syntézu s moderními žánry (WMB 17-10-22)
 - Malijský slepecký pár, potkali se v Institutu pro nevidomé; manželé od 1980; první úspěchy 1985 (turné Burkina Faso), od 1986 v Côte d'Ivoire; průlom s CD Sou ni tilé (natočeno v Paříži, hit ve Francii) (WMB 07-08-05)
-- Slepý hudební i partnerský pár z Mali; album Welcome to Mali (2008; Magosa, Africa s hostem Emmanuelem Jalem). (WMB 09-09-13)
+- Slepý hudební i partnerský pár z Mali; album Welcome to Mali (2008; Magosa, Africa s hostem [[emmanuel-jal|Emmanuelem Jalem]]). (WMB 09-09-13)
 - Nevidomý pár z Mali žijící ve Francii; album Welcome to Mali (2008), hostuje fanoušek Manu Chao (WMB 10-04-04)
 - Potkali se v Institutu pro nevidomé v Mali; alba Welcome to Mali (2008), Je pense à toi (WMB 10-10-24)
 - Nevidomý malijský pár; Dimanche à Bamako (2005) produkoval Manu Chao; jejich syn Sam založil hip-hopový projekt Smod. (WMB 12-01-08)

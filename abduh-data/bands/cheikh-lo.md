@@ -20,5 +20,5 @@ Cheikh Lô (nar. 1955) je senegalský zpěvák a hudebník, který se narodil v 
 - Senegalský hudebník; 16. 8. 2011 v pražské Akropoli; album Jamm; Petr Dorůžka: "první skutečně panafrický umělec, který permanentně uniká všem hudebním škatulkám". (WMB 11-08-14)
 - Senegalský zpěvák a multiinstrumentalista, mouridismus (jméno po Cheikh Ahmadu Bamba); album Lamp Fall (2000) (WMB 13-07-21)
 - Senegalský mouridita a člen bratrstva Baye Fall; album Lamp Fall (2000) (WMB 15-01-24)
-- Senegalský zpěvák, stoupenec Baye Fall (súfismus), výrazný vzhled; album Jamm (2010, World Circuit; "mír" ve wolof), hosté Pee Wee Ellis, Tony Allen, Omar Puente (WMB 15-10-31)
-- Senegalský kytarista a zpěvák, člen súfijského bratrstva Baye Fall (dredy nemají s rastafariánstvím nic společného), narozen v Burkina Faso; album Balbalou (2015, Chapter Two) s Oumou Sangaré a Ibrahimem Maaloufem (WMB 18-07-15)
+- Senegalský zpěvák, stoupenec Baye Fall (súfismus), výrazný vzhled; album Jamm (2010, World Circuit; "mír" ve wolof), hosté Pee Wee Ellis, [[tony-allen|Tony Allen]], Omar Puente (WMB 15-10-31)
+- Senegalský kytarista a zpěvák, člen súfijského bratrstva Baye Fall (dredy nemají s rastafariánstvím nic společného), narozen v Burkina Faso; album Balbalou (2015, Chapter Two) s Oumou Sangaré a [[ibrahim-maalouf|Ibrahimem Maaloufem]] (WMB 18-07-15)

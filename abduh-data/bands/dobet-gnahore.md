@@ -16,7 +16,7 @@ links:
 
 Zpěvačka z Pobřeží slonoviny, dcera perkusisty Boniho Gnahoré, která kvůli občanské válce odešla v roce 1999 do Francie. Vystupuje se skupinou Na Afriki, debutové album Ano Neko vydala roku 2004. V roce 2010 získala na udílení Grammy společně s India.Arie cenu za nejlepší urban/alternativní počin.
 
-- Zpěvačka z Pobřeží slonoviny, nástupkyně Miriam Makeby či Angélique Kidjo; druhé album Na Afriki (2007). (WMB 09-07-06)
+- Zpěvačka z Pobřeží slonoviny, nástupkyně [[miriam-makeba|Miriam Makeby]] či Angélique Kidjo; druhé album Na Afriki (2007). (WMB 09-07-06)
 - Zpěvačka, tanečnice a perkusistka z Pobřeží slonoviny, kvůli válce 1999 odešla do Marseille; 3. album Djekpa La You (2010) (WMB 10-09-12)
 - Na Womexu 2010 těhotná, nechala se zastoupit tanečnicí, standing ovation; album Na Afriki (WMB 10-11-21)
 - Žije v Belgii; album Djekpa La You u labelu Contre Jour (WMB 11-01-09)
