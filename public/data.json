@@ -5775,7 +5775,7 @@
       ],
       "added": "2026-12-08",
       "body": "Americká zpěvačka, skladatelka a modelka (1944–2022), druhá manželka Milese Davise. Na počátku 70. let nahrála syrová, rytmicky nabitá funková alba, proslulá otevřeně sexuálními texty a provokativními vystoupeními. Za svého života zůstala spíš kultovní postavou, dnes ji uznávají jako předchůdkyni mnoha pozdějších umělkyň.\n",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "bevinda",
@@ -8958,7 +8958,7 @@
       ],
       "modified": "2026-12-08",
       "body": "Palestinsko-libanonští bratři Farid (nar. 1975) a Rami (nar. 1976) Chehadeovi pocházejí ze Starého Města v Jeruzalémě. Hudbě se věnují od mládí a ovládají arabské formy jako zadžal, ghazal nebo taksím. Rami je zpěvák a oba hrají na řadu nástrojů, mimo jiné na úd, buzuk, kánún, kamandža a nej. Profesionální kariéru jim nastartoval producent Michel Elefteriades; debutové album A Bridge Over the Mediterranean (2004, Warner Music) jim vyneslo dvě nominace na cenu BBC Radio 3 za světovou hudbu.\n\n- Palestinští bratři Farid a Rami Chehade z Jeruzaléma; album A Bridge Over The Mediterranean (2005), nominace na BBC Radio 3 Awards ve dvou kategoriích (WMB 10-09-05)\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "cheick-tidiane-seck",
@@ -10235,7 +10235,7 @@
       "image_source": "https://www.deezer.com/artist/406086",
       "modified": "2026-12-13",
       "body": "Daara J je senegalská hiphopová skupina z Dakaru, založená začátkem 90. let. Rap v wolofštině, francouzštině i angličtině spojuje s africkými rytmy a sociálními texty. Z členů se později proslavil [[faada-freddy|Faada Freddy]].\n\n- Senegalský raper; album Boomerang (2003; Le Cycle feat. Rokia Traoré). (WMB 09-11-01)\n- Legendární senegalské hip-hopové trio; album Boomerang (2003) (WMB 13-07-21)\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "daau",
@@ -11657,6 +11657,14 @@
       "countries": [
         "usa"
       ],
+      "styles": [
+        "electronic"
+      ],
+      "members": [
+        "Evan Fraser",
+        "David Satori",
+        "Mark Reveley"
+      ],
       "location": [
         39.5,
         -99.06
@@ -11667,9 +11675,15 @@
         {
           "type": "wikipedia",
           "url": "https://en.wikipedia.org/wiki/Dirtwire"
+        },
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/0hc2qwaU2xy7LUd0FRjcHK"
         }
       ],
-      "body": "Americká kapela z oblasti San Francisco Bay Area, kterou tvoří Evan Fraser, David Satori a Mark Reveley. Hrají na neobvyklé nástroje z celého světa a spojují je s elektronikou do experimentální „swamptroniky“. Začínali jako duo Evana a Davida, Mark se přidal v roce 2016; všichni se potkali na California Institute of the Arts.\n\n- Americké duo David Satori a Evan Fraser, mnoho akustických nástrojů (kamale n'goni, berimbau) + elektronika; debut Dirtwire ke stažení na Bandcampu za dobrovolnou částku; objev od posluchače Martina Pobudy (WMB 12-12-09)\n"
+      "modified": "2026-12-14",
+      "body": "Americká kapela z oblasti San Francisco Bay Area, kterou tvoří Evan Fraser, David Satori a Mark Reveley. Hrají na neobvyklé nástroje z celého světa a spojují je s elektronikou do experimentální „swamptroniky“. Začínali jako duo Evana a Davida, Mark se přidal v roce 2016; všichni se potkali na California Institute of the Arts.\n\n- Americké duo David Satori a Evan Fraser, mnoho akustických nástrojů (kamale n'goni, berimbau) + elektronika; debut Dirtwire ke stažení na Bandcampu za dobrovolnou částku; objev od posluchače Martina Pobudy (WMB 12-12-09)\n",
+      "rank": 0
     },
     {
       "id": "dirty-honkers",
@@ -14632,7 +14646,7 @@
       ],
       "added": "2026-12-13",
       "body": "Senegalský zpěvák a písničkář, vlastním jménem Souleymane Faye, původně člen hiphopové skupiny [[daara-j|Daara J]]. Na sólové dráze spojuje gospel, soul a pop a místo klasických nástrojů staví na vokálech, vícehlasech a perkusích těla – tleskání, dupání a bubnování na hrudník. Debutové album Gospel Journey vyšlo v roce 2015, následovalo Golden Cages (2023).\n",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "faela",
@@ -17846,8 +17860,7 @@
         }
       ],
       "added": "2026-12-06",
-      "body": "Norské jazzové trio, které debutovalo na festivalu MaiJazz ve Stavangeru v roce 2017. V roce 2018 vydalo debutové album Run Boy, Run.\n",
-      "rank": 11
+      "body": "Norské jazzové trio, které debutovalo na festivalu MaiJazz ve Stavangeru v roce 2017. V roce 2018 vydalo debutové album Run Boy, Run.\n"
     },
     {
       "id": "guru-martins",
@@ -23871,7 +23884,7 @@
       ],
       "added": "2026-12-13",
       "body": "Rapové trio z Belfastu, které rapuje převážně v irštině. Mo Chara a Móglaí Bap rapují a DJ Próvaí stojí za gramofony. Texty jsou provokativní a politické a skupina se opírá o irskou identitu a jazyk.\n",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "kobo-town",
@@ -27576,7 +27589,7 @@
       ],
       "added": "2026-12-09",
       "body": "Francouzská transdisciplinární umělkyně a samouk, která hudbu vnímá nezávisle na slovech. Působí i v projektu Bande organisée a v punkové kapele Forsissies. Debutové album Le Châ (2026, Pan European Recording) spojuje psychedelické zvuky, středověké barvy, digitální textury a dronové plochy, s hosty jako varhaník Jean Rondeau.\n",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "luxus",
@@ -30808,7 +30821,7 @@
       ],
       "added": "2026-12-13",
       "body": "Zpěvačka, kytaristka a písničkářka haitského původu, narozená v Kanadě a vyrůstající ve Francii. Zpívá francouzsky, anglicky i haitskou kreolštinou a spojuje folk a písničkářství s haitskými kořeny. Album Radyo siwèl (2018) je nazpívané převážně kreolsky a vrací se k haitské hudební tradici.\n",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "mercan-dede",
@@ -34670,7 +34683,7 @@
       ],
       "added": "2026-12-13",
       "body": "Burkinský hudebník z griotské rodiny (v jeho rodném dialektu „anou“ znamená griot), který vychází z bwabského a fulbského dědictví. Hraje na fulbskou rákosovou flétnu, podpažní bubínek tamani a djéli n'goni a k tomu zpívá a recituje. Tradiční nástroje propojuje s efektovými pedály a elektronikou a hledá spojení mezi předky předanou tradicí a současným zvukem.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "oudaden",
@@ -36541,7 +36554,7 @@
       ],
       "added": "2026-12-13",
       "body": "Irská zpěvačka a multiinstrumentalistka z Dublinu, členka folkové skupiny Lankum. Hraje na akordeon, harmonium a concertinu a specializuje se na tradiční irské písně, které podává syrově a temně. Album No Human Tongue Can Tell (2026) je její sólová nahrávka.\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "radio-babel-marseille",
@@ -40992,7 +41005,7 @@
       ],
       "added": "2026-12-14",
       "body": "Britské duo z Nottinghamu. Andrew Fearn tvoří strohé, basově těžké smyčky a Jason Williamson k nim chrlí zlostné, mluvené texty o chudobě, třídních rozdílech a každodenní beznaději v postindustriální Anglii. Syrový zvuk stojí někde mezi punkem, post-punkem a hip-hopem.\n",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "sleeping-camels",
@@ -43670,7 +43683,7 @@
       ],
       "modified": "2026-12-08",
       "body": "The Funk Ark je osmičlenná formace z Washingtonu D.C., kterou v roce 2007 založil klávesista Will Rast, známý i z [[antibalas|Antibalas]] a Thievery Corporation. Vychází z lásky k big bandovému funku a afrobeatu. Vydala alba From the Rooftops a Man Is a Monster.\n\n- 8členný americký band; album From the Rooftops (2011) (WMB 15-04-04)\n",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "the-funkees",
@@ -49123,8 +49136,7 @@
         }
       ],
       "added": "2026-12-08",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "betty-davis-they-say-i-m-different",
@@ -49307,6 +49319,25 @@
       "body": ""
     },
     {
+      "id": "dirtwire-dirtwire",
+      "name": "DIRTWIRE",
+      "bands": [
+        "dirtwire"
+      ],
+      "year": 2013,
+      "image": "img/cds/dirtwire-dirtwire.avif",
+      "image_source": "https://open.spotify.com/album/1fsBAW71ogP6aFLsMeEQp3",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/1fsBAW71ogP6aFLsMeEQp3"
+        }
+      ],
+      "added": "2026-12-14",
+      "body": "",
+      "rank": 0
+    },
+    {
       "id": "dominique-fils-aime-my-world-is-the-sun",
       "name": "My World Is The Sun",
       "bands": [
@@ -49474,7 +49505,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "faada-freddy-gospel-journey",
@@ -49493,7 +49524,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "floex-pocustone",
@@ -50088,7 +50119,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "kneecap-fine-art",
@@ -50107,7 +50138,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "kovacs-child-of-sin",
@@ -50307,7 +50338,7 @@
       ],
       "added": "2026-12-09",
       "body": "",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "marina-herlop-dja-dja",
@@ -50442,7 +50473,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "milkweed-remscela",
@@ -50687,7 +50718,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "pluhm-sull-assenza",
@@ -50725,7 +50756,7 @@
       ],
       "added": "2026-12-13",
       "body": "",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "rev-gary-davis-harlem-street-singer",
@@ -51155,7 +51186,7 @@
       ],
       "added": "2026-12-09",
       "body": "",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "sisa-feher-bardo",
@@ -51210,7 +51241,7 @@
       ],
       "added": "2026-12-14",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "sleaford-mods-the-demise-of-planet-x",
@@ -51229,7 +51260,7 @@
       ],
       "added": "2026-12-14",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "son-lux-tomorrows-i",
