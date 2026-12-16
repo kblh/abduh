@@ -53957,7 +53957,7 @@
       "added": "2026-11-14",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "cuatro",
@@ -54006,7 +54006,7 @@
       "added": "2026-11-17",
       "modified": "2026-12-16",
       "body": "Velký oboustranný válcový buben. Levá ruka velkou zahnutou paličkou vyťukává základní rytmus, pravá lehkou paličkou jemné ozdoby. Klíčový nástroj původní pandžábské bhangry. Foto dholu a dholaku: TFF 97, s. 55.\n",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "dholak",
@@ -54033,16 +54033,15 @@
       "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DrYBixso-wXDgKAX_amPpdQCuY8SY01-y8t7HozO3mWKmOAVqS0xMCA&s=10",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "fle",
       "name": "fle",
-      "image": "img/instruments/fle.avif",
-      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Chřestidla (křestidla) s mušličkami.\n"
+      "body": "Chřestidla (křestidla) s mušličkami.\n",
+      "rank": 0
     },
     {
       "id": "flute",
@@ -54060,7 +54059,7 @@
       "added": "2026-11-17",
       "modified": "2026-12-16",
       "body": "Bulharský smyčcový nástroj příbuzný kemenči.\n",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "gimbri",
@@ -54070,7 +54069,7 @@
       "added": "2026-11-17",
       "modified": "2026-12-16",
       "body": "Loutna s hruškovitou ozvučnou skříní, basový model. Ten, na který hraje El Hussaine Kili, je hranatý. Rozšířený severoafrický nástroj subsaharského původu: kulatý hmatník bez pražců, dvě nebo tři struny a tělo s blánou z kůže jako buben. Říká se mu také sintir.\n",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "guitar",
@@ -54152,7 +54151,7 @@
       "added": "2026-11-14",
       "modified": "2026-12-16",
       "body": "„Harfa mládeže“: menší, o kvartu výše laděná verze donso ngoni se 6 strunami, z tykve. Na lovecký nástroj směli hrát jen vybraní lovci; mladík Alata Brulaye vyrobil kolem 70. let v kraji Wassoulou jeho kopii pro širokou veřejnost, což byla podobná revoluce jako vznik rock and rollu. Dává hudbě z Wassoulou (jižní Mali) výrazné, funkové basové linky, které určují rytmus i harmonii. Viz CD Kamale Ngoni – Kelea (Indigo LBLC 2517, 1995).\n",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "kariyang",
@@ -54176,7 +54175,7 @@
       "added": "2026-11-17",
       "modified": "2026-12-16",
       "body": "Původně perský smyčcový nástroj se třemi strunami, rozšířený v Turecku a arabských zemích. Kemen je turecké označení pro evropské housle. Příbuzné nástroje jsou lira (řecké ostrovy a pevnina) a gadulka (Bulharsko). Viz též rabab.\n",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "keyboard",
@@ -54201,7 +54200,7 @@
       "added": "2026-11-14",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "kondi",
@@ -54242,7 +54241,7 @@
       "added": "2026-11-14",
       "modified": "2026-12-16",
       "body": "Strunná loutna o 5 strunách, vzhledem podobná sintiru, který má strun 3.\n",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "organ",
@@ -54281,7 +54280,7 @@
       "added": "2026-11-14",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "qraqeb",
@@ -54306,7 +54305,7 @@
       "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjVCduZQBUhvZ8b2x8euKjSbNpgwE2rVdxaE-s6iGVwUleRzAdONl2y85U&s=10",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "saz",
@@ -54324,8 +54323,7 @@
       "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHrFKkeutXns4Y7c3jbG4HYYVEYuz8b5XVVRne8QnJVBvDeJrnoOxzoW68&s=10",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Hranatá velká drnkací loutna, příbuzná ngoni, na kterou hrají gnawové hlavně v Maroku. Má jedinou tlustou strunu, tělo jako buben a snímatelný rezonátor, který přidává bzučivý zvuk hlubokým, rezonujícím tónům. Viz též gimbri.\n",
-      "rank": 11
+      "body": "Hranatá velká drnkací loutna, příbuzná ngoni, na kterou hrají gnawové hlavně v Maroku. Má jedinou tlustou strunu, tělo jako buben a snímatelný rezonátor, který přidává bzučivý zvuk hlubokým, rezonujícím tónům. Viz též gimbri.\n"
     },
     {
       "id": "sitar",
