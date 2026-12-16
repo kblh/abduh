@@ -53839,8 +53839,7 @@
       "image": "img/instruments/accordion.avif",
       "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc_jLSOUAGY08Pqon4qJ1NCcM0Lu_cT1B7ivh09GvTtw&s=10",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 0
+      "body": ""
     },
     {
       "id": "ardin",
@@ -53849,8 +53848,7 @@
       "image_source": "https://organology.net/wp-content/uploads/2025/02/Ardin-musical-instrument-img.jpg",
       "added": "2026-11-14",
       "modified": "2026-11-17",
-      "body": "Loutna z Mauretánie se 14 strunami. Ozvučná skříň je z tykve potažené telecí kůží.\n",
-      "rank": 7
+      "body": "Loutna z Mauretánie se 14 strunami. Ozvučná skříň je z tykve potažené telecí kůží.\n"
     },
     {
       "id": "baglamas",
@@ -53859,8 +53857,7 @@
       "image_source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_62/622424/21035481_800.jpg",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Řecký nástroj s pražci, malý, spíš jako ukulele. Má rytmickou roli, jako hi-hat. Viz saz.\n",
-      "rank": 1
+      "body": "Řecký nástroj s pražci, malý, spíš jako ukulele. Má rytmickou roli, jako hi-hat. Viz saz.\n"
     },
     {
       "id": "balaba",
@@ -53874,8 +53871,7 @@
       "image": "img/instruments/balafon.avif",
       "image_source": "https://www.afroton.de/media/image/8b/44/23/Afroton_Balafon_12_Toene_Ghana_ca_L_75cm_B_45cm_H_40cm_ABF609.jpg",
       "modified": "2026-11-17",
-      "body": "",
-      "rank": 8
+      "body": ""
     },
     {
       "id": "banjo",
@@ -53884,13 +53880,16 @@
       "image": "img/instruments/banjo.avif",
       "image_source": "https://r2.gear4music.com/media/51/518411/600/preview.jpg",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 2
+      "body": ""
     },
     {
       "id": "bass",
       "name": "bass",
-      "body": ""
+      "image": "img/instruments/bass.avif",
+      "image_source": "https://static1.squarespace.com/static/60808497d3ad1e29c346fe97/61e0b6349cbeac55ef9f6d9f/66bf895ca8e9c60ef0bfd325/1736810380667/contrabass-shutterstock_1653608242-min.jpg?format=1500w",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 0
     },
     {
       "id": "biram",
@@ -53899,8 +53898,7 @@
       "image_source": "https://kora-music.com/pics/Niger,N'Guigmi,Toubou,Malam%20Maman%20Barka,Biram.jpg",
       "added": "2026-11-14",
       "modified": "2026-11-17",
-      "body": "",
-      "rank": 9
+      "body": ""
     },
     {
       "id": "bolon",
@@ -53908,14 +53906,17 @@
       "image": "img/instruments/bolon.avif",
       "image_source": "https://wmic.net/wp-content/uploads/2021/02/Bass-Bolonah450.jpg",
       "added": "2026-11-17",
-      "body": "Basová harfa se 3 až 4 strunami. Hraje na ni Sali Sidibe. Není zas tak velká, měl ji například Momo Wandel v Angoulême.\n",
-      "rank": 10
+      "body": "Basová harfa se 3 až 4 strunami. Hraje na ni Sali Sidibe. Není zas tak velká, měl ji například Momo Wandel v Angoulême.\n"
     },
     {
       "id": "bouzouki",
       "name": "bouzouki",
+      "image": "img/instruments/bouzouki.avif",
+      "image_source": "https://organology.net/wp-content/uploads/2025/02/Bouzouki-Greece-img.jpg",
       "added": "2026-11-17",
-      "body": "Řecký nástroj s pražci, specifický typ sazu nebo tanbury. Dříve měl tři páry strun, dnes čtyři. Podle Kariho Reimana (Värttinä) se do Švédska nedostal z Řecka, ale z Irska, kde silně zdomácněl. Pro lidovou hudbu se hodí lépe než kytara: dají se na něj zahrát hlubší tóny, zní „etničtěji“ a umožňuje střídat melodii a doprovod (totéž uvádějí liner notes Musica Svecia). Viz též cittern.\n"
+      "modified": "2026-12-16",
+      "body": "Řecký nástroj s pražci, specifický typ sazu nebo tanbury. Dříve měl tři páry strun, dnes čtyři. Podle Kariho Reimana (Värttinä) se do Švédska nedostal z Řecka, ale z Irska, kde silně zdomácněl. Pro lidovou hudbu se hodí lépe než kytara: dají se na něj zahrát hlubší tóny, zní „etničtěji“ a umožňuje střídat melodii a doprovod (totéž uvádějí liner notes Musica Svecia). Viz též cittern.\n",
+      "rank": 1
     },
     {
       "id": "cajon",
@@ -53923,24 +53924,35 @@
       "image": "img/instruments/cajon.avif",
       "image_source": "https://r2.gear4music.com/media/59/597075/600/preview.jpg",
       "added": "2026-11-17",
-      "body": "Dřevěná bedna, na které hráč sedí a bije do přední desky (tapa); je tenčí než zbytek a tvoří hrací plochu, zadní strana má otvor pro projekci zvuku. Bývá vysoká asi 50 cm a hluboká i široká asi 30 cm. Při horním okraji zní ostře a vysoko, uprostřed basově. Typy se liší strunami, rolničkami nebo strunami od malého bubnu uvnitř za přední deskou, které dávají zvuk podobný malému bubnu (na Kubě se často vynechávají pro čistší zvuk).\n\nCajon je symbolickým nástrojem černošské komunity v Peru a jako mnohé jihoamerické perkuse nahradil africké bubny, které byly otrokům zakázány. Podle tradice byly prvními cajony bedny sběračů ovoce a v přístavech Callao, Pisco, Trujillo a Ica také bedny od piva. Na Kubě existuje v některých stylech rumby, kde se prý hrálo na bedny od ryb. Slyšet je na nahrávkách Susany Baca a prakticky na všech afroperuánských deskách (viz kompilaci The Soul of Black Peru, kterou produkoval David Byrne). Slavní hráči: Julio „Chocolate“ Algendones, Juan „Cotito“ Medrano, Eusebio „Pititi“ Sirio a Caitro Soto.\n\nDo flamenka cajon přivedl v 70. letech Paco de Lucía: Caitro Soto mu ho podle jedné verze představil na turné v Jižní Americe koncem 70. let. Paco dal dva nástroje brazilskému perkusionistovi Rubemu Dantasovi a sevillskému tanečníkovi Manuelu Solerovi, flamenco ho okamžitě přijalo a dnes ho používají téměř všichni mladí flamenkáři jako tradiční nástroj. Susana Baca potvrdila, že se to stalo na večírku, který pro Paca pořádala v Limě. Cajon se hodí do téměř jakéhokoli akustického prostředí, zesílený i k elektronické hudbě, třeba drum'n'bassu, a váží jen asi dvě kila.\n",
-      "rank": 11
+      "body": "Dřevěná bedna, na které hráč sedí a bije do přední desky (tapa); je tenčí než zbytek a tvoří hrací plochu, zadní strana má otvor pro projekci zvuku. Bývá vysoká asi 50 cm a hluboká i široká asi 30 cm. Při horním okraji zní ostře a vysoko, uprostřed basově. Typy se liší strunami, rolničkami nebo strunami od malého bubnu uvnitř za přední deskou, které dávají zvuk podobný malému bubnu (na Kubě se často vynechávají pro čistší zvuk).\n\nCajon je symbolickým nástrojem černošské komunity v Peru a jako mnohé jihoamerické perkuse nahradil africké bubny, které byly otrokům zakázány. Podle tradice byly prvními cajony bedny sběračů ovoce a v přístavech Callao, Pisco, Trujillo a Ica také bedny od piva. Na Kubě existuje v některých stylech rumby, kde se prý hrálo na bedny od ryb. Slyšet je na nahrávkách Susany Baca a prakticky na všech afroperuánských deskách (viz kompilaci The Soul of Black Peru, kterou produkoval David Byrne). Slavní hráči: Julio „Chocolate“ Algendones, Juan „Cotito“ Medrano, Eusebio „Pititi“ Sirio a Caitro Soto.\n\nDo flamenka cajon přivedl v 70. letech Paco de Lucía: Caitro Soto mu ho podle jedné verze představil na turné v Jižní Americe koncem 70. let. Paco dal dva nástroje brazilskému perkusionistovi Rubemu Dantasovi a sevillskému tanečníkovi Manuelu Solerovi, flamenco ho okamžitě přijalo a dnes ho používají téměř všichni mladí flamenkáři jako tradiční nástroj. Susana Baca potvrdila, že se to stalo na večírku, který pro Paca pořádala v Limě. Cajon se hodí do téměř jakéhokoli akustického prostředí, zesílený i k elektronické hudbě, třeba drum'n'bassu, a váží jen asi dvě kila.\n"
     },
     {
       "id": "cello",
       "name": "cello",
-      "body": ""
+      "image": "img/instruments/cello.avif",
+      "image_source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_36/369599/10144762_800.jpg",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 2
     },
     {
       "id": "cittern",
       "name": "cittern",
+      "image": "img/instruments/cittern.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
-      "body": "Menší než mandola, struny v párech, hraje se trsátkem. Viz též bouzouki.\n"
+      "modified": "2026-12-16",
+      "body": "Menší než mandola, struny v párech, hraje se trsátkem. Viz též bouzouki.\n",
+      "rank": 3
     },
     {
       "id": "clarinet",
       "name": "clarinet",
-      "body": ""
+      "image": "img/instruments/clarinet.avif",
+      "image_source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_10/100448/14523119_800.jpg",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 4
     },
     {
       "id": "congos",
@@ -53975,8 +53987,12 @@
     {
       "id": "defi",
       "name": "defi",
+      "image": "img/instruments/defi.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
-      "body": "Řecký buben (viz To Meraki). Viz daf.\n"
+      "modified": "2026-12-16",
+      "body": "Řecký buben (viz To Meraki). Viz daf.\n",
+      "rank": 5
     },
     {
       "id": "delhi",
@@ -53993,8 +54009,12 @@
     {
       "id": "dholak",
       "name": "dholak",
+      "image": "img/instruments/dholak.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
-      "body": "Oboustranný buben oblíbený v severní a střední Indii. Doprovází qawwali, bhajan a kirtan a hraje se na něj i v lidové hudbě, o svátcích a na svatbách. Hraje se rukama nebo hůlkami: pravá strana dává vysoký zvuk, levá basový. Viz dhol.\n"
+      "modified": "2026-12-16",
+      "body": "Oboustranný buben oblíbený v severní a střední Indii. Doprovází qawwali, bhajan a kirtan a hraje se na něj i v lidové hudbě, o svátcích a na svatbách. Hraje se rukama nebo hůlkami: pravá strana dává vysoký zvuk, levá basový. Viz dhol.\n",
+      "rank": 6
     },
     {
       "id": "donso-ngoni",
@@ -54013,13 +54033,21 @@
     {
       "id": "fle",
       "name": "fle",
+      "image": "img/instruments/fle.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
-      "body": "Chřestidla (křestidla) s mušličkami.\n"
+      "modified": "2026-12-16",
+      "body": "Chřestidla (křestidla) s mušličkami.\n",
+      "rank": 7
     },
     {
       "id": "flute",
       "name": "flute",
-      "body": ""
+      "image": "img/instruments/flute.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 8
     },
     {
       "id": "gadulka",
@@ -54042,19 +54070,31 @@
     {
       "id": "guitarra-portuguesa",
       "name": "guitarra portuguesa",
+      "image": "img/instruments/guitarra-portuguesa.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
-      "body": "Portugalská kytara má šest párů kovových strun, dvě nejvyšší laděné unisono a ostatní v oktávách. Hraje se na ni prsty opatřenými prstýnky. K doprovodu fada se používá spolu se španělskou kytarou, na kterou se hraje nehty a která má nylonové struny.\n"
+      "modified": "2026-12-16",
+      "body": "Portugalská kytara má šest párů kovových strun, dvě nejvyšší laděné unisono a ostatní v oktávách. Hraje se na ni prsty opatřenými prstýnky. K doprovodu fada se používá spolu se španělskou kytarou, na kterou se hraje nehty a která má nylonové struny.\n",
+      "rank": 9
     },
     {
       "id": "harmonica",
       "name": "harmonica",
-      "body": ""
+      "image": "img/instruments/harmonica.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 10
     },
     {
       "id": "harmonium",
       "name": "harmonium",
+      "image": "img/instruments/harmonium.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-15",
-      "body": ""
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 11
     },
     {
       "id": "harp",
@@ -54063,8 +54103,7 @@
       "image": "img/instruments/harp.avif",
       "image_source": "https://www.thomann.de",
       "modified": "2026-11-28",
-      "body": "info: od Petra Dorůžky - Thomas Loefke, WOMEX 98 \n\nAž do minulého století se užívaly měděné struny, které se dost špatně ladily, a pak po vzoru koncertních harf je nahradily struny ze střev, pedály, \n\nKoncertní harfy, aby obstály vedle ostatních nástrojů, musely být větší a větší - původně vznikly podle  keltské harfy, ale zvětšovaly se, daly k nim pedály, a kvůli pedálům tam museli dát střevové struny, \n\nA teď jsou dva druhy keltský harf, s kovovými a střevovými strunami, na kovové se hraje nehty, a střevové bříšky prstů, \n\nTradiční způsob hry na harfu vymizel v Irsku koncem minulého století, a to se pak změnilo v padesátých letech, kdy lidé začali znovu hrát na harfy, a dnes se hraje na tento nástroj mnohem víc než dříve. \n\nA pak je také nový nástroj, elektrická harfa s nylonovými strunami, pokrok se nedá zastavit.",
-      "rank": 4
+      "body": "info: od Petra Dorůžky - Thomas Loefke, WOMEX 98 \n\nAž do minulého století se užívaly měděné struny, které se dost špatně ladily, a pak po vzoru koncertních harf je nahradily struny ze střev, pedály, \n\nKoncertní harfy, aby obstály vedle ostatních nástrojů, musely být větší a větší - původně vznikly podle  keltské harfy, ale zvětšovaly se, daly k nim pedály, a kvůli pedálům tam museli dát střevové struny, \n\nA teď jsou dva druhy keltský harf, s kovovými a střevovými strunami, na kovové se hraje nehty, a střevové bříšky prstů, \n\nTradiční způsob hry na harfu vymizel v Irsku koncem minulého století, a to se pak změnilo v padesátých letech, kdy lidé začali znovu hrát na harfy, a dnes se hraje na tento nástroj mnohem víc než dříve. \n\nA pak je také nový nástroj, elektrická harfa s nylonovými strunami, pokrok se nedá zastavit."
     },
     {
       "id": "hoddu",
@@ -54075,17 +54114,26 @@
     {
       "id": "hurdy-gurdy",
       "name": "hurdy-gurdy",
+      "image": "img/instruments/hurdy-gurdy.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
       "id": "kalimba",
       "name": "kalimba",
+      "image": "img/instruments/kalimba.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-14",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
       "id": "kamancheh",
       "name": "kamancheh",
+      "image": "img/instruments/kamancheh.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54104,6 +54152,9 @@
     {
       "id": "kaval",
       "name": "kaval",
+      "image": "img/instruments/kaval.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54121,7 +54172,10 @@
     {
       "id": "khomus",
       "name": "khomus",
+      "image": "img/instruments/khomus.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "V tuvinštině slovo khomus označuje temir-khomus, tedy brumli (jew harp). Chakaský strunný khomus od mistra Topoeva má tvar posvátné labutě.\n"
     },
     {
@@ -54142,13 +54196,15 @@
       "image": "img/instruments/kora.avif",
       "image_source": "https://www.djembemafia.com/397-thickbox_default/kora-2.jpg",
       "modified": "2026-11-17",
-      "body": "Harfová loutna z tykve, vzniklá v předkoloniálních dobách z donso ngoni, lovecké harfy. Má 21 strun a rozsah tří oktáv.\n",
-      "rank": 6
+      "body": "Harfová loutna z tykve, vzniklá v předkoloniálních dobách z donso ngoni, lovecké harfy. Má 21 strun a rozsah tří oktáv.\n"
     },
     {
       "id": "lira-nastroj",
       "name": "lira (nástroj)",
+      "image": "img/instruments/lira-nastroj.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Smyčcový nástroj příbuzný kemenči, na řeckých ostrovech i na pevnině.\\n"
     },
     {
@@ -54157,8 +54213,7 @@
       "image": "img/instruments/mbira.avif",
       "image_source": "https://mbira.org/",
       "modified": "2026-12-11",
-      "body": "Hlavní tradiční nástroj lidu Šona ze Zimbabwe (mbira dzavadzimu, „mbira duchů předků“), na který se hraje přes tisíc let při obřadech, na královských dvorech i při společenských příležitostech. Má 22 až 28 kovových jazýčků na dřevěné desce, obvykle vložené do velké tykve (deze) jako rezonátoru. Hraje se dvěma palci shora dolů a pravým ukazovákem zdola nahoru.\n\nSkladba je cyklický základní vzorec s mnoha propletenými melodiemi, často v kontrastních rytmech, a variace dělají každé provedení jedinečné. Dvě mbiry spolu vytvářejí bohatou polyfonii a polyrytmii. Repertoár stovek skladeb se předává z generace na generaci a některé dnes oblíbené skladby se hrají přes 500 let: při obřadech (mapira) se předkové přivolávají jejich oblíbenými písněmi.\n\nMbira zní při obřadech, osobní meditaci, léčitelství i oslavách a používá ji i několik zimbabwských elektrických popových kapel.\n",
-      "rank": 3
+      "body": "Hlavní tradiční nástroj lidu Šona ze Zimbabwe (mbira dzavadzimu, „mbira duchů předků“), na který se hraje přes tisíc let při obřadech, na královských dvorech i při společenských příležitostech. Má 22 až 28 kovových jazýčků na dřevěné desce, obvykle vložené do velké tykve (deze) jako rezonátoru. Hraje se dvěma palci shora dolů a pravým ukazovákem zdola nahoru.\n\nSkladba je cyklický základní vzorec s mnoha propletenými melodiemi, často v kontrastních rytmech, a variace dělají každé provedení jedinečné. Dvě mbiry spolu vytvářejí bohatou polyfonii a polyrytmii. Repertoár stovek skladeb se předává z generace na generaci a některé dnes oblíbené skladby se hrají přes 500 let: při obřadech (mapira) se předkové přivolávají jejich oblíbenými písněmi.\n\nMbira zní při obřadech, osobní meditaci, léčitelství i oslavách a používá ji i několik zimbabwských elektrických popových kapel.\n"
     },
     {
       "id": "ngoni",
@@ -54176,6 +54231,9 @@
     {
       "id": "oud",
       "name": "oud",
+      "image": "img/instruments/oud.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54188,6 +54246,9 @@
       "id": "piano",
       "name": "piano",
       "icon": "🎹",
+      "image": "img/instruments/piano.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54205,7 +54266,10 @@
     {
       "id": "rabab",
       "name": "rabab",
+      "image": "img/instruments/rabab.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Také rebab. V Maroku „spike fiddle“ (housle s bodcem) podobné kemenči, s jednou až dvěma strunami, hrají na něj Berbeři (Rough Guide, vol. 1, s. 568). Vyskytuje se i v Indonésii a Malajsii. V Afghánistánu je rebab loutna s krátkým krkem, příbuzná sarodu.\n"
     },
     {
@@ -54217,7 +54281,10 @@
     {
       "id": "saz",
       "name": "saz",
+      "image": "img/instruments/saz.avif",
+      "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Loutna s pražci. V Turecku označuje baglama-saz všechny loutny. Hrají na ni dervišové, sólově i ve skupině sazů. Podle Rough Guide má dva páry a jednu trojici strun. Podle Kostase má bordunovou strunu, které se hráč při hře stále dotýká (na rozdíl od rezonanční struny sitaru), a melodie se hraje na zbylé dvě. Viz též baglamas, cura, bouzouki a tar.\n"
     },
     {
@@ -54229,6 +54296,9 @@
     {
       "id": "sitar",
       "name": "sitar",
+      "image": "img/instruments/sitar.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54281,13 +54351,15 @@
       "image_source": "https://www.istockphoto.com/photo/the-hands-of-a-musician-playing-the-marimba-gm907951126",
       "added": "2026-11-15",
       "modified": "2026-11-23",
-      "body": "",
-      "rank": 5
+      "body": ""
     },
     {
       "id": "violin",
       "name": "violin",
       "icon": "🎻",
+      "image": "img/instruments/violin.avif",
+      "image_source": "https://en.wikipedia.org/",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
