@@ -3840,7 +3840,7 @@
       ],
       "modified": "2026-12-16",
       "body": "Jihoitalská folková skupina založená v roce 1993, hrající tradiční písně a hudbu jihu. Jejím základem jsou kampánské formy jako tammurriata, hraje ale i apulskou pizzicu. Začínala jako ženské uskupení a dnes v ní hrají i muži.\n\n- Dívčí čtveřice, Cristina Vetrone s teorií, že pizzica je symbol ženské svobody (WMB 07-10-21)\n- Dívčí kvarteto z Neapole (akordeon, dvě tamburíny, čtyři hlasy), jihoitalská pizzica; album Intrasatta; Respect Festival (WMB 10-06-06)\n- Dívčí vokální kvarteto z jižní Itálie; vystačí si s hlasy, jedním knoflíkovým akordeonem a tamburínami. (WMB 11-05-01)\n- V roce 2010 vystoupily na Respect Festivalu v Praze, jeden z vrcholů festivalu. (WMB 11-05-01)\n- Album Intrasatta (2002). Členka [[enza-pagliara|Enza Pagliara]]. (WMB 11-05-01)\n- Italský ženský vokální soubor; album Intrasatta (2002) (WMB 14-07-05)\n",
-      "rank": 8
+      "rank": 1
     },
     {
       "id": "aster-aweke",
@@ -4936,7 +4936,7 @@
       "image_source": "https://ethnocloud.com/",
       "modified": "2026-12-16",
       "body": "Apulská dechová skupina vedená akordeonistou a zpěvákem Claudiem Primou, která vychází z dechových kapel hrajících na slavnostech, pohřbech a procesích v Apulii. K salentské hudbě přidává balkánské a severoafrické vlivy. Debutovala albem Contagio (2007), později vydala Odissea. Hrála například na festivalu v Rudolstadtu.\n\n- Italská dechová kapela (\"banda\"), album Contagio; na něm pomyslná plavba po Jaderském moři, blízkost k Balkánu. (WMB 11-05-01)\n- Salentská \"dechovka\" s pizzikou; album Babilonia (2015, Finisterre) (WMB 18-07-22)\n- Italská dechovka (\"banda\"), založil akordeonista Claudio Prima; inspirace Balkánem a Blízkým východem; album Odissea (hosté Antonio Castrignanò, [[redi-hasa|Redi Hasa]]) (WMB 19-09-15)\n",
-      "rank": 9
+      "rank": 2
     },
     {
       "id": "barana-co",
@@ -7073,7 +7073,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "briganti-di-terra-d-otranto",
@@ -16367,7 +16367,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "gaida",
@@ -17215,7 +17215,7 @@
       ],
       "added": "2026-12-16",
       "body": "Milánský písničkář, herec a dramatik (1939–2003), tvůrce takzvané divadelní písně, v níž spojoval hudbu s monologem a sociální satirou. Patří k nejvýznamnějším postavám italské kultury druhé poloviny 20. století.\n",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "gipsy-burek-orkestar",
@@ -25006,7 +25006,7 @@
       ],
       "added": "2026-12-16",
       "body": "Milánská skupina založená v roce 1993. Její temný, melancholický zvuk spojuje písničkářství, alternativní rock a elegantní aranže.\n",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "la-cumbia-chicharra",
@@ -28764,7 +28764,7 @@
       ],
       "modified": "2026-12-16",
       "body": "Italská zpěvačka Maria Germinario, narozená roku 1986 v Santeramo in Colle v Apulii. Začínala v kapelách svých rodičů, pak jako MC a nakonec sólově. Hraje hlavně reggae a roots reggae s vlivy R&B a afrokaribské hudby; vydala alba B-Lady, 90, We Ladies a Mama.\n\n- První dáma italského reggae, „Amy Winehouse zpívající reggae“; album We Ladies; na Womexu 2012 vystoupila jen s DJem a dvěma vokalistkami (WMB 12-11-11)\n",
-      "rank": 10
+      "rank": 7
     },
     {
       "id": "mamadou-barry",
@@ -29015,7 +29015,7 @@
       ],
       "added": "2026-12-16",
       "body": "Římský písničkář Alessandro Mannarino. Jeho písně spojují folk, lidovou hudbu a poetické, často ironické texty o životě na okraji společnosti.\n",
-      "rank": 5
+      "rank": 8
     },
     {
       "id": "mano-negra",
@@ -30441,7 +30441,7 @@
       ],
       "added": "2026-12-16",
       "body": "Skupina z Boloně založená v roce 1992, jedna z nejznámějších italských alternativních kapel. Její zvuk stojí na rockových kytarách a mluveném projevu zpěváka Emidia Clementiho.\n",
-      "rank": 6
+      "rank": 9
     },
     {
       "id": "matilde-politi",
@@ -36062,7 +36062,7 @@
       ],
       "added": "2026-12-16",
       "body": "Italská zpěvačka a herečka z Neapole. Zpívá neapolské písně i vlastní repertoár a spojuje tradici města se středomořskými vlivy.\n",
-      "rank": 7
+      "rank": 10
     },
     {
       "id": "pio-leiva",
@@ -52237,12 +52237,13 @@
         "takeo-watanabe",
         "hatis-noit",
         "katarina-gryvul",
-        "lutece-lockness"
+        "lutece-lockness",
+        "altea"
       ],
       "added": "2026-11-17",
-      "modified": "2026-12-09",
+      "modified": "2026-12-16",
       "body": "",
-      "rank": 3
+      "rank": 0
     },
     {
       "id": "fuck",
@@ -52252,7 +52253,7 @@
       ],
       "added": "2026-12-14",
       "body": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "gems",
@@ -52307,7 +52308,7 @@
       "added": "2026-11-17",
       "modified": "2026-12-16",
       "body": "",
-      "rank": 0
+      "rank": 1
     },
     {
       "id": "jazz-guitar",
@@ -52409,7 +52410,7 @@
       "added": "2026-11-27",
       "modified": "2026-12-13",
       "body": "",
-      "rank": 2
+      "rank": 3
     }
   ],
   "countries": [

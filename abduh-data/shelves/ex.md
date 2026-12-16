@@ -27,4 +27,5 @@ bands:
   - "[[hatis-noit]]"
   - "[[katarina-gryvul]]"
   - "[[lutece-lockness]]"
+  - "[[altea]]"
 ---
