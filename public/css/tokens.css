@@ -34,6 +34,7 @@
   --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--ink);
 
   --row-h: 66px;
+  --shape-instrument: 10%; /* tvar obrázků nástrojů (zaoblený čtverec; měřítko s velikostí) */
   --gutter: 16px;
   --content-w: 1100px;
 }
