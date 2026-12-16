@@ -2010,6 +2010,28 @@
       "body": "Mongolská folkrocková kapela založená v roce 2002, považovaná za průkopníka mongolského folkrocku. Spojuje tradiční a současné vlivy a v zvuku využívá morin chuur, ikh chuur, bišgür a joočin, ke kterým přidává hrdelní zpěv chöömej i dlouhé písně. Její hudba zazněla ve filmech Khadak (2006) a Mongol (2007) i v seriálu Marco Polo. K albům patří Foal's Been Born (2004), Made in Altan Urag (2006) a Hypnotism (2008).\n"
     },
     {
+      "id": "altea",
+      "name": "Altea",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        43.47,
+        12.22
+      ],
+      "image": "img/bands/altea.avif",
+      "image_source": "https://open.spotify.com/artist/1yGCY2abK83JZlenHcgdws",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/1yGCY2abK83JZlenHcgdws"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 0
+    },
+    {
       "id": "altiplano-siyavush-kerimi",
       "name": "Altiplano & Siyavush Kerimi",
       "countries": [
@@ -3808,7 +3830,17 @@
         43.47,
         12.22
       ],
-      "body": "Jihoitalská folková skupina založená v roce 1993, hrající tradiční písně a hudbu jihu. Jejím základem jsou kampánské formy jako tammurriata, hraje ale i apulskou pizzicu. Začínala jako ženské uskupení a dnes v ní hrají i muži.\n\n- Dívčí čtveřice, Cristina Vetrone s teorií, že pizzica je symbol ženské svobody (WMB 07-10-21)\n- Dívčí kvarteto z Neapole (akordeon, dvě tamburíny, čtyři hlasy), jihoitalská pizzica; album Intrasatta; Respect Festival (WMB 10-06-06)\n- Dívčí vokální kvarteto z jižní Itálie; vystačí si s hlasy, jedním knoflíkovým akordeonem a tamburínami. (WMB 11-05-01)\n- V roce 2010 vystoupily na Respect Festivalu v Praze, jeden z vrcholů festivalu. (WMB 11-05-01)\n- Album Intrasatta (2002). Členka [[enza-pagliara|Enza Pagliara]]. (WMB 11-05-01)\n- Italský ženský vokální soubor; album Intrasatta (2002) (WMB 14-07-05)\n"
+      "image": "img/bands/assurd.avif",
+      "image_source": "https://open.spotify.com/artist/6yHH3jKzY9OAR6PcILtkjR",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/6yHH3jKzY9OAR6PcILtkjR"
+        }
+      ],
+      "modified": "2026-12-16",
+      "body": "Jihoitalská folková skupina založená v roce 1993, hrající tradiční písně a hudbu jihu. Jejím základem jsou kampánské formy jako tammurriata, hraje ale i apulskou pizzicu. Začínala jako ženské uskupení a dnes v ní hrají i muži.\n\n- Dívčí čtveřice, Cristina Vetrone s teorií, že pizzica je symbol ženské svobody (WMB 07-10-21)\n- Dívčí kvarteto z Neapole (akordeon, dvě tamburíny, čtyři hlasy), jihoitalská pizzica; album Intrasatta; Respect Festival (WMB 10-06-06)\n- Dívčí vokální kvarteto z jižní Itálie; vystačí si s hlasy, jedním knoflíkovým akordeonem a tamburínami. (WMB 11-05-01)\n- V roce 2010 vystoupily na Respect Festivalu v Praze, jeden z vrcholů festivalu. (WMB 11-05-01)\n- Album Intrasatta (2002). Členka [[enza-pagliara|Enza Pagliara]]. (WMB 11-05-01)\n- Italský ženský vokální soubor; album Intrasatta (2002) (WMB 14-07-05)\n",
+      "rank": 8
     },
     {
       "id": "aster-aweke",
@@ -4900,9 +4932,11 @@
         43.47,
         12.22
       ],
+      "image": "img/bands/bandadriatica.avif",
+      "image_source": "https://ethnocloud.com/",
       "modified": "2026-12-16",
       "body": "Apulská dechová skupina vedená akordeonistou a zpěvákem Claudiem Primou, která vychází z dechových kapel hrajících na slavnostech, pohřbech a procesích v Apulii. K salentské hudbě přidává balkánské a severoafrické vlivy. Debutovala albem Contagio (2007), později vydala Odissea. Hrála například na festivalu v Rudolstadtu.\n\n- Italská dechová kapela (\"banda\"), album Contagio; na něm pomyslná plavba po Jaderském moři, blízkost k Balkánu. (WMB 11-05-01)\n- Salentská \"dechovka\" s pizzikou; album Babilonia (2015, Finisterre) (WMB 18-07-22)\n- Italská dechovka (\"banda\"), založil akordeonista Claudio Prima; inspirace Balkánem a Blízkým východem; album Odissea (hosté Antonio Castrignanò, [[redi-hasa|Redi Hasa]]) (WMB 19-09-15)\n",
-      "rank": 4
+      "rank": 9
     },
     {
       "id": "barana-co",
@@ -7020,6 +7054,28 @@
       "body": "Brenna MacCrimmon je kanadská zpěvačka z Toronta, která se od konce 80. let věnuje studiu, provozování a výuce balkánské a turecké hudby. Zájem o tureckou hudbu v ní jako dospívající vzbudila návštěva knihovny v ontarijském Burlingtonu. Její debutové album Karşılama získalo v roce 1998 nominaci na cenu Juno a objevila se v dokumentu Crossing the Bridge: The Sound of Istanbul (2005).\n\n- Kanadská interpretka turecké hudby více než 20 let; album Kulak Misafir (2008; 30 hudebníků). (WMB 09-10-11)\n"
     },
     {
+      "id": "brigan",
+      "name": "Brigan",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        43.47,
+        12.22
+      ],
+      "image": "img/bands/brigan.avif",
+      "image_source": "https://open.spotify.com/artist/0yKAh6WyQ0vb96K8wpDKS5",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/0yKAh6WyQ0vb96K8wpDKS5"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 1
+    },
+    {
       "id": "briganti-di-terra-d-otranto",
       "name": "Briganti di terra d'Otranto",
       "countries": [
@@ -7858,7 +7914,7 @@
       ],
       "modified": "2026-12-16",
       "body": "Tradiční soubor ze Salenta v jižní Itálii, který v roce 1975 založila spisovatelka Rina Durante. Se sedmi hudebníky a tanečníkem hraje současnou podobu pizzicy, tradiční hudby a tance z této oblasti. Vystupoval na festivalu La Notte della Taranta v Melpignanu a spolupracoval například s Ludovicem Einaudim nebo Stewartem Copelandem.\n\n- Nejstarší stále hrající soubor ze Salenta, založen 1975 spisovatelkou Rinou Durante; Mauro Durante vede kapelu od 2007 po otci Danielovi; rodinný podnik; zpěvačka [[maria-mazzotta|Maria Mazzotta]]; album Pizzica Indiavolata; na Womexu 2012 (WMB 12-11-04)\n- Kapela z jihoitalského Salenta, předkové přišli z Řecka; album Quaranta (skladba Solo andata, klip o rybáři zachraňujícím africké migranty) (WMB 15-05-09)\n- 7členná kapela z Salenta (pata italské boty), pizzica; v roce 2015 slaví 40 let (založila 1975 Rina Durante, matka dnešního lídra Maura Durante); album Quaranta; hrají na Colours of Ostrava 2015 (WMB 15-06-27)\n- Založen 1975 Rinou Durante, nyní vede syn Mauro Durante; spolupráce s Ballakém Sissokem, [[ibrahim-maalouf|Ibrahimem Maaloufem]] a [[justin-adams|Justinem Adamsem]] (skladba Aiora); album Canzoniere (2017, Ponderosa) (WMB 18-11-11)\n- Italský Salento, založen 1975 Rinou Durante, vede syn Mauro, 19. album Canzoniere (2017, Ponderosa), 42 let existence (WMB 18-02-04)\n- Salentská skupina pizzicy; píseň Solo andata (album Quaranta) proti hysterii vůči migrantům (WMB 20-02-23)\n",
-      "rank": 5
+      "rank": 11
     },
     {
       "id": "capercaillie",
@@ -9765,8 +9821,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "Římské hiphopové trio, jedna z nejvýznamnějších skupin italského rapu. Vzniklo v devadesátých letech a je známé syrovými texty a tvrdými beaty.\n",
-      "rank": 0
+      "body": "Římské hiphopové trio, jedna z nejvýznamnějších skupin italského rapu. Vzniklo v devadesátých letech a je známé syrovými texty a tvrdými beaty.\n"
     },
     {
       "id": "colomach",
@@ -11713,8 +11768,7 @@
         }
       ],
       "modified": "2026-12-14",
-      "body": "Americká kapela z oblasti San Francisco Bay Area, kterou tvoří Evan Fraser, David Satori a Mark Reveley. Hrají na neobvyklé nástroje z celého světa a spojují je s elektronikou do experimentální „swamptroniky“. Začínali jako duo Evana a Davida, Mark se přidal v roce 2016; všichni se potkali na California Institute of the Arts.\n\n- Americké duo David Satori a Evan Fraser, mnoho akustických nástrojů (kamale n'goni, berimbau) + elektronika; debut Dirtwire ke stažení na Bandcampu za dobrovolnou částku; objev od posluchače Martina Pobudy (WMB 12-12-09)\n",
-      "rank": 8
+      "body": "Americká kapela z oblasti San Francisco Bay Area, kterou tvoří Evan Fraser, David Satori a Mark Reveley. Hrají na neobvyklé nástroje z celého světa a spojují je s elektronikou do experimentální „swamptroniky“. Začínali jako duo Evana a Davida, Mark se přidal v roce 2016; všichni se potkali na California Institute of the Arts.\n\n- Americké duo David Satori a Evan Fraser, mnoho akustických nástrojů (kamale n'goni, berimbau) + elektronika; debut Dirtwire ke stažení na Bandcampu za dobrovolnou částku; objev od posluchače Martina Pobudy (WMB 12-12-09)\n"
     },
     {
       "id": "dirty-honkers",
@@ -14676,8 +14730,7 @@
         }
       ],
       "added": "2026-12-13",
-      "body": "Senegalský zpěvák a písničkář, vlastním jménem Souleymane Faye, původně člen hiphopové skupiny [[daara-j|Daara J]]. Na sólové dráze spojuje gospel, soul a pop a místo klasických nástrojů staví na vokálech, vícehlasech a perkusích těla – tleskání, dupání a bubnování na hrudník. Debutové album Gospel Journey vyšlo v roce 2015, následovalo Golden Cages (2023).\n",
-      "rank": 10
+      "body": "Senegalský zpěvák a písničkář, vlastním jménem Souleymane Faye, původně člen hiphopové skupiny [[daara-j|Daara J]]. Na sólové dráze spojuje gospel, soul a pop a místo klasických nástrojů staví na vokálech, vícehlasech a perkusích těla – tleskání, dupání a bubnování na hrudník. Debutové album Gospel Journey vyšlo v roce 2015, následovalo Golden Cages (2023).\n"
     },
     {
       "id": "faela",
@@ -16295,6 +16348,28 @@
       "body": "Gai Saber je italská folková skupina z okcitánských údolí v Piemontu, pojmenovaná podle středověké okcitánské básnické akademie. Vznikla v roce 1992 pod názvem Kalenda Maia a dnešní jméno nese od roku 1996. Tradiční nástroje spojuje s elektronikou; debutové album Trobar R'Òc vyšlo v roce 1997.\n\n- Italská kapela z Peveragna, okcitánská oblast; album Angels Pastres Miracles (2010), moderní podoba středověkých okcitánských koled (WMB 13-12-22)\n"
     },
     {
+      "id": "gaia-banfi",
+      "name": "Gaia Banfi",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        43.47,
+        12.22
+      ],
+      "image": "img/bands/gaia-banfi.avif",
+      "image_source": "https://open.spotify.com/artist/60hS0Wt0Px2B3rr9Zzur8E",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/60hS0Wt0Px2B3rr9Zzur8E"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 2
+    },
+    {
       "id": "gaida",
       "name": "Gaida",
       "countries": [
@@ -17119,6 +17194,28 @@
         }
       ],
       "body": "Giora Feidman je argentinsko-izraelský klarinetista narozený roku 1936, který se specializuje na klezmer. Než začal sólovou kariéru, hrál v předních symfonických orchestrech.\n\n- Klarinetista narozený 1936 v Buenos Aires, nejmladší klarinetista Izraelské filharmonie; sólové party v Schindlerově seznamu (WMB 07-09-16)\n"
+    },
+    {
+      "id": "giorgio-gaber",
+      "name": "Giorgio Gaber",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        45.46,
+        9.19
+      ],
+      "image": "img/bands/giorgio-gaber.avif",
+      "image_source": "https://open.spotify.com/artist/7sjeFi52xnDK82OfIhUOqU",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/7sjeFi52xnDK82OfIhUOqU"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "Milánský písničkář, herec a dramatik (1939–2003), tvůrce takzvané divadelní písně, v níž spojoval hudbu s monologem a sociální satirou. Patří k nejvýznamnějším postavám italské kultury druhé poloviny 20. století.\n",
+      "rank": 3
     },
     {
       "id": "gipsy-burek-orkestar",
@@ -22180,8 +22277,7 @@
         }
       ],
       "modified": "2026-12-16",
-      "body": "Kalàscima je šestičlenná kapela ze Salenta v Apulii, která spojuje pizzicu a tarantellu s elektronikou a vlivy dalších žánrů. Název podle kapely znamená dobré a špatné. Mezi jejími alby jsou Santa Maria del Foggiaro (2010) a Psychedelic Trance Tarantella (2016).\n\n- Italská kapela moderní pizzicy z Salenta, album Psychedelic Trance Tarantella (2014); pro moderátora vrchol posledního dne Babel Medu (zmínka: [[assurd|Assurd]], [[canzoniere-grecanico-salentino|Canzoniere Grecanico Salentino]], Nidi D'Arac vystoupili na Colours of Ostrava / Respect) (WMB 16-04-24)\n- Salentská pizzica přenesená do 21. stol. (elektronika, el. kytary); skladba Vortoj připomíná System of a Down; hráli na Colours of Ostrava (WMB 18-10-28)\n- Songlines: superlativy; Colours of Ostrava 2016; album K (WMB 19-01-27)\n- Salentská skupina, moderní pizzica (elektronika, el. kytary), hráli na Colours of Ostrava; album K (2018, Ponderosa) (WMB 18-11-11)\n",
-      "rank": 6
+      "body": "Kalàscima je šestičlenná kapela ze Salenta v Apulii, která spojuje pizzicu a tarantellu s elektronikou a vlivy dalších žánrů. Název podle kapely znamená dobré a špatné. Mezi jejími alby jsou Santa Maria del Foggiaro (2010) a Psychedelic Trance Tarantella (2016).\n\n- Italská kapela moderní pizzicy z Salenta, album Psychedelic Trance Tarantella (2014); pro moderátora vrchol posledního dne Babel Medu (zmínka: [[assurd|Assurd]], [[canzoniere-grecanico-salentino|Canzoniere Grecanico Salentino]], Nidi D'Arac vystoupili na Colours of Ostrava / Respect) (WMB 16-04-24)\n- Salentská pizzica přenesená do 21. stol. (elektronika, el. kytary); skladba Vortoj připomíná System of a Down; hráli na Colours of Ostrava (WMB 18-10-28)\n- Songlines: superlativy; Colours of Ostrava 2016; album K (WMB 19-01-27)\n- Salentská skupina, moderní pizzica (elektronika, el. kytary), hráli na Colours of Ostrava; album K (2018, Ponderosa) (WMB 18-11-11)\n"
     },
     {
       "id": "kalenda-maya",
@@ -23922,8 +24018,7 @@
         }
       ],
       "added": "2026-12-13",
-      "body": "Rapové trio z Belfastu, které rapuje převážně v irštině. Mo Chara a Móglaí Bap rapují a DJ Próvaí stojí za gramofony. Texty jsou provokativní a politické a skupina se opírá o irskou identitu a jazyk.\n",
-      "rank": 11
+      "body": "Rapové trio z Belfastu, které rapuje převážně v irštině. Mo Chara a Móglaí Bap rapují a DJ Próvaí stojí za gramofony. Texty jsou provokativní a politické a skupina se opírá o irskou identitu a jazyk.\n"
     },
     {
       "id": "kobo-town",
@@ -24886,6 +24981,32 @@
         -3.62
       ],
       "body": ""
+    },
+    {
+      "id": "la-crus",
+      "name": "La Crus",
+      "countries": [
+        "italy"
+      ],
+      "members": [
+        "Mauro Ermanno Giovanardi",
+        "Cesare Malfatti"
+      ],
+      "location": [
+        45.46,
+        9.19
+      ],
+      "image": "img/bands/la-crus.avif",
+      "image_source": "https://open.spotify.com/artist/2PIRpZUtTmB8NrUia24LS1",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/2PIRpZUtTmB8NrUia24LS1"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "Milánská skupina založená v roce 1993. Její temný, melancholický zvuk spojuje písničkářství, alternativní rock a elegantní aranže.\n",
+      "rank": 4
     },
     {
       "id": "la-cumbia-chicharra",
@@ -28635,9 +28756,15 @@
         {
           "type": "wikipedia",
           "url": "https://it.wikipedia.org/wiki/Mama_Marjas"
+        },
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/0H6ijfXujQIcBsk75AjObm"
         }
       ],
-      "body": "Italská zpěvačka Maria Germinario, narozená roku 1986 v Santeramo in Colle v Apulii. Začínala v kapelách svých rodičů, pak jako MC a nakonec sólově. Hraje hlavně reggae a roots reggae s vlivy R&B a afrokaribské hudby; vydala alba B-Lady, 90, We Ladies a Mama.\n\n- První dáma italského reggae, „Amy Winehouse zpívající reggae“; album We Ladies; na Womexu 2012 vystoupila jen s DJem a dvěma vokalistkami (WMB 12-11-11)\n"
+      "modified": "2026-12-16",
+      "body": "Italská zpěvačka Maria Germinario, narozená roku 1986 v Santeramo in Colle v Apulii. Začínala v kapelách svých rodičů, pak jako MC a nakonec sólově. Hraje hlavně reggae a roots reggae s vlivy R&B a afrokaribské hudby; vydala alba B-Lady, 90, We Ladies a Mama.\n\n- První dáma italského reggae, „Amy Winehouse zpívající reggae“; album We Ladies; na Womexu 2012 vystoupila jen s DJem a dvěma vokalistkami (WMB 12-11-11)\n",
+      "rank": 10
     },
     {
       "id": "mamadou-barry",
@@ -28867,6 +28994,28 @@
       "image": "img/bands/manjul.avif",
       "image_source": "https://www.deezer.com/artist/259062",
       "body": "Umělecké jméno Juliena Souletieho, francouzského multiinstrumentalisty, zpěváka a producenta, který žije v Bamaku od roku 2001. Hlavním projektem je od roku 2005 série Dub to Mali, další alba Faso Kanou a Jahtiguiya vydal na vlastním labelu Humble Ark Records.\n"
+    },
+    {
+      "id": "mannarino",
+      "name": "Mannarino",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        41.9,
+        12.5
+      ],
+      "image": "img/bands/mannarino.avif",
+      "image_source": "https://open.spotify.com/artist/6C1PGrTsXqP3wo8kTRhrqm",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/6C1PGrTsXqP3wo8kTRhrqm"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "Římský písničkář Alessandro Mannarino. Jeho písně spojují folk, lidovou hudbu a poetické, často ironické texty o životě na okraji společnosti.\n",
+      "rank": 5
     },
     {
       "id": "mano-negra",
@@ -29604,8 +29753,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "Italská zpěvačka ze Salenta v Apulii, dlouholetý hlas souboru [[canzoniere-grecanico-salentino|Canzoniere Grecanico Salentino]]. Zpívá tradiční pizzicu a salentské písně a vystupuje i samostatně.\n",
-      "rank": 1
+      "body": "Italská zpěvačka ze Salenta v Apulii, dlouholetý hlas souboru [[canzoniere-grecanico-salentino|Canzoniere Grecanico Salentino]]. Zpívá tradiční pizzicu a salentské písně a vystupuje i samostatně.\n"
     },
     {
       "id": "maria-mulata",
@@ -30269,6 +30417,33 @@
       "body": "Massilia Sound System je reggae skupina z Marseille, která vznikla počátkem 80. let. Hraje reggae, ragamuffin a dancehall a zpívá francouzsky a okcitánsky, v tradičním jazyce jižní Francie. Název skupiny odkazuje na Massilii, okcitánské jméno Marseille.\n\n- Marseillská skupina existující od roku 1980, \"okcitánský dub\"; spolu s fotbalovým klubem Olympique de Marseille znovu zpopularizovali přístav v 90. letech. Album Occitanista. (WMB 08-08-17)\n- Marseillská reggae/raggamuffin kapela, založena 1984; okcitánský \"trobamuffin\"; průkopníci okcitánského rub-a-dubu, texty o životě na marseillských předměstích; zpívání okcitánsky chápou jako formu protestu; poslední album MASSILIA (2014); člen Lux B zemřel 18. 7. 2008 ve 47 letech; vydavatelství Roker Promocion (WMB 15-12-26)\n- Spolu s Fabulous Trobadors první šířili okcitánskou kulturu mezi mladými (WMB 15-12-26)\n"
     },
     {
+      "id": "massimo-volume",
+      "name": "Massimo Volume",
+      "countries": [
+        "italy"
+      ],
+      "styles": [
+        "rock"
+      ],
+      "members": [
+        "Emidio Clementi",
+        "Egle Sommacal"
+      ],
+      "location": [
+        44.49,
+        11.34
+      ],
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/24GE8PrrmxG6XocV1UQPmP"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "Skupina z Boloně založená v roce 1992, jedna z nejznámějších italských alternativních kapel. Její zvuk stojí na rockových kytarách a mluveném projevu zpěváka Emidia Clementiho.\n",
+      "rank": 6
+    },
+    {
       "id": "matilde-politi",
       "name": "Matilde Politi",
       "countries": [
@@ -30415,8 +30590,7 @@
         }
       ],
       "modified": "2026-12-16",
-      "body": "Italská kapela z Turína, kterou v roce 1990 založili Luca Morino, Fabio Barovero a Tatè Nsongan. Čerpá ze středomořské, africké, arabské i latinské hudby a zpívá převážně v piemontštině. Název odkazuje na keňské povstání Mau Mau a zároveň v piemontštině znamená lidi, kteří přicházejí zdaleka.\n\n- Turínská skupina z 1991 (dva Italové a Kamerunec); název podle kenského povstání; Bass Paradis (WMB 07-10-21)\n- Turínská legendární kapela, od 1991; album Viva mama nera (1996). (WMB 09-06-28)\n",
-      "rank": 7
+      "body": "Italská kapela z Turína, kterou v roce 1990 založili Luca Morino, Fabio Barovero a Tatè Nsongan. Čerpá ze středomořské, africké, arabské i latinské hudby a zpívá převážně v piemontštině. Název odkazuje na keňské povstání Mau Mau a zároveň v piemontštině znamená lidi, kteří přicházejí zdaleka.\n\n- Turínská skupina z 1991 (dva Italové a Kamerunec); název podle kenského povstání; Bass Paradis (WMB 07-10-21)\n- Turínská legendární kapela, od 1991; album Viva mama nera (1996). (WMB 09-06-28)\n"
     },
     {
       "id": "maui-y-los-sirenidos",
@@ -32325,8 +32499,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "Italský rapper z Reggia Emilia, který je zároveň učitelem. Proslul narativními texty, ve kterých vypráví příběhy jako krátké povídky.\n",
-      "rank": 2
+      "body": "Italský rapper z Reggia Emilia, který je zároveň učitelem. Proslul narativními texty, ve kterých vypráví příběhy jako krátké povídky.\n"
     },
     {
       "id": "musafir",
@@ -35867,6 +36040,31 @@
       "body": "Piers Faccini je anglický zpěvák, malíř a písničkář.\n"
     },
     {
+      "id": "pietra-montecorvino",
+      "name": "Pietra Montecorvino",
+      "countries": [
+        "italy"
+      ],
+      "location": [
+        40.85,
+        14.27
+      ],
+      "tags": [
+        "woman"
+      ],
+      "image": "img/bands/pietra-montecorvino.avif",
+      "image_source": "https://open.spotify.com/artist/51i8FQgii2TZTaQiV1nXbw",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/artist/51i8FQgii2TZTaQiV1nXbw"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "Italská zpěvačka a herečka z Neapole. Zpívá neapolské písně i vlastní repertoár a spojuje tradici města se středomořskými vlivy.\n",
+      "rank": 7
+    },
+    {
       "id": "pio-leiva",
       "name": "Pio Leiva",
       "countries": [
@@ -37258,8 +37456,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "Albánský violoncellista a skladatel, který žije v Itálii. Pochází z Tirany a spojuje klasické vzdělání s balkánskou a středomořskou lidovou hudbou. Spolupracoval například s Ludovicem Einaudim.\n",
-      "rank": 3
+      "body": "Albánský violoncellista a skladatel, který žije v Itálii. Pochází z Tirany a spojuje klasické vzdělání s balkánskou a středomořskou lidovou hudbou. Spolupracoval například s Ludovicem Einaudim.\n"
     },
     {
       "id": "reelroad",
@@ -41123,8 +41320,7 @@
         }
       ],
       "added": "2026-12-14",
-      "body": "Britské duo z Nottinghamu. Andrew Fearn tvoří strohé, basově těžké smyčky a Jason Williamson k nim chrlí zlostné, mluvené texty o chudobě, třídních rozdílech a každodenní beznaději v postindustriální Anglii. Syrový zvuk stojí někde mezi punkem, post-punkem a hip-hopem.\n",
-      "rank": 9
+      "body": "Britské duo z Nottinghamu. Andrew Fearn tvoří strohé, basově těžké smyčky a Jason Williamson k nim chrlí zlostné, mluvené texty o chudobě, třídních rozdílech a každodenní beznaději v postindustriální Anglii. Syrový zvuk stojí někde mezi punkem, post-punkem a hip-hopem.\n"
     },
     {
       "id": "sleeping-camels",
@@ -49088,6 +49284,25 @@
   ],
   "cds": [
     {
+      "id": "altea-nessuna",
+      "name": "Nessuna",
+      "bands": [
+        "altea"
+      ],
+      "year": 2025,
+      "image": "img/cds/altea-nessuna.avif",
+      "image_source": "https://open.spotify.com/album/3aCQCerumFp8XZKbGD6jXM",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/3aCQCerumFp8XZKbGD6jXM"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 0
+    },
+    {
       "id": "amon-tobin-supermodified",
       "name": "Supermodified",
       "bands": [
@@ -49216,6 +49431,25 @@
       "body": ""
     },
     {
+      "id": "assurd-o-mbruoglio",
+      "name": "'O 'Mbruoglio",
+      "bands": [
+        "assurd"
+      ],
+      "year": 2024,
+      "image": "img/cds/assurd-o-mbruoglio.avif",
+      "image_source": "https://open.spotify.com/album/4AkQkPtn9YCXom0HfISlFM",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4AkQkPtn9YCXom0HfISlFM"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 1
+    },
+    {
       "id": "betty-bonifassi-betty-bonifassi",
       "name": "Betty Bonifassi",
       "bands": [
@@ -49294,6 +49528,25 @@
       "body": ""
     },
     {
+      "id": "brigan-voci-di-mare-e-di-vento",
+      "name": "Voci Di Mare E Di Vento",
+      "bands": [
+        "brigan"
+      ],
+      "year": 2026,
+      "image": "img/cds/brigan-voci-di-mare-e-di-vento.avif",
+      "image_source": "https://open.spotify.com/album/1Srhkk7vJ6er3Q4I6KSnzg",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/1Srhkk7vJ6er3Q4I6KSnzg"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 2
+    },
+    {
       "id": "canzoniere-grecanico-salentino-canzoniere",
       "name": "Canzoniere",
       "bands": [
@@ -49309,8 +49562,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 0
+      "body": ""
     },
     {
       "id": "canzoniere-grecanico-salentino-pizzica-indiavolata",
@@ -49328,8 +49580,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 1
+      "body": ""
     },
     {
       "id": "colle-der-fomento-adversus",
@@ -49347,8 +49598,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 2
+      "body": ""
     },
     {
       "id": "colle-der-fomento-anima-e-ghiaccio",
@@ -49366,8 +49616,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 3
+      "body": ""
     },
     {
       "id": "csaba-palotai-soulbread",
@@ -49528,8 +49777,7 @@
         }
       ],
       "added": "2026-12-14",
-      "body": "",
-      "rank": 8
+      "body": ""
     },
     {
       "id": "dominique-fils-aime-my-world-is-the-sun",
@@ -49755,6 +50003,25 @@
       "body": "Podle Bandcampu jde o dosud nejhlubší album Tomáše Dvořáka. Dál zkoumá spojení akustické hudby, zejména klasického minimalismu, se současnou elektronikou. Symbolem alba je slovanská strážkyně noci Zorja Polunočnaja, a deska tak míří do hlubších, nočních nálad, přitom je zároveň dobrodružná a skoro vyprávěcí.\n"
     },
     {
+      "id": "gaia-banfi-la-maccaia",
+      "name": "La Maccaia",
+      "bands": [
+        "gaia-banfi"
+      ],
+      "year": 2025,
+      "image": "img/cds/gaia-banfi-la-maccaia.avif",
+      "image_source": "https://open.spotify.com/album/4atG7yAO3KzgNissARQQM4",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4atG7yAO3KzgNissARQQM4"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 3
+    },
+    {
       "id": "gary-burton-crystal-silence",
       "name": "Crystal Silence",
       "bands": [
@@ -49817,6 +50084,25 @@
       ],
       "added": "2026-11-20",
       "body": ""
+    },
+    {
+      "id": "giorgio-gaber-io-non-mi-sento-italiano",
+      "name": "Io non mi sento Italiano",
+      "bands": [
+        "giorgio-gaber"
+      ],
+      "year": 2003,
+      "image": "img/cds/giorgio-gaber-io-non-mi-sento-italiano.avif",
+      "image_source": "https://open.spotify.com/album/6vWC8MCxhr10fOCQ8xY75u",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/6vWC8MCxhr10fOCQ8xY75u"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 4
     },
     {
       "id": "goya-gumbani-bean-pie",
@@ -50144,8 +50430,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 4
+      "body": ""
     },
     {
       "id": "kamilya-jubran-wameedd",
@@ -50329,8 +50614,7 @@
         }
       ],
       "added": "2026-12-13",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "kneecap-fine-art",
@@ -50385,6 +50669,44 @@
       ],
       "added": "2026-12-03",
       "body": ""
+    },
+    {
+      "id": "la-crus-dentro-me",
+      "name": "Dentro me",
+      "bands": [
+        "la-crus"
+      ],
+      "year": 1997,
+      "image": "img/cds/la-crus-dentro-me.avif",
+      "image_source": "https://open.spotify.com/album/1GbnpRrC7Dtyain8sHHCxN",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/1GbnpRrC7Dtyain8sHHCxN"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 5
+    },
+    {
+      "id": "la-crus-la-crus",
+      "name": "La Crus",
+      "bands": [
+        "la-crus"
+      ],
+      "year": 1995,
+      "image": "img/cds/la-crus-la-crus.avif",
+      "image_source": "https://open.spotify.com/album/7qEklGB9Ky20ILNzQEL8gq",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/7qEklGB9Ky20ILNzQEL8gq"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 6
     },
     {
       "id": "la-nina-furesta",
@@ -50550,6 +50872,44 @@
       "body": ""
     },
     {
+      "id": "mama-marjas-mama",
+      "name": "Mama",
+      "bands": [
+        "mama-marjas"
+      ],
+      "year": 2015,
+      "image": "img/cds/mama-marjas-mama.avif",
+      "image_source": "https://open.spotify.com/album/0Q4G9ayoOaNLABuKaYkj7g",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/0Q4G9ayoOaNLABuKaYkj7g"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 7
+    },
+    {
+      "id": "mannarino-apriti-cielo",
+      "name": "Apriti Cielo",
+      "bands": [
+        "mannarino"
+      ],
+      "year": 2017,
+      "image": "img/cds/mannarino-apriti-cielo.avif",
+      "image_source": "https://open.spotify.com/album/4loYnVzImCBe1nPWDj3HQJ",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4loYnVzImCBe1nPWDj3HQJ"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 8
+    },
+    {
       "id": "maria-mazzotta-onde",
       "name": "Onde",
       "bands": [
@@ -50565,8 +50925,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 5
+      "body": ""
     },
     {
       "id": "marina-herlop-dja-dja",
@@ -50685,6 +51044,25 @@
       "body": ""
     },
     {
+      "id": "massimo-volume-cattive-abitudini",
+      "name": "Cattive abitudini",
+      "bands": [
+        "massimo-volume"
+      ],
+      "year": 2010,
+      "image": "img/cds/massimo-volume-cattive-abitudini.avif",
+      "image_source": "https://open.spotify.com/album/24wUrxEOINZfcfJF2eJ6O2",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/24wUrxEOINZfcfJF2eJ6O2"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 9
+    },
+    {
       "id": "mau-mau-viva-mamanera",
       "name": "Viva Mamanera",
       "bands": [
@@ -50700,8 +51078,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 6
+      "body": ""
     },
     {
       "id": "melissa-laveaux-radyo-siwel",
@@ -50832,8 +51209,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 7
+      "body": ""
     },
     {
       "id": "naissam-jalal-al-akhareen",
@@ -50983,6 +51359,44 @@
       ],
       "added": "2026-12-13",
       "body": ""
+    },
+    {
+      "id": "pietra-montecorvino-colpa-mia",
+      "name": "Colpa mia",
+      "bands": [
+        "pietra-montecorvino"
+      ],
+      "year": 2017,
+      "image": "img/cds/pietra-montecorvino-colpa-mia.avif",
+      "image_source": "https://open.spotify.com/album/4TDem0MocCAfwds6SWRruB",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4TDem0MocCAfwds6SWRruB"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 10
+    },
+    {
+      "id": "pietra-montecorvino-napoli-mediterranea",
+      "name": "Napoli Mediterranea",
+      "bands": [
+        "pietra-montecorvino"
+      ],
+      "year": 2003,
+      "image": "img/cds/pietra-montecorvino-napoli-mediterranea.avif",
+      "image_source": "https://open.spotify.com/album/3FKAnAWYujoTXjJsK9Uqhj",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/3FKAnAWYujoTXjJsK9Uqhj"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 11
     },
     {
       "id": "pluhm-sull-assenza",
@@ -51502,8 +51916,7 @@
         }
       ],
       "added": "2026-12-14",
-      "body": "",
-      "rank": 9
+      "body": ""
     },
     {
       "id": "sleaford-mods-the-demise-of-planet-x",
@@ -51521,8 +51934,7 @@
         }
       ],
       "added": "2026-12-14",
-      "body": "",
-      "rank": 10
+      "body": ""
     },
     {
       "id": "son-lux-tomorrows-i",
@@ -51880,7 +52292,17 @@
         "maria-mazzotta",
         "mau-mau",
         "murubutu",
-        "colle-der-fomento"
+        "colle-der-fomento",
+        "pietra-montecorvino",
+        "mama-marjas",
+        "mannarino",
+        "assurd",
+        "giorgio-gaber",
+        "la-crus",
+        "altea",
+        "gaia-banfi",
+        "brigan",
+        "massimo-volume"
       ],
       "added": "2026-11-17",
       "modified": "2026-12-16",

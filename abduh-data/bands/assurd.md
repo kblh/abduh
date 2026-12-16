@@ -9,6 +9,11 @@ styles:
 location:
   - 43.47
   - 12.22
+image: bands/assurd.avif
+image_source: https://open.spotify.com/artist/6yHH3jKzY9OAR6PcILtkjR
+links:
+  - type: spotify
+    url: https://open.spotify.com/artist/6yHH3jKzY9OAR6PcILtkjR
 ---
 
 Jihoitalská folková skupina založená v roce 1993, hrající tradiční písně a hudbu jihu. Jejím základem jsou kampánské formy jako tammurriata, hraje ale i apulskou pizzicu. Začínala jako ženské uskupení a dnes v ní hrají i muži.
