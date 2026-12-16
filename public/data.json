@@ -49300,7 +49300,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 0
+      "rank": 2
     },
     {
       "id": "amon-tobin-supermodified",
@@ -49447,7 +49447,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "betty-bonifassi-betty-bonifassi",
@@ -49544,7 +49544,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "canzoniere-grecanico-salentino-canzoniere",
@@ -50019,7 +50019,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "gary-burton-crystal-silence",
@@ -50102,7 +50102,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "goya-gumbani-bean-pie",
@@ -50687,7 +50687,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "la-crus-la-crus",
@@ -50706,7 +50706,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "la-nina-furesta",
@@ -50888,7 +50888,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "mannarino-apriti-cielo",
@@ -50907,7 +50907,45 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 8
+      "rank": 10
+    },
+    {
+      "id": "mannarino-bar-della-rabbia",
+      "name": "Bar Della Rabbia",
+      "bands": [
+        "mannarino"
+      ],
+      "year": 2009,
+      "image": "img/cds/mannarino-bar-della-rabbia.avif",
+      "image_source": "https://open.spotify.com/album/3CNQNrgdowydZLM9Ct9NpG",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/3CNQNrgdowydZLM9Ct9NpG"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 0
+    },
+    {
+      "id": "mannarino-supersantos",
+      "name": "Supersantos",
+      "bands": [
+        "mannarino"
+      ],
+      "year": 2011,
+      "image": "img/cds/mannarino-supersantos.avif",
+      "image_source": "https://open.spotify.com/album/0Hbm7XpvPA6EdNrS7JE7Mg",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/0Hbm7XpvPA6EdNrS7JE7Mg"
+        }
+      ],
+      "added": "2026-12-16",
+      "body": "",
+      "rank": 1
     },
     {
       "id": "maria-mazzotta-onde",
@@ -51060,7 +51098,7 @@
       ],
       "added": "2026-12-16",
       "body": "",
-      "rank": 9
+      "rank": 11
     },
     {
       "id": "mau-mau-viva-mamanera",
@@ -51376,8 +51414,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 10
+      "body": ""
     },
     {
       "id": "pietra-montecorvino-napoli-mediterranea",
@@ -51395,8 +51432,7 @@
         }
       ],
       "added": "2026-12-16",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "pluhm-sull-assenza",
