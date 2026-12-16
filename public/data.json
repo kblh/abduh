@@ -53888,8 +53888,7 @@
       "image": "img/instruments/bass.avif",
       "image_source": "https://static1.squarespace.com/static/60808497d3ad1e29c346fe97/61e0b6349cbeac55ef9f6d9f/66bf895ca8e9c60ef0bfd325/1736810380667/contrabass-shutterstock_1653608242-min.jpg?format=1500w",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 0
+      "body": ""
     },
     {
       "id": "biram",
@@ -53915,8 +53914,7 @@
       "image_source": "https://organology.net/wp-content/uploads/2025/02/Bouzouki-Greece-img.jpg",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Řecký nástroj s pražci, specifický typ sazu nebo tanbury. Dříve měl tři páry strun, dnes čtyři. Podle Kariho Reimana (Värttinä) se do Švédska nedostal z Řecka, ale z Irska, kde silně zdomácněl. Pro lidovou hudbu se hodí lépe než kytara: dají se na něj zahrát hlubší tóny, zní „etničtěji“ a umožňuje střídat melodii a doprovod (totéž uvádějí liner notes Musica Svecia). Viz též cittern.\n",
-      "rank": 1
+      "body": "Řecký nástroj s pražci, specifický typ sazu nebo tanbury. Dříve měl tři páry strun, dnes čtyři. Podle Kariho Reimana (Värttinä) se do Švédska nedostal z Řecka, ale z Irska, kde silně zdomácněl. Pro lidovou hudbu se hodí lépe než kytara: dají se na něj zahrát hlubší tóny, zní „etničtěji“ a umožňuje střídat melodii a doprovod (totéž uvádějí liner notes Musica Svecia). Viz též cittern.\n"
     },
     {
       "id": "cajon",
@@ -53932,8 +53930,7 @@
       "image": "img/instruments/cello.avif",
       "image_source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_36/369599/10144762_800.jpg",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 2
+      "body": ""
     },
     {
       "id": "cittern",
@@ -53942,8 +53939,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Menší než mandola, struny v párech, hraje se trsátkem. Viz též bouzouki.\n",
-      "rank": 3
+      "body": "Menší než mandola, struny v párech, hraje se trsátkem. Viz též bouzouki.\n"
     },
     {
       "id": "clarinet",
@@ -53951,14 +53947,17 @@
       "image": "img/instruments/clarinet.avif",
       "image_source": "https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_10/100448/14523119_800.jpg",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 4
+      "body": ""
     },
     {
       "id": "congos",
       "name": "congos",
+      "image": "img/instruments/congos.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRArBPceJChSHLosc2GMs-arrrTh2iObi2y0oG7kfeDZOy1kPTdu043hxxb&s=10",
       "added": "2026-11-14",
-      "body": ""
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 0
     },
     {
       "id": "cuatro",
@@ -53991,8 +53990,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Řecký buben (viz To Meraki). Viz daf.\n",
-      "rank": 5
+      "body": "Řecký buben (viz To Meraki). Viz daf.\n"
     },
     {
       "id": "delhi",
@@ -54003,8 +54001,12 @@
     {
       "id": "dhol",
       "name": "dhol",
+      "image": "img/instruments/dhol.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMixzLFayygkNyIDh5mqMddmTOvPJTB9RkJjG_fwAasA&s=10",
       "added": "2026-11-17",
-      "body": "Velký oboustranný válcový buben. Levá ruka velkou zahnutou paličkou vyťukává základní rytmus, pravá lehkou paličkou jemné ozdoby. Klíčový nástroj původní pandžábské bhangry. Foto dholu a dholaku: TFF 97, s. 55.\n"
+      "modified": "2026-12-16",
+      "body": "Velký oboustranný válcový buben. Levá ruka velkou zahnutou paličkou vyťukává základní rytmus, pravá lehkou paličkou jemné ozdoby. Klíčový nástroj původní pandžábské bhangry. Foto dholu a dholaku: TFF 97, s. 55.\n",
+      "rank": 1
     },
     {
       "id": "dholak",
@@ -54013,8 +54015,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Oboustranný buben oblíbený v severní a střední Indii. Doprovází qawwali, bhajan a kirtan a hraje se na něj i v lidové hudbě, o svátcích a na svatbách. Hraje se rukama nebo hůlkami: pravá strana dává vysoký zvuk, levá basový. Viz dhol.\n",
-      "rank": 6
+      "body": "Oboustranný buben oblíbený v severní a střední Indii. Doprovází qawwali, bhajan a kirtan a hraje se na něj i v lidové hudbě, o svátcích a na svatbách. Hraje se rukama nebo hůlkami: pravá strana dává vysoký zvuk, levá basový. Viz dhol.\n"
     },
     {
       "id": "donso-ngoni",
@@ -54028,7 +54029,11 @@
       "id": "drums",
       "name": "drums",
       "icon": "🥁",
-      "body": ""
+      "image": "img/instruments/drums.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DrYBixso-wXDgKAX_amPpdQCuY8SY01-y8t7HozO3mWKmOAVqS0xMCA&s=10",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 2
     },
     {
       "id": "fle",
@@ -54037,8 +54042,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Chřestidla (křestidla) s mušličkami.\n",
-      "rank": 7
+      "body": "Chřestidla (křestidla) s mušličkami.\n"
     },
     {
       "id": "flute",
@@ -54046,20 +54050,27 @@
       "image": "img/instruments/flute.avif",
       "image_source": "https://en.wikipedia.org/",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 8
+      "body": ""
     },
     {
       "id": "gadulka",
       "name": "gadulka",
+      "image": "img/instruments/gadulka.avif",
+      "image_source": "https://cdn.muzea.malopolska.pl/upload/cache/multimedia_big/e9/27/e927022f86def6b5a249b65f87eab907.jpg",
       "added": "2026-11-17",
-      "body": "Bulharský smyčcový nástroj příbuzný kemenči.\n"
+      "modified": "2026-12-16",
+      "body": "Bulharský smyčcový nástroj příbuzný kemenči.\n",
+      "rank": 3
     },
     {
       "id": "gimbri",
       "name": "gimbri",
+      "image": "img/instruments/gimbri.avif",
+      "image_source": "https://verveculture.com/cdn/shop/files/VCMGUIT_2.jpg?v=1751320484&width=1200",
       "added": "2026-11-17",
-      "body": "Loutna s hruškovitou ozvučnou skříní, basový model. Ten, na který hraje El Hussaine Kili, je hranatý. Rozšířený severoafrický nástroj subsaharského původu: kulatý hmatník bez pražců, dvě nebo tři struny a tělo s blánou z kůže jako buben. Říká se mu také sintir.\n"
+      "modified": "2026-12-16",
+      "body": "Loutna s hruškovitou ozvučnou skříní, basový model. Ten, na který hraje El Hussaine Kili, je hranatý. Rozšířený severoafrický nástroj subsaharského původu: kulatý hmatník bez pražců, dvě nebo tři struny a tělo s blánou z kůže jako buben. Říká se mu také sintir.\n",
+      "rank": 4
     },
     {
       "id": "guitar",
@@ -54074,8 +54085,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-17",
       "modified": "2026-12-16",
-      "body": "Portugalská kytara má šest párů kovových strun, dvě nejvyšší laděné unisono a ostatní v oktávách. Hraje se na ni prsty opatřenými prstýnky. K doprovodu fada se používá spolu se španělskou kytarou, na kterou se hraje nehty a která má nylonové struny.\n",
-      "rank": 9
+      "body": "Portugalská kytara má šest párů kovových strun, dvě nejvyšší laděné unisono a ostatní v oktávách. Hraje se na ni prsty opatřenými prstýnky. K doprovodu fada se používá spolu se španělskou kytarou, na kterou se hraje nehty a která má nylonové struny.\n"
     },
     {
       "id": "harmonica",
@@ -54083,8 +54093,7 @@
       "image": "img/instruments/harmonica.avif",
       "image_source": "https://en.wikipedia.org/",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 10
+      "body": ""
     },
     {
       "id": "harmonium",
@@ -54093,8 +54102,7 @@
       "image_source": "https://en.wikipedia.org/",
       "added": "2026-11-15",
       "modified": "2026-12-16",
-      "body": "",
-      "rank": 11
+      "body": ""
     },
     {
       "id": "harp",
@@ -54139,9 +54147,12 @@
     {
       "id": "kamele-ngoni",
       "name": "kamele ngoni",
+      "image": "img/instruments/kamele-ngoni.avif",
+      "image_source": "https://www.african-percussion.net/IMG/jpg/7-kamele-n-goni-luth-africaine-12-clefs-cordes.jpg",
       "added": "2026-11-14",
-      "modified": "2026-11-17",
-      "body": "„Harfa mládeže“: menší, o kvartu výše laděná verze donso ngoni se 6 strunami, z tykve. Na lovecký nástroj směli hrát jen vybraní lovci; mladík Alata Brulaye vyrobil kolem 70. let v kraji Wassoulou jeho kopii pro širokou veřejnost, což byla podobná revoluce jako vznik rock and rollu. Dává hudbě z Wassoulou (jižní Mali) výrazné, funkové basové linky, které určují rytmus i harmonii. Viz CD Kamale Ngoni – Kelea (Indigo LBLC 2517, 1995).\n"
+      "modified": "2026-12-16",
+      "body": "„Harfa mládeže“: menší, o kvartu výše laděná verze donso ngoni se 6 strunami, z tykve. Na lovecký nástroj směli hrát jen vybraní lovci; mladík Alata Brulaye vyrobil kolem 70. let v kraji Wassoulou jeho kopii pro širokou veřejnost, což byla podobná revoluce jako vznik rock and rollu. Dává hudbě z Wassoulou (jižní Mali) výrazné, funkové basové linky, které určují rytmus i harmonii. Viz CD Kamale Ngoni – Kelea (Indigo LBLC 2517, 1995).\n",
+      "rank": 5
     },
     {
       "id": "kariyang",
@@ -54160,8 +54171,12 @@
     {
       "id": "kemence",
       "name": "kemence",
+      "image": "img/instruments/kemence.avif",
+      "image_source": "https://salamuzik.com/cdn/shop/products/2_d7c9095f-18c8-4344-9ece-0eb9d2278652.jpg?v=1625055308",
       "added": "2026-11-17",
-      "body": "Původně perský smyčcový nástroj se třemi strunami, rozšířený v Turecku a arabských zemích. Kemen je turecké označení pro evropské housle. Příbuzné nástroje jsou lira (řecké ostrovy a pevnina) a gadulka (Bulharsko). Viz též rabab.\n"
+      "modified": "2026-12-16",
+      "body": "Původně perský smyčcový nástroj se třemi strunami, rozšířený v Turecku a arabských zemích. Kemen je turecké označení pro evropské housle. Příbuzné nástroje jsou lira (řecké ostrovy a pevnina) a gadulka (Bulharsko). Viz též rabab.\n",
+      "rank": 6
     },
     {
       "id": "keyboard",
@@ -54181,8 +54196,12 @@
     {
       "id": "kologo",
       "name": "kologo",
+      "image": "img/instruments/kologo.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuEVBPCY9fybdAz6Eer6HRp58HR489uqw1kuK15ZGN7RQrCUt0p4rOA&s=10",
       "added": "2026-11-14",
-      "body": ""
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 7
     },
     {
       "id": "kondi",
@@ -54218,9 +54237,12 @@
     {
       "id": "ngoni",
       "name": "ngoni",
+      "image": "img/instruments/ngoni.avif",
+      "image_source": "https://www.afrisson.com/wp-content/uploads/2008/06/cd_ngoni.jpg",
       "added": "2026-11-14",
-      "modified": "2026-11-17",
-      "body": "Strunná loutna o 5 strunách, vzhledem podobná sintiru, který má strun 3.\n"
+      "modified": "2026-12-16",
+      "body": "Strunná loutna o 5 strunách, vzhledem podobná sintiru, který má strun 3.\n",
+      "rank": 8
     },
     {
       "id": "organ",
@@ -54254,8 +54276,12 @@
     {
       "id": "pipa",
       "name": "pipa",
+      "image": "img/instruments/pipa.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmDlRKm8mKNzDTzH3H6UIPVZGXXthHa8FNF6k_F9fJWp-uWYqSpDhK_Bg&s=10",
       "added": "2026-11-14",
-      "body": ""
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 9
     },
     {
       "id": "qraqeb",
@@ -54276,7 +54302,11 @@
       "id": "sax",
       "name": "sax",
       "icon": "🎷",
-      "body": ""
+      "image": "img/instruments/sax.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjVCduZQBUhvZ8b2x8euKjSbNpgwE2rVdxaE-s6iGVwUleRzAdONl2y85U&s=10",
+      "modified": "2026-12-16",
+      "body": "",
+      "rank": 10
     },
     {
       "id": "saz",
@@ -54290,8 +54320,12 @@
     {
       "id": "sintir",
       "name": "sintir",
+      "image": "img/instruments/sintir.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHrFKkeutXns4Y7c3jbG4HYYVEYuz8b5XVVRne8QnJVBvDeJrnoOxzoW68&s=10",
       "added": "2026-11-17",
-      "body": "Hranatá velká drnkací loutna, příbuzná ngoni, na kterou hrají gnawové hlavně v Maroku. Má jedinou tlustou strunu, tělo jako buben a snímatelný rezonátor, který přidává bzučivý zvuk hlubokým, rezonujícím tónům. Viz též gimbri.\n"
+      "modified": "2026-12-16",
+      "body": "Hranatá velká drnkací loutna, příbuzná ngoni, na kterou hrají gnawové hlavně v Maroku. Má jedinou tlustou strunu, tělo jako buben a snímatelný rezonátor, který přidává bzučivý zvuk hlubokým, rezonujícím tónům. Viz též gimbri.\n",
+      "rank": 11
     },
     {
       "id": "sitar",
@@ -54304,12 +54338,18 @@
     {
       "id": "tabla",
       "name": "tabla",
+      "image": "img/instruments/tabla.avif",
+      "image_source": "https://r2.gear4music.com/media/106/1066581/600/preview.jpg",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
       "id": "tapan",
       "name": "tapan",
+      "image": "img/instruments/tapan.avif",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Albanian_drummer.jpg",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Podle Petara něco jako darbuka nebo malé djembe. Podle CD Kočani možná velký buben.\n"
     },
     {
@@ -54335,13 +54375,19 @@
     {
       "id": "txalaparta",
       "name": "txalaparta",
+      "image": "img/instruments/txalaparta.avif",
+      "image_source": "https://organology.net/wp-content/uploads/2025/02/Txalaparta-instrument-img.jpg",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Baskická perkuse ze dvou či tří silných dřevěných prken položených na dvou velkých kulatých koších (někdy přikrytých dekami, aby prkna dobře zněla). Hrají na ni dva hráči, txalapartariak, každý se dvěma krátkými dřevěnými hůlkami (asi 25 cm). Údery míří svisle shora, nikdy vodorovně. Podle jedné verze se zvuk odvozuje od cvalu koňských kopyt (chacun-chacun). Dnes se txalaparta dělá i z kamene a kovu.\n\nKaždý hráč má svůj časový prostor, do kterého druhý nesmí zasahovat. Prostor se během hry zkracuje i natahuje a právě vzájemný respekt drží rytmus pohromadě. Základní údery (kolpeak): txakun (dva údery těsně za sebou), herena (jeden úder v prostoru dvou), hutsunea (pauza, hráč ve svém prostoru neudeří) a hiru kolpeko txakuna (tři údery v prostoru dvou). Někdo rytmy zapisuje, většina hráčů improvizuje a zdobí rytmus druhého.\n\nPředpokládá se, že sloužila ke komunikaci mezi vzdálenými statky (zvláštní rytmus ohlašoval třeba hotový cider nebo úmrtí). Před několika desetiletími ji obnovili starší lidé v cider barech v Gipuzkoa, v okolí Astigarragy a Lesaky na hranici s Navarrou, kde se používala k ohlášení, že je sagardoa (cider) hotová. Dnes je to hudební nástroj. Básník a sochař Jorge Oteiza o ní napsal, že levá ruka zpívá, zatímco pravá pracuje na své svobodě.\n\nNahrávky: Tomas San Miguel con Txalaparta – Lezao (Narada, mísí baskickou hudbu s new age) a Joxan Goikoetxea & Juan Mari Beltran – Egurraren orpotik dator… Juan Mari Beltran je výrobce baskických nástrojů a výborný hráč.\n"
     },
     {
       "id": "valiha",
       "name": "valiha",
+      "image": "img/instruments/valiha.avif",
+      "image_source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8TPlu7oZAoMWQJx-kc6zNrPDHN8bD2UedjvZL2PPzPCItWo4GvOmn7LU&s=10",
       "added": "2026-11-15",
+      "modified": "2026-12-16",
       "body": ""
     },
     {
@@ -54365,7 +54411,10 @@
     {
       "id": "xalam",
       "name": "xalam",
+      "image": "img/instruments/xalam.avif",
+      "image_source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Molo%2C_African_lute.jpg",
       "added": "2026-11-17",
+      "modified": "2026-12-16",
       "body": "Loutna Wolofů se 3 až 5 strunami, příbuzná ngoni.\n"
     }
   ],

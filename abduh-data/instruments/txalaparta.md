@@ -2,6 +2,8 @@
 name: txalaparta
 aliases:
   - txalaparta
+image: instruments/txalaparta.avif
+image_source: https://organology.net/wp-content/uploads/2025/02/Txalaparta-instrument-img.jpg
 ---
 
 Baskická perkuse ze dvou či tří silných dřevěných prken položených na dvou velkých kulatých koších (někdy přikrytých dekami, aby prkna dobře zněla). Hrají na ni dva hráči, txalapartariak, každý se dvěma krátkými dřevěnými hůlkami (asi 25 cm). Údery míří svisle shora, nikdy vodorovně. Podle jedné verze se zvuk odvozuje od cvalu koňských kopyt (chacun-chacun). Dnes se txalaparta dělá i z kamene a kovu.
