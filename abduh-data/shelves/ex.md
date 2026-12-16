@@ -28,4 +28,5 @@ bands:
   - "[[katarina-gryvul]]"
   - "[[lutece-lockness]]"
   - "[[altea]]"
+  - "[[gaia-banfi]]"
 ---
