@@ -23,7 +23,7 @@ Francouzsko-libanonský trumpetista, skladatel, aranžér a producent (nar. 1980
 - Libanonský trumpetista, jeden z mála hrajících na čtvrttónovou trumpetu; Diaspora (WMB 08-04-13)
 - Libanonský trumpetista; první sólový koncert v 9 letech (Vivaldi), v době vysílání 28 let; hraje na čtvrttónovou trumpetu, kterou v 60. letech vymyslel jeho otec Nassim Maalouf. Debut Diasporas (2007), mj. verze A Night in Tunisia nazvaná Missin'ya. Moderátor ho viděl na veletrhu Babel Med 2008. (WMB 08-09-21)
 - Libanonský trumpetista, čtvrttónová trumpeta; album Diachronism (WMB 10-08-01)
-- Libanonský trumpetista, čtvrttónová trumpeta; album Diagnostic, skladba Beirut (11 minut, vzpomínka na první návštěvu Bejrútu ve 12 letech při poslechu Led Zeppelin). (WMB 11-11-27)
+- Libanonský trumpetista, čtvrttónová trumpeta; album Diagnostic, skladba [[beirut|Beirut]] (11 minut, vzpomínka na první návštěvu Bejrútu ve 12 letech při poslechu Led Zeppelin). (WMB 11-11-27)
 - Libanonský trumpetista, podle moderátora jeden z nejlepších současných; album Wind (2012) (WMB 13-12-08)
 - Virtuoz na čtvrttónovou trumpetu; koncert 13.4.2014 Akropolis; album Diagnostic (2011) (WMB 14-04-05)
 - Libanonský trumpetový virtuóz; debut Diasporas (2007) (WMB 15-02-07)
